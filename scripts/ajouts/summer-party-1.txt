@@ -74,7 +74,7 @@
 2016|HandClap|Fitz and the Tantrums|int,ete
 2011|Rabiosa|Shakira|int,ete
 2018|Old Town Road|Lil Nas X|int,ete
-2005|Sur un air latino|Lorie|fr,ete
+2003|Sur un air latino|Lorie|fr,ete
 2011|Logobitombo|Moussier Tombola|fr,ete
 # Nouveaux titres
 1991|Gypsy Woman (She's Homeless)|Crystal Waters|int,ete
@@ -90,7 +90,7 @@
 2001|The Middle|Jimmy Eat World|int,ete
 2012|Girl on Fire|Alicia Keys|int,ete
 1998|Suavemente|Elvis Crespo|int,ete
-2021|Love Tonight|Shouse|int,ete
+2017|Love Tonight|Shouse|int,ete
 2021|I Wanna Be Your Slave|Måneskin|int,ete
 2019|Loco contigo|DJ Snake|int,ete
 1974|Lady Lay|Pierre Groscolas|fr,ete
@@ -98,7 +98,7 @@
 1991|No Son of Mine|Genesis|int,ete
 2010|Non non non (Écouter Barbara)|Camélia Jordana|fr,ete
 1985|Tchiki boum|Niagara|fr,ete
-2014|Prayer in C|Lilly Wood and the Prick|int,ete
+2014|Prayer in C (Robin Schulz Remix)|Lilly Wood and the Prick|int,ete
 1977|The Passenger|Iggy Pop|int,ete
 1989|Swing the Mood|Jive Bunny and the Mastermixers|int,ete
 1985|Conga|Miami Sound Machine|int,ete
@@ -106,7 +106,7 @@
 1989|I Don't Want a Lover|Texas|int,ete
 1997|Around the World|Daft Punk|int,ete
 1990|The Power|Snap!|int,ete
-1995|Boom Boom Boom|The Outhere Brothers|int,ete
+1994|Boom Boom Boom|The Outhere Brothers|int,ete
 2001|Get the Party Started|P!nk|int,ete
 1998|Miami|Will Smith|int,ete
 1990|Bo le lavabo|Vincent Lagaf'|fr,ete
@@ -137,7 +137,7 @@
 2011|Sexy and I Know It|LMFAO|int,ete
 1960|It's Now or Never|Elvis Presley|int,ete
 1994|Basket Case|Green Day|int,ete
-2022|Never Going Home|Kungs|int,ete
+2021|Never Going Home|Kungs|int,ete
 2012|Starships|Nicki Minaj|int,ete
 2003|Bring Me to Life|Evanescence|int,ete
 2020|Mood|24kGoldn|int,ete
@@ -247,19 +247,19 @@
 1972|Stuck in the Middle with You|Stealers Wheel|int,ete
 2001|Baila (Sexy Thing)|Zucchero|int,ete
 2014|Sing|Ed Sheeran|int,ete
-1999|Éteins la lumière|Axel Bauer|fr,ete
+1991|Éteins la lumière|Axel Bauer|fr,ete
 2016|One Dance|Drake|int,ete
 1990|Enjoy the Silence|Depeche Mode|int,ete
 1983|Moonlight Shadow|Mike Oldfield|int,ete
 2005|Don't Cha|The Pussycat Dolls|int,ete
 1974|Rock Your Baby|George McCrae|int,ete
-2010|Les Lionnes|Yannick Noah|fr,ete
+2001|Les Lionnes|Yannick Noah|fr,ete
 1992|Jump|Kris Kross|int,ete
 2009|Break Your Heart|Taio Cruz|int,ete
 1964|The Girl from Ipanema|Stan Getz & João Gilberto|int,ete
 2011|We Are Young|fun.|int,ete
-2023|Kiss Me|Dermot Kennedy|int,ete
-1977|Bélinda|Claude François|fr,ete
+2022|Kiss Me|Dermot Kennedy|int,ete
+1972|Bélinda|Claude François|fr,ete
 2007|Big Girl (You Are Beautiful)|Mika|int,ete
 1996|Lovefool|The Cardigans|int,ete
 2009|Stereo Love|Edward Maya|int,ete
@@ -284,7 +284,7 @@
 2013|Watch Out for This (Bumaye)|Major Lazer|int,ete
 1990|Wind of Change|Scorpions|int,ete
 1979|My Sharona|The Knack|int,ete
-1989|She Drives Me Crazy|Fine Young Cannibals|int,ete
+1988|She Drives Me Crazy|Fine Young Cannibals|int,ete
 1961|Hello Mary Lou|Ricky Nelson|int,ete
 1984|When the Rain Begins to Fall|Jermaine Jackson & Pia Zadora|int,ete
 1982|It's Raining Men|The Weather Girls|int,ete

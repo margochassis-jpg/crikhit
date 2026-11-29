@@ -69,7 +69,7 @@
 2021|Woman|Doja Cat|int,ambiance
 1965|Wooly Bully|Sam the Sham & the Pharaohs|int,ambiance
 2020|Vida Loca|The Black Eyed Peas|int,ambiance
-1999|2 Times|Ann Lee|int,ambiance
+1998|2 Times|Ann Lee|int,ambiance
 1985|Live Is Life|Opus|int,ambiance
 2004|Rejection|Martin Solveig|int,ambiance
 1979|Don't Stop 'Til You Get Enough|Michael Jackson|int,ambiance
@@ -114,7 +114,7 @@
 1964|You Never Can Tell|Chuck Berry|int,ambiance
 1998|Premier baiser|Emmanuelle|fr,ambiance
 1951|Mexico|Luis Mariano|fr,ambiance
-2022|Ritmo|Raffa Fl|int,ambiance
+2021|Ritmo|Raffa Fl|int,ambiance
 1994|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John|int,ambiance
 1982|Maneater|Daryl Hall & John Oates|int,ambiance
 1977|Three Little Birds|Bob Marley & The Wailers|int,ambiance
@@ -155,7 +155,7 @@
 1976|Love Really Hurts Without You|Billy Ocean|int,ambiance
 2014|Magic in the Air|Magic System|fr,ambiance
 1989|Joue pas|François Feldman & Joniece Jamison|fr,ambiance
-2004|Enamorame|Papi Sanchez|int,ambiance
+2003|Enamorame|Papi Sanchez|int,ambiance
 1976|I Love to Love|Tina Charles|int,ambiance
 2003|Chihuahua|DJ BoBo|int,ambiance
 1999|Le Dormeur|Pleasure Game|fr,ambiance
@@ -239,7 +239,7 @@
 1997|Ecuador|Sash!|int,ambiance
 2011|Sweat|Snoop Dogg|int,ambiance
 1984|Dr. Beat|Miami Sound Machine|int,ambiance
-2005|Week-end|Lorie|fr,ambiance
+2003|Week-end|Lorie|fr,ambiance
 1987|Méditerranéenne|Hervé Vilard|fr,ambiance
 2014|Bailando|Enrique Iglesias|int,ambiance
 1983|Vamos a la playa|Righeira|int,ambiance
