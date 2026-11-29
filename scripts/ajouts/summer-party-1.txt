@@ -75,7 +75,7 @@
 2011|Rabiosa|Shakira|int,ete
 2018|Old Town Road|Lil Nas X|int,ete
 2005|Sur un air latino|Lorie|fr,ete
-2012|Logobitombo|Moussier Tombola|fr,ete
+2011|Logobitombo|Moussier Tombola|fr,ete
 # Nouveaux titres
 1991|Gypsy Woman (She's Homeless)|Crystal Waters|int,ete
 1972|Amoureuse|Véronique Sanson|fr,ete
@@ -114,7 +114,7 @@
 1978|Love Is in the Air|John Paul Young|int,ete
 1983|Reggae Night|Jimmy Cliff|int,ete
 2006|C'est les vacances|Ilona Mitrecey|fr,ete
-2012|One Day / Reckoning Song|Asaf Avidan|int,ete
+2012|One Day / Reckoning Song (Wankelmut Remix)|Asaf Avidan|int,ete
 2022|Calm Down|Rema|int,ete
 2016|My Way|Calvin Harris|int,ete
 1987|Need You Tonight|INXS|int,ete
@@ -215,7 +215,7 @@
 2018|Alright|Jain|int,ete
 1999|Maria Maria|Santana|int,ete
 1999|No Scrubs|TLC|int,ete
-2010|Welcome to St. Tropez|DJ Antoine|int,ete
+2010|Welcome to St. Tropez (DJ Antoine vs. Mad Mark Remix)|DJ Antoine|int,ete
 2016|Les Limites|Julien Doré|fr,ete
 1975|All by Myself|Eric Carmen|int,ete
 2003|Papi chulo… te traigo el mmmm|Lorna|int,ete

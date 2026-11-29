@@ -50,16 +50,6 @@
     ]
   },
   {
-    "id": "edith-piaf-padam-padam",
-    "titre": "Padam… padam…",
-    "artiste": "Édith Piaf",
-    "annee": 1951,
-    "trackId": 591787450,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "luis-mariano-mexico",
     "annee": 1951,
     "titre": "Mexico",
@@ -69,6 +59,16 @@
       "ambiance"
     ],
     "trackId": 898060558
+  },
+  {
+    "id": "edith-piaf-padam-padam",
+    "titre": "Padam… padam…",
+    "artiste": "Édith Piaf",
+    "annee": 1951,
+    "trackId": 591787450,
+    "tags": [
+      "fr"
+    ]
   },
   {
     "id": "georges-brassens-le-gorille",
@@ -422,16 +422,6 @@
     "trackId": 483579072
   },
   {
-    "id": "edith-piaf-milord",
-    "titre": "Milord",
-    "artiste": "Édith Piaf",
-    "annee": 1959,
-    "trackId": 918681794,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "jacques-brel-ne-me-quitte-pas",
     "titre": "Ne me quitte pas",
     "artiste": "Jacques Brel",
@@ -451,6 +441,16 @@
       "fr"
     ],
     "trackId": 254246574
+  },
+  {
+    "id": "edith-piaf-milord",
+    "titre": "Milord",
+    "artiste": "Édith Piaf",
+    "annee": 1959,
+    "trackId": 918681794,
+    "tags": [
+      "fr"
+    ]
   },
   {
     "id": "charles-aznavour-tu-t-laisses-aller",
@@ -483,16 +483,6 @@
     ]
   },
   {
-    "id": "edith-piaf-non-je-ne-regrette-rien",
-    "titre": "Non, je ne regrette rien",
-    "artiste": "Édith Piaf",
-    "annee": 1960,
-    "trackId": 591787437,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "elvis-presley-it-s-now-or-never",
     "annee": 1960,
     "titre": "It's Now or Never",
@@ -511,6 +501,16 @@
     "trackId": 476390356,
     "tags": [
       "int"
+    ]
+  },
+  {
+    "id": "edith-piaf-non-je-ne-regrette-rien",
+    "titre": "Non, je ne regrette rien",
+    "artiste": "Édith Piaf",
+    "annee": 1960,
+    "trackId": 591787437,
+    "tags": [
+      "fr"
     ]
   },
   {
@@ -812,7 +812,8 @@
       "be",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 75965575
   },
   {
     "id": "the-beach-boys-surfin-u-s-a",
@@ -1383,6 +1384,16 @@
     "trackId": 431040302
   },
   {
+    "id": "sheila-bang-bang",
+    "titre": "Bang Bang",
+    "artiste": "Sheila",
+    "annee": 1966,
+    "trackId": 203121307,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
     "id": "sergio-mendes-mas-que-nada",
     "annee": 1966,
     "titre": "Mas que nada",
@@ -1392,16 +1403,6 @@
       "ambiance"
     ],
     "trackId": 6762804663
-  },
-  {
-    "id": "sheila-bang-bang",
-    "titre": "Bang Bang",
-    "artiste": "Sheila",
-    "annee": 1966,
-    "trackId": 203121307,
-    "tags": [
-      "fr"
-    ]
   },
   {
     "id": "the-beach-boys-good-vibrations",
@@ -1861,7 +1862,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 2528881
   },
   {
     "id": "mike-brant-laisse-moi-t-aimer",
@@ -2296,7 +2298,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 62865806
   },
   {
     "id": "stealers-wheel-stuck-in-the-middle-with-you",
@@ -2350,7 +2353,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 2953257
   },
   {
     "id": "carlos-rosalie",
@@ -2536,7 +2540,8 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 18002284
   },
   {
     "id": "annie-cordy-la-bonne-du-cure",
@@ -3349,17 +3354,6 @@
     ]
   },
   {
-    "id": "remy-bricka-la-vie-en-couleur",
-    "annee": 1977,
-    "titre": "La Vie en couleur",
-    "artiste": "Rémy Bricka",
-    "tags": [
-      "fr",
-      "ambiance"
-    ],
-    "trackId": null
-  },
-  {
     "id": "renaud-laisse-beton",
     "titre": "Laisse béton",
     "artiste": "Renaud",
@@ -3368,6 +3362,18 @@
     "tags": [
       "fr"
     ]
+  },
+  {
+    "id": "remy-bricka-la-vie-en-couleur",
+    "annee": 1977,
+    "titre": "La Vie en couleur",
+    "artiste": "Rémy Bricka",
+    "tags": [
+      "fr",
+      "ambiance"
+    ],
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "stevie-wonder-sir-duke",
@@ -3685,16 +3691,6 @@
     ]
   },
   {
-    "id": "eric-charden-l-ete-s-ra-chaud",
-    "annee": 1979,
-    "titre": "L'été s'ra chaud",
-    "artiste": "Éric Charden",
-    "tags": [
-      "fr"
-    ],
-    "trackId": null
-  },
-  {
     "id": "francis-cabrel-je-l-aime-a-mourir",
     "titre": "Je l'aime à mourir",
     "artiste": "Francis Cabrel",
@@ -3873,6 +3869,17 @@
     "tags": [
       "int"
     ]
+  },
+  {
+    "id": "eric-charden-l-ete-s-ra-chaud",
+    "annee": 1979,
+    "titre": "L'été s'ra chaud",
+    "artiste": "Éric Charden",
+    "tags": [
+      "fr"
+    ],
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "abba-the-winner-takes-it-all",
@@ -4094,7 +4101,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1436238632
   },
   {
     "id": "pierre-bachelet-elle-est-d-ailleurs",
@@ -4137,7 +4145,8 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "spargo-you-and-me",
@@ -4280,7 +4289,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 392786302
   },
   {
     "id": "men-at-work-down-under",
@@ -4376,6 +4386,16 @@
       "ete"
     ],
     "trackId": 1452302709
+  },
+  {
+    "id": "thierry-pastor-le-coup-de-folie",
+    "annee": 1981,
+    "titre": "Le Coup de folie",
+    "artiste": "Thierry Pastor",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1180867632
   },
   {
     "id": "captain-sensible-wot",
@@ -4566,16 +4586,6 @@
     ]
   },
   {
-    "id": "telephone-cendrillon",
-    "titre": "Cendrillon",
-    "artiste": "Téléphone",
-    "annee": 1982,
-    "trackId": 696819361,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "the-pointer-sisters-i-m-so-excited",
     "annee": 1982,
     "titre": "I'm So Excited",
@@ -4598,16 +4608,6 @@
     "trackId": 401137991
   },
   {
-    "id": "thierry-pastor-le-coup-de-folie",
-    "annee": 1982,
-    "titre": "Le Coup de folie",
-    "artiste": "Thierry Pastor",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1180867632
-  },
-  {
     "id": "toto-africa",
     "titre": "Africa",
     "artiste": "Toto",
@@ -4615,6 +4615,16 @@
     "trackId": 185717604,
     "tags": [
       "int"
+    ]
+  },
+  {
+    "id": "telephone-cendrillon",
+    "titre": "Cendrillon",
+    "artiste": "Téléphone",
+    "annee": 1982,
+    "trackId": 696819361,
+    "tags": [
+      "fr"
     ]
   },
   {
@@ -5004,16 +5014,6 @@
     ]
   },
   {
-    "id": "etienne-daho-week-end-a-rome",
-    "titre": "Week-end à Rome",
-    "artiste": "Étienne Daho",
-    "annee": 1984,
-    "trackId": 695899754,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "george-michael-careless-whisper",
     "titre": "Careless Whisper",
     "artiste": "George Michael",
@@ -5274,15 +5274,14 @@
     ]
   },
   {
-    "id": "a-ha-take-on-me",
-    "annee": 1985,
-    "titre": "Take On Me",
-    "artiste": "a-ha",
+    "id": "etienne-daho-week-end-a-rome",
+    "titre": "Week-end à Rome",
+    "artiste": "Étienne Daho",
+    "annee": 1984,
+    "trackId": 695899754,
     "tags": [
-      "int",
-      "ambiance"
-    ],
-    "trackId": 368555810
+      "fr"
+    ]
   },
   {
     "id": "baltimora-tarzan-boy",
@@ -5303,7 +5302,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "daniel-balavoine-l-aziza",
@@ -5335,16 +5335,6 @@
       "ambiance"
     ],
     "trackId": 1404326797
-  },
-  {
-    "id": "etienne-daho-tombe-pour-la-france",
-    "titre": "Tombé pour la France",
-    "artiste": "Étienne Daho",
-    "annee": 1985,
-    "trackId": 696228231,
-    "tags": [
-      "fr"
-    ]
   },
   {
     "id": "falco-rock-me-amadeus",
@@ -5576,6 +5566,27 @@
     "trackId": 271868841
   },
   {
+    "id": "a-ha-take-on-me",
+    "annee": 1985,
+    "titre": "Take On Me",
+    "artiste": "a-ha",
+    "tags": [
+      "int",
+      "ambiance"
+    ],
+    "trackId": 368555810
+  },
+  {
+    "id": "etienne-daho-tombe-pour-la-france",
+    "titre": "Tombé pour la France",
+    "artiste": "Étienne Daho",
+    "annee": 1985,
+    "trackId": 696228231,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
     "id": "bernard-minet-bioman",
     "annee": 1986,
     "titre": "Bioman",
@@ -5677,17 +5688,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "etienne-daho-epaule-tattoo",
-    "titre": "Épaule tattoo",
-    "artiste": "Étienne Daho",
-    "annee": 1986,
-    "trackId": 693299665,
-    "tags": [
-      "fr"
-    ]
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "europe-the-final-countdown",
@@ -5919,6 +5921,16 @@
     "trackId": 1313396599
   },
   {
+    "id": "etienne-daho-epaule-tattoo",
+    "titre": "Épaule tattoo",
+    "artiste": "Étienne Daho",
+    "annee": 1986,
+    "trackId": 693299665,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
     "id": "a-caus-des-garcons-a-cause-des-garcons",
     "annee": 1987,
     "titre": "À cause des garçons",
@@ -5927,7 +5939,8 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "belinda-carlisle-heaven-is-a-place-on-earth",
@@ -5981,16 +5994,6 @@
     ]
   },
   {
-    "id": "gerard-blanc-une-autre-histoire",
-    "annee": 1987,
-    "titre": "Une autre histoire",
-    "artiste": "Gérard Blanc",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1521807334
-  },
-  {
     "id": "gipsy-kings-djobi-djoba",
     "annee": 1987,
     "titre": "Djobi Djoba",
@@ -6021,6 +6024,16 @@
     "tags": [
       "fr"
     ]
+  },
+  {
+    "id": "gerard-blanc-une-autre-histoire",
+    "annee": 1987,
+    "titre": "Une autre histoire",
+    "artiste": "Gérard Blanc",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1521807334
   },
   {
     "id": "herve-vilard-mediterraneenne",
@@ -6626,16 +6639,6 @@
     "trackId": 696742460
   },
   {
-    "id": "madonna-vogue",
-    "titre": "Vogue",
-    "artiste": "Madonna",
-    "annee": 1990,
-    "trackId": 1622113785,
-    "tags": [
-      "int"
-    ]
-  },
-  {
     "id": "mc-hammer-u-can-t-touch-this",
     "titre": "U Can't Touch This",
     "artiste": "MC Hammer",
@@ -6655,6 +6658,16 @@
       "ambiance"
     ],
     "trackId": 1572972314
+  },
+  {
+    "id": "madonna-vogue",
+    "titre": "Vogue",
+    "artiste": "Madonna",
+    "annee": 1990,
+    "trackId": 1622113785,
+    "tags": [
+      "int"
+    ]
   },
   {
     "id": "mecano-une-femme-avec-une-femme",
@@ -7078,7 +7091,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "corona-the-rhythm-of-the-night",
@@ -7142,7 +7156,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "los-del-rio-macarena",
@@ -7286,16 +7301,6 @@
     "trackId": 1442867773
   },
   {
-    "id": "gerald-de-palmas-sur-la-route",
-    "annee": 1994,
-    "titre": "Sur la route",
-    "artiste": "Gérald De Palmas",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1442208516
-  },
-  {
     "id": "green-day-basket-case",
     "annee": 1994,
     "titre": "Basket Case",
@@ -7305,6 +7310,16 @@
       "ete"
     ],
     "trackId": 1160082180
+  },
+  {
+    "id": "gerald-de-palmas-sur-la-route",
+    "annee": 1994,
+    "titre": "Sur la route",
+    "artiste": "Gérald De Palmas",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1442208516
   },
   {
     "id": "iam-je-danse-le-mia",
@@ -7328,6 +7343,16 @@
     "trackId": 404630519
   },
   {
+    "id": "mc-solaar-nouveau-western",
+    "annee": 1994,
+    "titre": "Nouveau western",
+    "artiste": "MC Solaar",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1585389695
+  },
+  {
     "id": "mariah-carey-all-i-want-for-christmas-is-you",
     "titre": "All I Want for Christmas Is You",
     "artiste": "Mariah Carey",
@@ -7348,16 +7373,6 @@
       "ambiance"
     ],
     "trackId": 377693415
-  },
-  {
-    "id": "mc-solaar-nouveau-western",
-    "annee": 1994,
-    "titre": "Nouveau western",
-    "artiste": "MC Solaar",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1585389695
   },
   {
     "id": "rednex-cotton-eye-joe",
@@ -7422,7 +7437,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "tonton-david-sur-et-certain",
@@ -7456,6 +7472,16 @@
     "trackId": 292401617
   },
   {
+    "id": "coolio-gangsta-s-paradise",
+    "titre": "Gangsta's Paradise",
+    "artiste": "Coolio",
+    "annee": 1995,
+    "trackId": 1206676136,
+    "tags": [
+      "int"
+    ]
+  },
+  {
     "id": "celine-dion-pour-que-tu-m-aimes-encore",
     "titre": "Pour que tu m'aimes encore",
     "artiste": "Céline Dion",
@@ -7476,16 +7502,6 @@
       "ambiance"
     ],
     "trackId": 6771941827
-  },
-  {
-    "id": "coolio-gangsta-s-paradise",
-    "titre": "Gangsta's Paradise",
-    "artiste": "Coolio",
-    "annee": 1995,
-    "trackId": 1206676136,
-    "tags": [
-      "int"
-    ]
   },
   {
     "id": "fool-s-garden-lemon-tree",
@@ -7517,7 +7533,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "nightcrawlers-push-the-feeling-on",
@@ -7591,7 +7608,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "the-outhere-brothers-boom-boom-boom",
@@ -7602,7 +7620,8 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 843837552
   },
   {
     "id": "the-rembrandts-i-ll-be-there-for-you",
@@ -7647,6 +7666,16 @@
       "int",
       "ete"
     ]
+  },
+  {
+    "id": "g-squad-raide-dingue-de-toi",
+    "annee": 1996,
+    "titre": "Raide dingue de toi",
+    "artiste": "G Squad",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 293334641
   },
   {
     "id": "gala-freed-from-desire",
@@ -7792,7 +7821,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "aqua-barbie-girl",
@@ -7840,17 +7870,6 @@
     "trackId": 787069924
   },
   {
-    "id": "celine-dion-my-heart-will-go-on",
-    "titre": "My Heart Will Go On",
-    "artiste": "Céline Dion",
-    "annee": 1997,
-    "trackId": 250478333,
-    "tags": [
-      "int",
-      "ete"
-    ]
-  },
-  {
     "id": "christophe-rippert-un-amour-de-vacances",
     "annee": 1997,
     "titre": "Un amour de vacances",
@@ -7868,6 +7887,17 @@
     "trackId": 713773457,
     "tags": [
       "int"
+    ]
+  },
+  {
+    "id": "celine-dion-my-heart-will-go-on",
+    "titre": "My Heart Will Go On",
+    "artiste": "Céline Dion",
+    "annee": 1997,
+    "trackId": 250478333,
+    "tags": [
+      "int",
+      "ete"
     ]
   },
   {
@@ -7919,7 +7949,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 91215634
   },
   {
     "id": "louise-attaque-ton-invitation",
@@ -7993,7 +8024,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 16412330
   },
   {
     "id": "teri-moise-je-serai-la",
@@ -8024,7 +8056,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 867320
   },
   {
     "id": "alain-bashung-la-nuit-je-mens",
@@ -8059,16 +8092,6 @@
     "trackId": 205580615
   },
   {
-    "id": "celine-dion-s-il-suffisait-d-aimer",
-    "titre": "S'il suffisait d'aimer",
-    "artiste": "Céline Dion",
-    "annee": 1998,
-    "trackId": 212138062,
-    "tags": [
-      "fr"
-    ]
-  },
-  {
     "id": "cher-believe",
     "titre": "Believe",
     "artiste": "Cher",
@@ -8076,6 +8099,16 @@
     "trackId": 73273491,
     "tags": [
       "int"
+    ]
+  },
+  {
+    "id": "celine-dion-s-il-suffisait-d-aimer",
+    "titre": "S'il suffisait d'aimer",
+    "artiste": "Céline Dion",
+    "annee": 1998,
+    "trackId": 212138062,
+    "tags": [
+      "fr"
     ]
   },
   {
@@ -8101,16 +8134,6 @@
     "trackId": 1451303016
   },
   {
-    "id": "etienne-daho-le-premier-jour-du-reste-de-ta-vie",
-    "annee": 1998,
-    "titre": "Le Premier Jour (du reste de ta vie)",
-    "artiste": "Étienne Daho",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 696928925
-  },
-  {
     "id": "fatboy-slim-the-rockafeller-skank",
     "annee": 1998,
     "titre": "The Rockafeller Skank",
@@ -8120,16 +8143,6 @@
       "ambiance"
     ],
     "trackId": 1439718668
-  },
-  {
-    "id": "g-squad-raide-dingue-de-toi",
-    "annee": 1998,
-    "titre": "Raide dingue de toi",
-    "artiste": "G Squad",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 293334641
   },
   {
     "id": "garou-belle",
@@ -8163,16 +8176,6 @@
     ]
   },
   {
-    "id": "laam-chanter-pour-ceux-qui-sont-loin-de-chez-eux",
-    "annee": 1998,
-    "titre": "Chanter pour ceux qui sont loin de chez eux",
-    "artiste": "Lââm",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1586140713
-  },
-  {
     "id": "larusso-tu-m-oublieras",
     "annee": 1998,
     "titre": "Tu m'oublieras",
@@ -8181,6 +8184,16 @@
       "fr"
     ],
     "trackId": 696040072
+  },
+  {
+    "id": "laam-chanter-pour-ceux-qui-sont-loin-de-chez-eux",
+    "annee": 1998,
+    "titre": "Chanter pour ceux qui sont loin de chez eux",
+    "artiste": "Lââm",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1586140713
   },
   {
     "id": "manau-la-tribu-de-dana",
@@ -8232,7 +8245,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 870857
   },
   {
     "id": "the-offspring-pretty-fly-for-a-white-guy",
@@ -8298,6 +8312,16 @@
       "ete"
     ],
     "trackId": 161525222
+  },
+  {
+    "id": "etienne-daho-le-premier-jour-du-reste-de-ta-vie",
+    "annee": 1998,
+    "titre": "Le Premier Jour (du reste de ta vie)",
+    "artiste": "Étienne Daho",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 696928925
   },
   {
     "id": "ann-lee-2-times",
@@ -8424,7 +8448,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "phats-turn-around",
@@ -8482,16 +8507,6 @@
     "trackId": 1715945653
   },
   {
-    "id": "tina-arena-aller-plus-haut",
-    "annee": 1999,
-    "titre": "Aller plus haut",
-    "artiste": "Tina Arena",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 308658055
-  },
-  {
     "id": "tlc-no-scrubs",
     "annee": 1999,
     "titre": "No Scrubs",
@@ -8501,6 +8516,16 @@
       "ete"
     ],
     "trackId": 1730998353
+  },
+  {
+    "id": "tina-arena-aller-plus-haut",
+    "annee": 1999,
+    "titre": "Aller plus haut",
+    "artiste": "Tina Arena",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 308658055
   },
   {
     "id": "zebda-tomber-la-chemise",
@@ -8679,7 +8704,17 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": 1316260648
+  },
+  {
+    "id": "neg-marrons-le-bilan",
+    "annee": 2000,
+    "titre": "Le Bilan",
+    "artiste": "Nèg' Marrons",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 268440902
   },
   {
     "id": "patrick-sebastien-ah-si-tu-pouvais-fermer-ta-gueule",
@@ -8689,7 +8724,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 3576685
   },
   {
     "id": "patrick-sebastien-tourner-les-serviettes",
@@ -8700,7 +8736,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1632207062
   },
   {
     "id": "robbie-williams-rock-dj",
@@ -8711,7 +8747,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 725812176
   },
   {
     "id": "sisqo-thong-song",
@@ -8722,7 +8758,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1443906189
   },
   {
     "id": "the-underdog-project-summer-jam",
@@ -8733,7 +8769,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 306527836
   },
   {
     "id": "u2-beautiful-day",
@@ -8754,17 +8790,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "etienne-daho-comme-un-boomerang",
-    "annee": 2001,
-    "titre": "Comme un boomerang",
-    "artiste": "Étienne Daho & Dani",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 696084911
+    "trackId": 273143828
   },
   {
     "id": "eve-let-me-blow-ya-mind",
@@ -8775,7 +8801,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1443114454
   },
   {
     "id": "garou-sous-le-vent",
@@ -8796,7 +8822,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1450030115
   },
   {
     "id": "kylie-minogue-can-t-get-you-out-of-my-head",
@@ -8838,7 +8864,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1443615377
   },
   {
     "id": "modjo-chillin",
@@ -8849,7 +8875,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 692624263
   },
   {
     "id": "mylene-farmer-les-mots",
@@ -8880,7 +8906,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 294283098
   },
   {
     "id": "shakira-whenever-wherever",
@@ -8902,7 +8928,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1814878968
   },
   {
     "id": "usher-u-remind-me",
@@ -8913,7 +8939,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 268532453
   },
   {
     "id": "zucchero-baila-sexy-thing",
@@ -8924,7 +8950,17 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1535636818
+  },
+  {
+    "id": "etienne-daho-comme-un-boomerang",
+    "annee": 2001,
+    "titre": "Comme un boomerang",
+    "artiste": "Étienne Daho & Dani",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 696084911
   },
   {
     "id": "avril-lavigne-complicated",
@@ -8935,7 +8971,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 315025823
   },
   {
     "id": "benny-benassi-satisfaction",
@@ -8946,7 +8982,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 118230299
   },
   {
     "id": "bratisla-boys-stach-stach",
@@ -8958,7 +8994,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1714514426
   },
   {
     "id": "carla-bruni-quelqu-un-m-a-dit",
@@ -8990,7 +9026,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1209159952
   },
   {
     "id": "eminem-lose-yourself",
@@ -9011,7 +9047,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 298829909
   },
   {
     "id": "indochine-j-ai-demande-a-la-lune",
@@ -9031,7 +9067,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 880679
   },
   {
     "id": "las-ketchup-the-ketchup-song-asereje",
@@ -9042,7 +9079,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1465685672
   },
   {
     "id": "marc-antoine-tant-besoin-de-toi",
@@ -9074,7 +9111,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440735156
   },
   {
     "id": "patrick-bruel-au-cafe-des-delices",
@@ -9105,7 +9142,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1734295932
   },
   {
     "id": "vanessa-carlton-a-thousand-miles",
@@ -9116,7 +9153,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1699263739
   },
   {
     "id": "50-cent-in-da-club",
@@ -9137,7 +9174,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440907563
   },
   {
     "id": "beyonce-crazy-in-love",
@@ -9158,7 +9195,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1505847770
   },
   {
     "id": "evanescence-bring-me-to-life",
@@ -9169,7 +9206,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 6810408195
   },
   {
     "id": "fatman-scoop-be-faithful",
@@ -9180,7 +9217,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1565838922
   },
   {
     "id": "florent-pagny-ma-liberte-de-penser",
@@ -9221,7 +9258,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 925664905
   },
   {
     "id": "lumidee-never-leave-you-uh-oooh-uh-oooh",
@@ -9232,7 +9269,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1451649260
   },
   {
     "id": "mickey-3d-respire",
@@ -9245,14 +9282,14 @@
     ]
   },
   {
-    "id": "neg-marrons-le-bilan",
+    "id": "nolwenn-leroy-casse",
     "annee": 2003,
-    "titre": "Le Bilan",
-    "artiste": "Nèg' Marrons",
+    "titre": "Cassé",
+    "artiste": "Nolwenn Leroy",
     "tags": [
       "fr"
     ],
-    "trackId": 268440902
+    "trackId": 1443521165
   },
   {
     "id": "outkast-hey-ya",
@@ -9283,7 +9320,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1652782418
   },
   {
     "id": "sniper-grave-dans-la-roche",
@@ -9323,7 +9360,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "amadou-beaux-dimanches",
@@ -9354,7 +9392,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 264025453
   },
   {
     "id": "calogero-si-seulement-je-pouvais-lui-manquer",
@@ -9395,7 +9433,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 309609899
   },
   {
     "id": "counting-crows-accidentally-in-love",
@@ -9406,7 +9444,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1453161613
   },
   {
     "id": "daddy-yankee-gasolina",
@@ -9417,7 +9455,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 6781413547
   },
   {
     "id": "danzel-pump-it-up",
@@ -9429,7 +9467,7 @@
       "be",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1459489910
   },
   {
     "id": "gwen-stefani-what-you-waiting-for",
@@ -9440,7 +9478,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440755769
   },
   {
     "id": "julie-zenatti-si-je-m-en-sors",
@@ -9472,7 +9510,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 275765380
   },
   {
     "id": "kyo-derniere-danse",
@@ -9493,7 +9531,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1714730699
   },
   {
     "id": "maroon-5-this-love",
@@ -9504,7 +9542,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1428782513
   },
   {
     "id": "martin-solveig-rejection",
@@ -9515,7 +9553,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1715302818
   },
   {
     "id": "nina-sky-move-ya-body",
@@ -9526,7 +9564,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1444178490
   },
   {
     "id": "papi-sanchez-enamorame",
@@ -9537,7 +9575,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 48703558
   },
   {
     "id": "sinsemilia-tout-le-bonheur-du-monde",
@@ -9579,7 +9617,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1694834627
   },
   {
     "id": "crazy-frog-axel-f",
@@ -9590,7 +9628,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 464566209
   },
   {
     "id": "daft-punk-technologic",
@@ -9601,7 +9639,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 696479088
   },
   {
     "id": "gorillaz-feel-good-inc",
@@ -9632,7 +9670,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1442623345
   },
   {
     "id": "la-caution-the-a-la-menthe",
@@ -9653,7 +9691,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1714730169
   },
   {
     "id": "lorie-sur-un-air-latino",
@@ -9664,7 +9702,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1714729726
   },
   {
     "id": "madonna-hung-up",
@@ -9685,7 +9723,17 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1444033888
+  },
+  {
+    "id": "projet-facteur-x-pom-pom-pom",
+    "annee": 2005,
+    "titre": "Pom pom pom",
+    "artiste": "Projet Facteur X²",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 405283747
   },
   {
     "id": "raphael-caravane",
@@ -9706,7 +9754,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440867324
   },
   {
     "id": "the-pussycat-dolls-don-t-cha",
@@ -9717,7 +9765,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1455130399
   },
   {
     "id": "vince-la-petite-culotte-la-goffa-lolita",
@@ -9749,7 +9797,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 173338963
   },
   {
     "id": "cassius-toop-toop",
@@ -9760,7 +9808,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1090991982
   },
   {
     "id": "christina-aguilera-ain-t-no-other-man",
@@ -9771,7 +9819,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 402298905
   },
   {
     "id": "diam-s-confessions-nocturnes",
@@ -9802,7 +9850,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1831792733
   },
   {
     "id": "gnarls-barkley-crazy",
@@ -9823,7 +9871,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1644133781
   },
   {
     "id": "john-dahlback-blink",
@@ -9834,7 +9882,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 269288667
   },
   {
     "id": "justin-timberlake-sexyback",
@@ -9845,7 +9893,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 400946435
   },
   {
     "id": "kamini-marly-gomont",
@@ -9876,7 +9924,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 91990183
   },
   {
     "id": "nelly-furtado-maneater",
@@ -9887,17 +9935,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "nolwenn-leroy-casse",
-    "annee": 2006,
-    "titre": "Cassé",
-    "artiste": "Nolwenn Leroy",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1443521165
+    "trackId": 1445131669
   },
   {
     "id": "renan-luce-les-voisines",
@@ -9918,7 +9956,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440866685
   },
   {
     "id": "shakira-hips-don-t-lie",
@@ -9939,7 +9977,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1442491770
   },
   {
     "id": "superbus-lola",
@@ -9970,7 +10008,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "yannick-noah-aux-arbres-citoyens",
@@ -9991,7 +10030,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 348366498
   },
   {
     "id": "amel-bent-ou-je-vais",
@@ -10012,7 +10051,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 356980430
   },
   {
     "id": "beyonce-beautiful-liar",
@@ -10023,7 +10062,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 218965128
   },
   {
     "id": "camille-le-festin",
@@ -10046,6 +10085,16 @@
     ]
   },
   {
+    "id": "fanny-j-ancree-a-ton-port",
+    "annee": 2007,
+    "titre": "Ancrée à ton port",
+    "artiste": "Fanny J",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 980124856
+  },
+  {
     "id": "fatal-bazooka-parle-a-ma-main",
     "annee": 2007,
     "titre": "Parle à ma main",
@@ -10064,7 +10113,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1619001760
   },
   {
     "id": "ida-corr-let-me-think-about-it",
@@ -10075,7 +10124,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 645664201
   },
   {
     "id": "leona-lewis-bleeding-love",
@@ -10097,7 +10146,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1074293267
   },
   {
     "id": "mark-ronson-valerie",
@@ -10118,7 +10167,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440803069
   },
   {
     "id": "mondotek-alive",
@@ -10129,7 +10178,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1442601414
   },
   {
     "id": "patrick-fiori-4-mots-sur-un-piano",
@@ -10160,7 +10209,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 275820157
   },
   {
     "id": "september-cry-for-you",
@@ -10171,7 +10220,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 380656414
   },
   {
     "id": "sheryfa-luna-il-avait-les-mots",
@@ -10202,7 +10251,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1443937888
   },
   {
     "id": "thomas-dutronc-j-aime-plus-paris",
@@ -10235,16 +10284,6 @@
     "trackId": 283568444
   },
   {
-    "id": "benabar-l-effet-papillon",
-    "annee": 2008,
-    "titre": "L'Effet papillon",
-    "artiste": "Bénabar",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 292220478
-  },
-  {
     "id": "beyonce-single-ladies-put-a-ring-on-it",
     "titre": "Single Ladies (Put a Ring on It)",
     "artiste": "Beyoncé",
@@ -10256,15 +10295,14 @@
     ]
   },
   {
-    "id": "c-ur-de-pirate-comme-des-enfants",
-    "titre": "Comme des enfants",
-    "artiste": "Cœur de pirate",
+    "id": "benabar-l-effet-papillon",
     "annee": 2008,
-    "trackId": 1713942728,
+    "titre": "L'Effet papillon",
+    "artiste": "Bénabar",
     "tags": [
-      "fr",
-      "qc"
-    ]
+      "fr"
+    ],
+    "trackId": 292220478
   },
   {
     "id": "coldplay-viva-la-vida",
@@ -10274,6 +10312,17 @@
     "trackId": 1122773680,
     "tags": [
       "int"
+    ]
+  },
+  {
+    "id": "c-ur-de-pirate-comme-des-enfants",
+    "titre": "Comme des enfants",
+    "artiste": "Cœur de pirate",
+    "annee": 2008,
+    "trackId": 1713942728,
+    "tags": [
+      "fr",
+      "qc"
     ]
   },
   {
@@ -10295,7 +10344,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1216949850
   },
   {
     "id": "gabriella-cilmi-sweet-about-me",
@@ -10306,7 +10355,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1444406524
   },
   {
     "id": "gregoire-toi-moi",
@@ -10327,7 +10376,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 253265993
   },
   {
     "id": "jason-mraz-i-m-yours",
@@ -10338,7 +10387,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 277636141
   },
   {
     "id": "katy-perry-i-kissed-a-girl",
@@ -10349,7 +10398,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1692814823
   },
   {
     "id": "lady-gaga-poker-face",
@@ -10370,7 +10419,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1445307325
   },
   {
     "id": "laurent-wolf-no-stress",
@@ -10382,7 +10431,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 279278223
   },
   {
     "id": "louisy-joseph-assis-par-terre",
@@ -10403,7 +10452,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 458933328
   },
   {
     "id": "psy-4-de-la-rime-le-temps-d-un-instant",
@@ -10424,7 +10473,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440624069
   },
   {
     "id": "bb-brunes-coups-et-blessures",
@@ -10445,7 +10494,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 308695536
   },
   {
     "id": "discobitch-c-est-beau-la-bourgeoisie",
@@ -10466,7 +10515,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1593095411
   },
   {
     "id": "flo-rida-right-round",
@@ -10477,7 +10526,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 308845873
   },
   {
     "id": "florent-mothe-l-assasymphonie",
@@ -10509,7 +10558,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 345717171
   },
   {
     "id": "jena-lee-j-aimerais-tellement",
@@ -10522,6 +10571,16 @@
     "trackId": 1443179149
   },
   {
+    "id": "joyce-jonathan-je-ne-sais-pas",
+    "annee": 2009,
+    "titre": "Je ne sais pas",
+    "artiste": "Joyce Jonathan",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1435611114
+  },
+  {
     "id": "kid-cudi-pursuit-of-happiness",
     "annee": 2009,
     "titre": "Pursuit of Happiness",
@@ -10530,7 +10589,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 5645023
   },
   {
     "id": "lady-gaga-bad-romance",
@@ -10551,7 +10611,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1445007713
   },
   {
     "id": "milow-ayo-technology",
@@ -10563,7 +10623,17 @@
       "be",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1824180109
+  },
+  {
+    "id": "pzk-les-filles-adorent",
+    "annee": 2009,
+    "titre": "Les filles adorent",
+    "artiste": "PZK",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 334821691
   },
   {
     "id": "pep-s-liberta",
@@ -10584,17 +10654,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "pzk-les-filles-adorent",
-    "annee": 2009,
-    "titre": "Les filles adorent",
-    "artiste": "PZK",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 334821691
+    "trackId": 326894019
   },
   {
     "id": "stromae-alors-on-danse",
@@ -10616,7 +10676,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1444603022
   },
   {
     "id": "the-black-eyed-peas-i-gotta-feeling",
@@ -10628,6 +10688,16 @@
       "int",
       "ambiance"
     ]
+  },
+  {
+    "id": "tom-frager-lady-melody",
+    "annee": 2009,
+    "titre": "Lady Melody",
+    "artiste": "Tom Frager",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1346821619
   },
   {
     "id": "adele-rolling-in-the-deep",
@@ -10648,7 +10718,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 368017285
   },
   {
     "id": "ben-l-oncle-soul-soulman",
@@ -10661,6 +10731,16 @@
     "trackId": 1443267862
   },
   {
+    "id": "brigitte-battez-vous",
+    "annee": 2010,
+    "titre": "Battez-vous",
+    "artiste": "Brigitte",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 429194978
+  },
+  {
     "id": "bruno-mars-just-the-way-you-are",
     "annee": 2010,
     "titre": "Just the Way You Are",
@@ -10669,7 +10749,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 578054244
   },
   {
     "id": "camelia-jordana-non-non-non-ecouter-barbara",
@@ -10680,7 +10760,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 362453671
   },
   {
     "id": "christophe-mae-tombe-sous-le-charme",
@@ -10691,7 +10771,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 642440831
   },
   {
     "id": "collectif-metisse-laisse-tomber-tes-problemes",
@@ -10706,13 +10786,14 @@
   {
     "id": "dj-antoine-welcome-to-st-tropez",
     "annee": 2010,
-    "titre": "Welcome to St. Tropez",
+    "titre": "Welcome to St. Tropez (DJ Antoine vs. Mad Mark Remix)",
     "artiste": "DJ Antoine",
     "tags": [
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "don-omar-danza-kuduro",
@@ -10723,7 +10804,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440781761
   },
   {
     "id": "duck-sauce-barbra-streisand",
@@ -10734,17 +10815,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "fanny-j-ancree-a-ton-port",
-    "annee": 2010,
-    "titre": "Ancrée à ton port",
-    "artiste": "Fanny J",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 980124856
+    "trackId": 1786856061
   },
   {
     "id": "geraldine-nakache-chanson-sur-une-drole-de-vie",
@@ -10757,16 +10828,6 @@
     "trackId": 361410642
   },
   {
-    "id": "joyce-jonathan-je-ne-sais-pas",
-    "annee": 2010,
-    "titre": "Je ne sais pas",
-    "artiste": "Joyce Jonathan",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1435611114
-  },
-  {
     "id": "justin-bieber-baby",
     "annee": 2010,
     "titre": "Baby",
@@ -10775,7 +10836,17 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440490612
+  },
+  {
+    "id": "l-algerino-sur-la-tete-de-ma-mere",
+    "annee": 2010,
+    "titre": "Sur la tête de ma mère",
+    "artiste": "L'Algérino",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 361551739
   },
   {
     "id": "martin-solveig-hello",
@@ -10786,7 +10857,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1717182909
   },
   {
     "id": "mohombi-bumpy-ride",
@@ -10798,7 +10869,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1443636801
   },
   {
     "id": "patrick-sebastien-la-fiesta",
@@ -10809,7 +10880,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1632207162
   },
   {
     "id": "shakira-waka-waka-this-time-for-africa",
@@ -10830,7 +10901,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1442389521
   },
   {
     "id": "the-black-eyed-peas-the-time-dirty-bit",
@@ -10841,17 +10912,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "tom-frager-lady-melody",
-    "annee": 2010,
-    "titre": "Lady Melody",
-    "artiste": "Tom Frager",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1346821619
+    "trackId": 1443076870
   },
   {
     "id": "yannick-noah-les-lionnes",
@@ -10862,7 +10923,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 269058619
   },
   {
     "id": "zaz-je-veux",
@@ -10915,17 +10976,6 @@
     "trackId": 1616195494
   },
   {
-    "id": "c-ur-de-pirate-place-de-la-republique",
-    "annee": 2011,
-    "titre": "Place de la République",
-    "artiste": "Cœur de pirate",
-    "tags": [
-      "fr",
-      "qc"
-    ],
-    "trackId": 627033352
-  },
-  {
     "id": "collectif-metisse-destination-rio",
     "annee": 2011,
     "titre": "Destination Rio",
@@ -10934,7 +10984,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1442721146
   },
   {
     "id": "colonel-reyel-toutes-les-nuits",
@@ -10955,7 +11005,18 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1680495268
+  },
+  {
+    "id": "c-ur-de-pirate-place-de-la-republique",
+    "annee": 2011,
+    "titre": "Place de la République",
+    "artiste": "Cœur de pirate",
+    "tags": [
+      "fr",
+      "qc"
+    ],
+    "trackId": 627033352
   },
   {
     "id": "david-guetta-titanium",
@@ -10967,17 +11028,6 @@
       "int",
       "ete"
     ]
-  },
-  {
-    "id": "fun-we-are-young",
-    "annee": 2011,
-    "titre": "We Are Young",
-    "artiste": "fun.",
-    "tags": [
-      "int",
-      "ete"
-    ],
-    "trackId": null
   },
   {
     "id": "gotye-somebody-that-i-used-to-know",
@@ -10998,7 +11048,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1739331847
   },
   {
     "id": "jennifer-lopez-on-the-floor",
@@ -11009,7 +11059,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440622264
   },
   {
     "id": "jessie-j-price-tag",
@@ -11033,16 +11083,6 @@
     ]
   },
   {
-    "id": "la-fouine-ma-meilleure",
-    "annee": 2011,
-    "titre": "Ma meilleure",
-    "artiste": "La Fouine",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 587468828
-  },
-  {
     "id": "lmfao-party-rock-anthem",
     "titre": "Party Rock Anthem",
     "artiste": "LMFAO",
@@ -11062,7 +11102,17 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1445840685
+  },
+  {
+    "id": "la-fouine-ma-meilleure",
+    "annee": 2011,
+    "titre": "Ma meilleure",
+    "artiste": "La Fouine",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 587468828
   },
   {
     "id": "maroon-5-moves-like-jagger",
@@ -11083,7 +11133,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1698503922
   },
   {
     "id": "mickael-miro-l-horloge-tourne",
@@ -11106,6 +11156,17 @@
     ]
   },
   {
+    "id": "moussier-tombola-logobitombo",
+    "annee": 2011,
+    "titre": "Logobitombo",
+    "artiste": "Moussier Tombola",
+    "tags": [
+      "fr",
+      "ete"
+    ],
+    "trackId": 464137213
+  },
+  {
     "id": "one-direction-what-makes-you-beautiful",
     "annee": 2011,
     "titre": "What Makes You Beautiful",
@@ -11115,7 +11176,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 452514301
   },
   {
     "id": "orelsan-la-terre-est-ronde",
@@ -11146,7 +11207,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 13529559
   },
   {
     "id": "shakira-rabiosa",
@@ -11158,7 +11220,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 888878526
   },
   {
     "id": "snoop-dogg-sweat",
@@ -11169,7 +11231,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 715890861
   },
   {
     "id": "stupeflip-stupeflip-vite",
@@ -11190,7 +11252,18 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1445152388
+  },
+  {
+    "id": "fun-we-are-young",
+    "annee": 2011,
+    "titre": "We Are Young",
+    "artiste": "fun.",
+    "tags": [
+      "int",
+      "ete"
+    ],
+    "trackId": 463207147
   },
   {
     "id": "adele-skyfall",
@@ -11211,18 +11284,19 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1023317265
   },
   {
     "id": "asaf-avidan-one-day-reckoning-song",
     "annee": 2012,
-    "titre": "One Day / Reckoning Song",
+    "titre": "One Day / Reckoning Song (Wankelmut Remix)",
     "artiste": "Asaf Avidan",
     "tags": [
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1470909129,
+    "deezerId": null
   },
   {
     "id": "c2c-happy",
@@ -11233,7 +11307,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1440863187
   },
   {
     "id": "collectif-metisse-c-est-la-vie",
@@ -11244,7 +11318,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1442955220
   },
   {
     "id": "flo-rida-whistle",
@@ -11255,7 +11329,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 521171772
   },
   {
     "id": "imagine-dragons-radioactive",
@@ -11286,7 +11360,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1442452725
   },
   {
     "id": "louis-delort-tomber-dans-ses-yeux",
@@ -11307,18 +11381,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "moussier-tombola-logobitombo",
-    "annee": 2012,
-    "titre": "Logobitombo",
-    "artiste": "Moussier Tombola",
-    "tags": [
-      "fr",
-      "ete"
-    ],
-    "trackId": 464137213
+    "trackId": 1583795252
   },
   {
     "id": "nicki-minaj-starships",
@@ -11329,18 +11392,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "pitbull-back-in-time",
-    "annee": 2012,
-    "titre": "Back in Time",
-    "artiste": "Pitbull",
-    "tags": [
-      "int",
-      "ambiance"
-    ],
-    "trackId": null
+    "trackId": 1651049880
   },
   {
     "id": "psy-gangnam-style",
@@ -11351,6 +11403,17 @@
     "tags": [
       "int"
     ]
+  },
+  {
+    "id": "pitbull-back-in-time",
+    "annee": 2012,
+    "titre": "Back in Time",
+    "artiste": "Pitbull",
+    "tags": [
+      "int",
+      "ambiance"
+    ],
+    "trackId": 512013248
   },
   {
     "id": "rihanna-diamonds",
@@ -11371,7 +11434,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1679539032
   },
   {
     "id": "swedish-house-mafia-don-t-you-worry-child",
@@ -11382,7 +11445,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 6799141858
   },
   {
     "id": "anais-delva-liberee-delivree",
@@ -11414,17 +11477,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "daft-punk-get-lucky",
-    "titre": "Get Lucky",
-    "artiste": "Daft Punk",
-    "annee": 2013,
-    "trackId": 636968288,
-    "tags": [
-      "int"
-    ]
+    "trackId": 1734194853
   },
   {
     "id": "dj-snake-turn-down-for-what",
@@ -11435,7 +11488,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 786489670
   },
   {
     "id": "dvbbs-tsunami",
@@ -11446,7 +11499,17 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1350838116
+  },
+  {
+    "id": "daft-punk-get-lucky",
+    "titre": "Get Lucky",
+    "artiste": "Daft Punk",
+    "annee": 2013,
+    "trackId": 636968288,
+    "tags": [
+      "int"
+    ]
   },
   {
     "id": "fauve-blizzard",
@@ -11517,7 +11580,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1710399704
   },
   {
     "id": "kelly-clarkson-underneath-the-tree",
@@ -11541,6 +11604,17 @@
     ]
   },
   {
+    "id": "major-lazer-watch-out-for-this-bumaye",
+    "annee": 2013,
+    "titre": "Watch Out for This (Bumaye)",
+    "artiste": "Major Lazer",
+    "tags": [
+      "int",
+      "ete"
+    ],
+    "trackId": 1327166999
+  },
+  {
     "id": "maitre-gims-bella",
     "titre": "Bella",
     "artiste": "Maître Gims",
@@ -11561,17 +11635,6 @@
     "trackId": 749310621
   },
   {
-    "id": "major-lazer-watch-out-for-this-bumaye",
-    "annee": 2013,
-    "titre": "Watch Out for This (Bumaye)",
-    "artiste": "Major Lazer",
-    "tags": [
-      "int",
-      "ete"
-    ],
-    "trackId": null
-  },
-  {
     "id": "naughty-boy-la-la-la",
     "annee": 2013,
     "titre": "La La La",
@@ -11580,7 +11643,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1445297154
   },
   {
     "id": "onerepublic-counting-stars",
@@ -11611,7 +11674,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1443223753
   },
   {
     "id": "stromae-papaoutai",
@@ -11647,6 +11710,16 @@
     ]
   },
   {
+    "id": "team-bs-team-bs",
+    "annee": 2013,
+    "titre": "Team BS",
+    "artiste": "Team BS",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 798562310
+  },
+  {
     "id": "vitaa-game-over",
     "annee": 2013,
     "titre": "Game Over",
@@ -11655,7 +11728,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1442911183
   },
   {
     "id": "ariana-grande-santa-tell-me",
@@ -11677,7 +11750,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1085549115
   },
   {
     "id": "black-m-sur-ma-route",
@@ -11688,16 +11761,6 @@
     "tags": [
       "fr"
     ]
-  },
-  {
-    "id": "brigitte-battez-vous",
-    "annee": 2014,
-    "titre": "Battez-vous",
-    "artiste": "Brigitte",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 429194978
   },
   {
     "id": "christine-and-the-queens-christine",
@@ -11728,7 +11791,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 6789220584
   },
   {
     "id": "dj-assad-li-tourner",
@@ -11759,7 +11822,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 858518123
   },
   {
     "id": "enrique-iglesias-bailando",
@@ -11770,7 +11833,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "frero-delavega-le-chant-des-sirenes",
@@ -11791,7 +11855,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 705812855
   },
   {
     "id": "iggy-azalea-fancy",
@@ -11802,7 +11866,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1443724795
   },
   {
     "id": "jessie-j-bang-bang",
@@ -11813,7 +11877,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1762837028
   },
   {
     "id": "keen-v-tahiti",
@@ -11824,7 +11888,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1509463990
   },
   {
     "id": "kendji-girac-andalouse",
@@ -11837,16 +11901,6 @@
     ]
   },
   {
-    "id": "l-algerino-sur-la-tete-de-ma-mere",
-    "annee": 2014,
-    "titre": "Sur la tête de ma mère",
-    "artiste": "L'Algérino",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 361551739
-  },
-  {
     "id": "lilly-wood-and-the-prick-prayer-in-c",
     "annee": 2014,
     "titre": "Prayer in C",
@@ -11855,7 +11909,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1806596669
   },
   {
     "id": "louane-je-vole",
@@ -11876,7 +11930,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1273987416
   },
   {
     "id": "mark-ronson-uptown-funk",
@@ -11892,13 +11946,14 @@
   {
     "id": "omi-cheerleader",
     "annee": 2014,
-    "titre": "Cheerleader",
+    "titre": "Cheerleader (Felix Jaehn Remix)",
     "artiste": "OMI",
     "tags": [
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1033360497,
+    "deezerId": null
   },
   {
     "id": "sam-smith-stay-with-me",
@@ -11919,7 +11974,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 882945383
   },
   {
     "id": "soprano-le-coach",
@@ -11930,7 +11985,7 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1439810777
   },
   {
     "id": "taylor-swift-shake-it-off",
@@ -11941,6 +11996,16 @@
     "tags": [
       "int"
     ]
+  },
+  {
+    "id": "vanessa-paradis-mi-amor",
+    "annee": 2014,
+    "titre": "Mi amor",
+    "artiste": "Vanessa Paradis",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1443169124
   },
   {
     "id": "vianney-pas-la",
@@ -11961,7 +12026,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 961298418
   },
   {
     "id": "adele-hello",
@@ -11992,7 +12057,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1478778523
   },
   {
     "id": "felix-jaehn-ain-t-nobody-loves-me-better",
@@ -12003,7 +12068,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1444888648
   },
   {
     "id": "jain-makeba",
@@ -12014,7 +12079,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1046165672
   },
   {
     "id": "justin-bieber-sorry",
@@ -12025,7 +12090,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440829610
   },
   {
     "id": "keen-v-rien-qu-une-fois",
@@ -12046,7 +12111,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440664824
   },
   {
     "id": "louane-jour-1",
@@ -12056,6 +12121,16 @@
     "trackId": 1799766694,
     "tags": [
       "fr"
+    ]
+  },
+  {
+    "id": "major-lazer-lean-on",
+    "titre": "Lean On",
+    "artiste": "Major Lazer & DJ Snake",
+    "annee": 2015,
+    "trackId": 1858200208,
+    "tags": [
+      "int"
     ]
   },
   {
@@ -12080,16 +12155,6 @@
     "trackId": 1442578433
   },
   {
-    "id": "major-lazer-lean-on",
-    "titre": "Lean On",
-    "artiste": "Major Lazer & DJ Snake",
-    "annee": 2015,
-    "trackId": 1858200208,
-    "tags": [
-      "int"
-    ]
-  },
-  {
     "id": "petit-biscuit-sunset-lover",
     "annee": 2015,
     "titre": "Sunset Lover",
@@ -12098,16 +12163,6 @@
       "fr"
     ],
     "trackId": 1111535562
-  },
-  {
-    "id": "team-bs-team-bs",
-    "annee": 2015,
-    "titre": "Team BS",
-    "artiste": "Team BS",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 798562310
   },
   {
     "id": "willy-william-ego",
@@ -12128,7 +12183,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1041127310
   },
   {
     "id": "amir-j-ai-cherche",
@@ -12139,7 +12194,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1161726923
   },
   {
     "id": "angelcy-laisser-faire",
@@ -12161,7 +12216,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1161504024
   },
   {
     "id": "calvin-harris-my-way",
@@ -12172,7 +12227,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1761396656
   },
   {
     "id": "drake-one-dance",
@@ -12183,7 +12238,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440841384
   },
   {
     "id": "fitz-and-the-tantrums-handclap",
@@ -12195,7 +12250,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1094696191
   },
   {
     "id": "galantis-no-money",
@@ -12206,7 +12261,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1093377466
   },
   {
     "id": "jonas-blue-perfect-strangers",
@@ -12217,7 +12272,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1437811945
   },
   {
     "id": "julien-dore-les-limites",
@@ -12228,7 +12283,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 310050590
   },
   {
     "id": "justin-timberlake-can-t-stop-the-feeling",
@@ -12251,7 +12306,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440894921
   },
   {
     "id": "polo-canopee",
@@ -12271,7 +12326,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 126902923
   },
   {
     "id": "sch-je-la-connais",
@@ -12281,7 +12337,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 125600956
   },
   {
     "id": "sia-cheap-thrills",
@@ -12322,7 +12379,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1607563416
   },
   {
     "id": "amir-longtemps",
@@ -12343,7 +12400,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 6798406167
   },
   {
     "id": "camila-cabello-havana",
@@ -12365,7 +12422,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 375689861
   },
   {
     "id": "ed-sheeran-shape-of-you",
@@ -12398,7 +12456,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1606809758
   },
   {
     "id": "keblack-j-ai-deconne",
@@ -12419,7 +12477,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1440907873
   },
   {
     "id": "lartiste-mafiosa",
@@ -12430,7 +12488,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1335713934
   },
   {
     "id": "luis-fonsi-despacito",
@@ -12452,18 +12510,19 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1447401618
   },
   {
     "id": "ofenbach-katchi",
     "annee": 2017,
-    "titre": "Katchi",
+    "titre": "Katchi (Ofenbach vs. Nick Waterhouse)",
     "artiste": "Ofenbach",
     "tags": [
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1272197019,
+    "deezerId": null
   },
   {
     "id": "orelsan-basique",
@@ -12484,7 +12543,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1229315050
   },
   {
     "id": "angele-ta-reine",
@@ -12537,7 +12596,18 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1233357214
+  },
+  {
+    "id": "bramsito-sale-mood",
+    "annee": 2018,
+    "titre": "Sale mood",
+    "artiste": "Bramsito",
+    "tags": [
+      "fr"
+    ],
+    "trackId": null,
+    "deezerId": 576963472
   },
   {
     "id": "clara-luciani-la-grenade",
@@ -12550,6 +12620,18 @@
     "trackId": 1557383508
   },
   {
+    "id": "dj-snake-taki-taki",
+    "annee": 2018,
+    "titre": "Taki Taki",
+    "artiste": "DJ Snake",
+    "tags": [
+      "int",
+      "ambiance"
+    ],
+    "trackId": null,
+    "deezerId": 716383912
+  },
+  {
     "id": "dadju-reine",
     "annee": 2018,
     "titre": "Reine",
@@ -12560,17 +12642,6 @@
     "trackId": 1440904214
   },
   {
-    "id": "dj-snake-taki-taki",
-    "annee": 2018,
-    "titre": "Taki Taki",
-    "artiste": "DJ Snake",
-    "tags": [
-      "int",
-      "ambiance"
-    ],
-    "trackId": null
-  },
-  {
     "id": "dynoro-in-my-mind",
     "annee": 2018,
     "titre": "In My Mind",
@@ -12579,18 +12650,19 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1390113209
   },
   {
     "id": "el-profesor-bella-ciao",
     "annee": 2018,
-    "titre": "Bella ciao",
+    "titre": "Bella ciao (Hugel Remix)",
     "artiste": "El Profesor",
     "tags": [
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1372331745,
+    "deezerId": null
   },
   {
     "id": "jain-alright",
@@ -12601,7 +12673,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1402698961
   },
   {
     "id": "l-imperatrice-agitations-tropicales",
@@ -12653,7 +12725,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1483982500
   },
   {
     "id": "panic-at-the-disco-high-hopes",
@@ -12664,7 +12736,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1361152303
   },
   {
     "id": "pedro-capo-calma",
@@ -12675,7 +12747,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1412993945
   },
   {
     "id": "soolking-balader",
@@ -12696,16 +12768,6 @@
       "fr"
     ],
     "trackId": 1309189593
-  },
-  {
-    "id": "vanessa-paradis-mi-amor",
-    "annee": 2018,
-    "titre": "Mi amor",
-    "artiste": "Vanessa Paradis",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 1443169124
   },
   {
     "id": "angele-balance-ton-quoi",
@@ -12740,16 +12802,6 @@
     ]
   },
   {
-    "id": "bramsito-sale-mood",
-    "annee": 2019,
-    "titre": "Sale mood",
-    "artiste": "Bramsito",
-    "tags": [
-      "fr"
-    ],
-    "trackId": null
-  },
-  {
     "id": "carla-bim-bam-toi",
     "annee": 2019,
     "titre": "Bim bam toi",
@@ -12758,7 +12810,18 @@
       "fr",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1512128306
+  },
+  {
+    "id": "dj-snake-loco-contigo",
+    "annee": 2019,
+    "titre": "Loco contigo",
+    "artiste": "DJ Snake",
+    "tags": [
+      "int",
+      "ete"
+    ],
+    "trackId": 1498387229
   },
   {
     "id": "daddy-yankee-con-calma",
@@ -12770,18 +12833,7 @@
       "ambiance",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "dj-snake-loco-contigo",
-    "annee": 2019,
-    "titre": "Loco contigo",
-    "artiste": "DJ Snake",
-    "tags": [
-      "int",
-      "ete"
-    ],
-    "trackId": null
+    "trackId": 1449106558
   },
   {
     "id": "dua-lipa-don-t-start-now",
@@ -12801,7 +12853,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1137683972
   },
   {
     "id": "heuss-l-enfoire-aristocrate",
@@ -12811,7 +12864,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 621314502
   },
   {
     "id": "justin-wellington-iko-iko-my-bestie",
@@ -12822,7 +12876,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1561810771
   },
   {
     "id": "maroon-5-memories",
@@ -12833,7 +12887,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1570532673
   },
   {
     "id": "master-kg-jerusalema",
@@ -12844,7 +12898,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1544489165
   },
   {
     "id": "nea-some-say",
@@ -12855,7 +12909,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1475786442
   },
   {
     "id": "nekfeu-dans-l-univers",
@@ -12865,7 +12919,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 698747302
   },
   {
     "id": "ninho-la-vie-qu-on-mene",
@@ -12885,17 +12940,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
-  },
-  {
-    "id": "projet-facteur-x-pom-pom-pom",
-    "annee": 2019,
-    "titre": "Pom pom pom",
-    "artiste": "Projet Facteur X²",
-    "tags": [
-      "fr"
-    ],
-    "trackId": 405283747
+    "trackId": null,
+    "deezerId": 2222984647
   },
   {
     "id": "regard-ride-it",
@@ -12906,7 +12952,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1472026722
   },
   {
     "id": "shawn-mendes-senorita",
@@ -12967,7 +13013,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 2191140397
   },
   {
     "id": "24kgoldn-mood",
@@ -12978,7 +13025,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1559066401
   },
   {
     "id": "ava-max-kings-et-queens",
@@ -12989,7 +13036,18 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1538214605
+  },
+  {
+    "id": "bts-dynamite",
+    "annee": 2020,
+    "titre": "Dynamite",
+    "artiste": "BTS",
+    "tags": [
+      "int",
+      "ambiance"
+    ],
+    "trackId": 1596532400
   },
   {
     "id": "ben-mazue-j-arrive",
@@ -13009,7 +13067,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1263170812
   },
   {
     "id": "bosh-djomb",
@@ -13019,18 +13078,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
-  },
-  {
-    "id": "bts-dynamite",
-    "annee": 2020,
-    "titre": "Dynamite",
-    "artiste": "BTS",
-    "tags": [
-      "int",
-      "ambiance"
-    ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "doja-cat-say-so",
@@ -13041,7 +13090,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1486465101
   },
   {
     "id": "dua-lipa-levitating",
@@ -13113,7 +13162,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1563230054
   },
   {
     "id": "the-black-eyed-peas-vida-loca",
@@ -13124,7 +13173,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1517676914
   },
   {
     "id": "the-weeknd-save-your-tears",
@@ -13135,7 +13184,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1505683980
   },
   {
     "id": "vianney-beau-papa",
@@ -13156,7 +13205,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1500820925
   },
   {
     "id": "alonzo-tout-va-bien",
@@ -13166,7 +13215,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1738308487
   },
   {
     "id": "angele-bruxelles-je-t-aime",
@@ -13198,7 +13248,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1591894448
   },
   {
     "id": "doja-cat-woman",
@@ -13209,7 +13259,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1573475829
   },
   {
     "id": "ed-sheeran-bad-habits",
@@ -13230,7 +13280,8 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1578986673,
+    "deezerId": null
   },
   {
     "id": "farruko-pepas",
@@ -13241,7 +13292,8 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1411181832
   },
   {
     "id": "gaulois-jolie",
@@ -13251,7 +13303,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 2097303087
   },
   {
     "id": "joel-corry-out-out",
@@ -13262,7 +13315,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1579553005
   },
   {
     "id": "juliette-armanet-le-dernier-jour-du-disco",
@@ -13303,18 +13356,20 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1279728532
   },
   {
     "id": "nathan-evans-wellerman",
     "annee": 2021,
-    "titre": "Wellerman",
+    "titre": "Wellerman (220 KID & Billen Ted Remix)",
     "artiste": "Nathan Evans",
     "tags": [
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": null
   },
   {
     "id": "olivia-rodrigo-drivers-license",
@@ -13335,7 +13390,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1565442736
   },
   {
     "id": "r3hab-rock-my-body",
@@ -13346,7 +13401,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1680572128
   },
   {
     "id": "shouse-love-tonight",
@@ -13357,7 +13412,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 6767137427
   },
   {
     "id": "stromae-sante",
@@ -13379,7 +13434,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1560635916
   },
   {
     "id": "the-kid-laroi-stay",
@@ -13401,7 +13456,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1579080968
   },
   {
     "id": "coi-leray-players",
@@ -13412,7 +13467,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1692467490
   },
   {
     "id": "david-guetta-i-m-good-blue",
@@ -13423,7 +13478,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1642788728
   },
   {
     "id": "harry-styles-as-it-was",
@@ -13444,7 +13499,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1617280597
   },
   {
     "id": "kungs-never-going-home",
@@ -13455,7 +13510,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1641470183
   },
   {
     "id": "lizzo-2-be-loved-am-i-ready",
@@ -13466,7 +13521,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1634655873
   },
   {
     "id": "lizzo-about-damn-time",
@@ -13477,7 +13532,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1619135106
   },
   {
     "id": "nathan-dawe-21-reasons",
@@ -13488,7 +13543,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1616716414
   },
   {
     "id": "pierre-de-maere-un-jour-je-marierai-un-ange",
@@ -13502,6 +13557,18 @@
     "trackId": 1653147063
   },
   {
+    "id": "rosalia-despecha",
+    "annee": 2022,
+    "titre": "Despechá",
+    "artiste": "ROSALÍA",
+    "tags": [
+      "int",
+      "ambiance"
+    ],
+    "trackId": null,
+    "deezerId": 1841999507
+  },
+  {
     "id": "raffa-fl-ritmo",
     "annee": 2022,
     "titre": "Ritmo",
@@ -13510,7 +13577,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1706092851
   },
   {
     "id": "rema-calm-down",
@@ -13521,7 +13588,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1683358629
   },
   {
     "id": "ronisia-atterrissage",
@@ -13532,7 +13599,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1600271678
   },
   {
     "id": "rosa-linn-snap",
@@ -13543,18 +13610,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
-  },
-  {
-    "id": "rosalia-despecha",
-    "annee": 2022,
-    "titre": "Despechá",
-    "artiste": "ROSALÍA",
-    "tags": [
-      "int",
-      "ambiance"
-    ],
-    "trackId": null
+    "trackId": 1746247823
   },
   {
     "id": "stromae-l-enfer",
@@ -13576,7 +13632,8 @@
       "fr",
       "be"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1674114617
   },
   {
     "id": "taylor-swift-anti-hero",
@@ -13596,7 +13653,8 @@
     "tags": [
       "fr"
     ],
-    "trackId": null
+    "trackId": null,
+    "deezerId": 1797023467
   },
   {
     "id": "aya-nakamura-baby",
@@ -13617,18 +13675,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
-  },
-  {
-    "id": "dermot-kennedy-kiss-me",
-    "annee": 2023,
-    "titre": "Kiss Me",
-    "artiste": "Dermot Kennedy",
-    "tags": [
-      "int",
-      "ete"
-    ],
-    "trackId": null
+    "trackId": 1716033386
   },
   {
     "id": "dj-snake-teka",
@@ -13639,7 +13686,18 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1740999778
+  },
+  {
+    "id": "dermot-kennedy-kiss-me",
+    "annee": 2023,
+    "titre": "Kiss Me",
+    "artiste": "Dermot Kennedy",
+    "tags": [
+      "int",
+      "ete"
+    ],
+    "trackId": 1690479519
   },
   {
     "id": "dua-lipa-dance-the-night",
@@ -13670,7 +13728,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1779558769
   },
   {
     "id": "kezah-mirador",
@@ -13704,17 +13762,6 @@
     ]
   },
   {
-    "id": "maneskin-baby-said",
-    "annee": 2023,
-    "titre": "Baby Said",
-    "artiste": "Måneskin",
-    "tags": [
-      "int",
-      "ete"
-    ],
-    "trackId": null
-  },
-  {
     "id": "miley-cyrus-flowers",
     "titre": "Flowers",
     "artiste": "Miley Cyrus",
@@ -13726,6 +13773,17 @@
     ]
   },
   {
+    "id": "maneskin-baby-said",
+    "annee": 2023,
+    "titre": "Baby Said",
+    "artiste": "Måneskin",
+    "tags": [
+      "int",
+      "ete"
+    ],
+    "trackId": 1659658724
+  },
+  {
     "id": "paul-russell-lil-boo-thang",
     "annee": 2023,
     "titre": "Lil Boo Thang",
@@ -13734,7 +13792,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1702576701
   },
   {
     "id": "peggy-gou-it-goes-like-nanana",
@@ -13745,7 +13803,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1735513169
   },
   {
     "id": "sia-gimme-love",
@@ -13756,7 +13814,7 @@
       "int",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1729487141
   },
   {
     "id": "zaho-de-sagazan-la-symphonie-des-eclairs",
@@ -13787,7 +13845,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1738370967
   },
   {
     "id": "billie-eilish-birds-of-a-feather",
@@ -13808,7 +13866,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1749608600
   },
   {
     "id": "karol-g-si-antes-te-hubiera-conocido",
@@ -13819,7 +13877,7 @@
       "int",
       "ambiance"
     ],
-    "trackId": null
+    "trackId": 1819545673
   },
   {
     "id": "lady-gaga-die-with-a-smile",
@@ -13850,7 +13908,7 @@
       "fr",
       "ete"
     ],
-    "trackId": null
+    "trackId": 1728420726
   },
   {
     "id": "rose-apt",

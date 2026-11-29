@@ -1,7 +1,7 @@
 # Liste « variété française » envoyée le 2026-11-29 (doublons du catalogue retirés)
 # année|titre|artiste|tags  — année = sortie originale du single
 2007|Où je vais|Amel Bent|fr
-2003|Le Bilan|Nèg' Marrons|fr
+2000|Le Bilan|Nèg' Marrons|fr
 2005|Un monde parfait|Ilona Mitrecey|fr
 2020|Djomb|Bosh|fr
 1967|Les Cactus|Jacques Dutronc|fr
@@ -27,7 +27,7 @@
 1977|Rockollection|Laurent Voulzy|fr
 2017|J'ai déconné|KeBlack|fr
 2006|Façon Sex|Tribal King|fr
-2014|Sur la tête de ma mère|L'Algérino|fr
+2010|Sur la tête de ma mère|L'Algérino|fr
 2011|La Suite|1995|fr
 2006|Les Voisines|Renan Luce|fr
 1999|Au nom de la rose|Moos|fr
@@ -46,7 +46,7 @@
 2019|Demain|PLK|fr
 2008|Assis par terre|Louisy Joseph|fr
 2015|Sunset Lover|Petit Biscuit|fr
-1982|Le Coup de folie|Thierry Pastor|fr
+1981|Le Coup de folie|Thierry Pastor|fr
 1989|Aimons-nous vivants|François Valéry|fr
 1969|Laisse-moi t'aimer|Mike Brant|fr
 1969|Tu veux ou tu veux pas|Marcel Zanini|fr
@@ -61,9 +61,9 @@
 1999|Mon pays|Faudel|fr
 1975|J'ai encore rêvé d'elle|Il était une fois|fr
 1974|Tu t'en vas|Alain Barrière & Noëlle Cordier|fr
-2010|Ancrée à ton port|Fanny J|fr
+2007|Ancrée à ton port|Fanny J|fr
 2016|Laisser faire|Angelcy|fr,be
-2006|Cassé|Nolwenn Leroy|fr
+2003|Cassé|Nolwenn Leroy|fr
 2021|Jolie|Gaulois|fr
 1963|Ma biche|Frank Alamo|fr
 1996|Voyage en Italie|Lilicub|fr
@@ -91,9 +91,9 @@
 2021|Secret|Louane|fr
 2007|J'aime plus Paris|Thomas Dutronc|fr
 1990|Le Paradis blanc|Michel Berger|fr
-2010|Lady Melody|Tom Frager|fr
+2009|Lady Melody|Tom Frager|fr
 2020|Mona Lisa|Booba|fr
-2019|Sale mood|Bramsito|fr
+2018|Sale mood|Bramsito|fr
 1967|La Dernière Valse|Mireille Mathieu|fr
 2021|Tout va bien|Alonzo|fr
 1962|Le Tourbillon|Jeanne Moreau|fr
@@ -107,7 +107,7 @@
 2020|1ère fois|Imen Es|fr
 2001|Comme un boomerang|Étienne Daho & Dani|fr
 1986|Boule de flipper|Corynne Charby|fr
-2018|Mi amor|Vanessa Paradis|fr
+2014|Mi amor|Vanessa Paradis|fr
 1986|Elle préfère l'amour en mer|Philippe Lavil|fr
 2004|Je viens du Sud|Chimène Badi|fr
 1982|Chante|Les Forbans|fr
@@ -154,10 +154,10 @@
 1997|Bye Bye|Ménélik|fr
 1997|Vivo per lei (Je vis pour elle)|Andrea Bocelli & Hélène Ségara|fr
 1980|Couleur menthe à l'eau|Eddy Mitchell|fr
-2015|Team BS|Team BS|fr
+2013|Team BS|Team BS|fr
 1971|Le temps est bon|Isabelle Pierre|fr,qc
 1992|Ce rêve bleu|Karine Costa & Paolo Domingo|fr
-1998|Raide dingue de toi|G Squad|fr
+1996|Raide dingue de toi|G Squad|fr
 1971|Isabelle je t'aime|Les Poppys|fr
 1982|Africa|Rose Laurens|fr
 1964|L'Amour comme à 16 ans|Marie Laforêt|fr
@@ -215,7 +215,7 @@
 1961|Santiano|Hugues Aufray|fr
 2016|Mon Everest|Soprano|fr
 1990|L'Amour à la machine|Alain Souchon|fr
-2019|Pom pom pom|Projet Facteur X²|fr
+2005|Pom pom pom|Projet Facteur X²|fr
 2005|La Goffa Lolita|Vincè la petite culotte|fr
 1993|Mangez-moi ! Mangez-moi !|Billy Ze Kick et les Gamins en Folie|fr
 1985|Trois nuits par semaine|Indochine|fr
@@ -229,11 +229,11 @@
 2012|Tomber dans ses yeux|Louis Delort & Camille Lou|fr
 2018|Agitations tropicales|L'Impératrice|fr
 2007|Parle à ma main|Fatal Bazooka|fr
-2010|Je ne sais pas|Joyce Jonathan|fr
+2009|Je ne sais pas|Joyce Jonathan|fr
 2011|PS : Je t'aime|Christophe Willem|fr
 2011|Stupeflip Vite !!!|Stupeflip|fr
 2010|Soulman|Ben l'Oncle Soul|fr
-2012|Logobitombo|Moussier Tombola|fr
+2011|Logobitombo|Moussier Tombola|fr
 1947|La Vie en rose|Édith Piaf|fr
 1962|La Belle Vie|Sacha Distel|fr
 2009|Coups et blessures|BB Brunes|fr
@@ -254,7 +254,7 @@
 2020|Dans mes bras|Kendji Girac & Dadju|fr
 2010|Éblouie par la nuit|Zaz|fr
 2014|Le Chant des sirènes|Fréro Delavega|fr
-2014|Battez-vous|Brigitte|fr
+2010|Battez-vous|Brigitte|fr
 2015|Bruxelles|Boulevard des Airs|fr
 1974|L'Île aux enfants|Anne Germain|fr
 1997|On ira|Jean-Jacques Goldman|fr

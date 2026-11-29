@@ -1,35 +1,40 @@
 /**
  * Contrôle des années d'un lot de chansons : compare l'année du catalogue à la plus ANCIENNE
- * date de sortie trouvée sur iTunes pour le même titre et le même artiste.
+ * date de sortie trouvée sur Deezer pour le même titre et le même artiste.
  *
- * iTunes date souvent les rééditions : une date iTunes plus récente que la nôtre est normale
- * pour les vieux titres. En revanche, une date iTunes plus ANCIENNE que la nôtre signale
- * presque toujours une erreur de notre côté ; pour les titres récents, un écart dans
- * l'autre sens est aussi suspect.
+ * Les plateformes datent souvent les rééditions : une date plus récente que la nôtre est normale
+ * pour les vieux titres. En revanche, une date plus ANCIENNE que la nôtre signale presque
+ * toujours une erreur de notre côté ; pour les titres récents, un écart dans l'autre sens est
+ * aussi suspect. Ne modifie rien : écrit un rapport <lot>.annees.txt à relire.
  *
  *   npx tsx scripts/verifier-annees.ts scripts/ajouts/variete-francaise-1.txt
  */
 import { readFileSync, writeFileSync } from 'node:fs';
-import { accordArtiste, artistePrincipal, coeurDuTitre, normaliser } from './resolve-tracks';
 import { lireLigne } from './add-songs';
+import { accordArtiste, artistePrincipal, coeurDuTitre, normaliser } from './resolve-tracks';
 
-interface Item {
-  trackName: string;
-  artistName: string;
-  releaseDate: string;
-  collectionName?: string;
+interface Piste {
+  id: number;
+  title: string;
+  artist: { name: string };
 }
 
 const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function chercher(terme: string): Promise<Item[]> {
-  const url = `https://itunes.apple.com/search?term=${encodeURIComponent(terme)}&country=FR&media=music&entity=song&limit=50`;
+async function api<T>(url: string): Promise<T | null> {
   for (let essai = 0; essai < 4; essai++) {
-    const r = await fetch(url);
-    if (r.ok) return ((await r.json()) as { results: Item[] }).results;
-    await pause(10_000 * (essai + 1));
+    try {
+      const r = await fetch(url);
+      if (r.ok) {
+        const d = (await r.json()) as T & { error?: { code: number } };
+        if (!d.error) return d;
+      }
+    } catch {
+      /* réseau : on réessaie */
+    }
+    await pause(3000 * (essai + 1));
   }
-  return [];
+  return null;
 }
 
 async function main() {
@@ -42,24 +47,34 @@ async function main() {
   for (const ligne of lignes) {
     i++;
     const s = lireLigne(ligne);
-    const res = await chercher(`${artistePrincipal(s.artiste)} ${coeurDuTitre(s.titre)}`);
+    const artiste = artistePrincipal(s.artiste);
     const titre = normaliser(coeurDuTitre(s.titre));
-    const annees = res
-      .filter((r) => normaliser(coeurDuTitre(r.trackName)) === titre)
-      .filter((r) => accordArtiste(s.artiste, r.artistName, artistePrincipal(r.artistName)) !== null)
-      .map((r) => Number(r.releaseDate.slice(0, 4)))
-      .filter((a) => a > 1900);
+    const res = await api<{ data: Piste[] }>(
+      `https://api.deezer.com/search?q=${encodeURIComponent(`artist:"${artiste}" track:"${coeurDuTitre(s.titre)}"`)}&limit=50`,
+    );
+    const pistes = (res?.data ?? [])
+      .filter((p) => normaliser(coeurDuTitre(p.title)) === titre)
+      .filter((p) => accordArtiste(artiste, normaliser(p.artist.name), artistePrincipal(p.artist.name)) !== null)
+      .slice(0, 12);
+    const annees: number[] = [];
+    for (const p of pistes) {
+      const d = await api<{ release_date?: string }>(`https://api.deezer.com/track/${p.id}`);
+      const a = Number(d?.release_date?.slice(0, 4));
+      if (a > 1900) annees.push(a);
+      await pause(120);
+    }
     const min = annees.length ? Math.min(...annees) : null;
     let verdict = 'ok';
     if (min === null) verdict = 'introuvable';
-    else if (min < s.annee) verdict = `ITUNES PLUS ANCIEN (${min})`;
-    else if (s.annee >= 1995 && min > s.annee + 1) verdict = `itunes plus récent (${min})`;
-    const l = `${verdict.padEnd(26)} ${s.annee} ${s.artiste} – ${s.titre}`;
+    else if (min < s.annee) verdict = `PLUS ANCIEN SUR DEEZER (${min})`;
+    else if (s.annee >= 1995 && min > s.annee + 1) verdict = `plus récent sur Deezer (${min})`;
+    const l = `${verdict.padEnd(30)} ${s.annee} ${s.artiste} – ${s.titre}`;
     if (verdict !== 'ok') console.log(`[${i}/${lignes.length}] ${l}`);
     rapport.push(l);
-    await pause(3200);
+    await pause(150);
   }
   writeFileSync(source.replace(/\.txt$/, '.annees.txt'), rapport.join('\n') + '\n');
+  console.log('Terminé.');
 }
 
 void main();

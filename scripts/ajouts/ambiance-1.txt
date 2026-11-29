@@ -102,7 +102,7 @@
 1972|Love Train|The O'Jays|int,ambiance
 1980|La Chevauchée du Capitaine Flam|Richard Simon|fr,ambiance
 1983|Inspecteur Gadget|Jacques Cardona|fr,ambiance
-2017|Katchi|Ofenbach|int,ambiance
+2017|Katchi (Ofenbach vs. Nick Waterhouse)|Ofenbach|int,ambiance
 2012|Happiness|Sam Sparro|int,ambiance
 2002|Stach Stach|Bratisla Boys|fr,ambiance
 1994|Get-A-Way|Maxx|int,ambiance
@@ -188,7 +188,7 @@
 2012|Positif|Matt Houston|fr,ambiance
 1993|Whoomp! (There It Is)|Tag Team|int,ambiance
 1998|Up & Down|Vengaboys|int,ambiance
-2014|Cheerleader|OMI|int,ambiance
+2014|Cheerleader (Felix Jaehn Remix)|OMI|int,ambiance
 2012|Back in Time|Pitbull|int,ambiance
 1993|Torremolinos|Sttellla|fr,be,ambiance
 1978|Da Ya Think I'm Sexy?|Rod Stewart|int,ambiance
@@ -206,7 +206,7 @@
 1998|Feel It|The Tamperer|int,ambiance
 1995|Push the Feeling On|Nightcrawlers|int,ambiance
 2016|HandClap|Fitz and the Tantrums|int,ambiance
-2018|Bella ciao|El Profesor|int,ambiance
+2018|Bella ciao (Hugel Remix)|El Profesor|int,ambiance
 2007|Destination Calabria|Alex Gaudino|int,ambiance
 2012|C'est la vie|Collectif Métissé|fr,ambiance
 2006|Sorry|Madonna|int,ambiance
@@ -283,7 +283,7 @@
 1995|Back for Good|Take That|int,ambiance
 1980|Ma quale idea|Pino D'Angiò|int,ambiance
 2023|Stumblin' In|CYRIL|int,ambiance
-2021|Wellerman|Nathan Evans|int,ambiance
+2021|Wellerman (220 KID & Billen Ted Remix)|Nathan Evans|int,ambiance
 2013|Turn Down for What|DJ Snake & Lil Jon|int,ambiance
 2014|Englishman in New York|Cris Cab|int,ambiance
 1968|Ob-La-Di, Ob-La-Da|The Beatles|int,ambiance

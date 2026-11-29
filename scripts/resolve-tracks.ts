@@ -167,7 +167,11 @@ export function score(c: Chanson, r: ResultatItunes): number | null {
 
   // Ce qui dépasse du titre attendu (parenthèses, suffixes) ne doit pas signaler une autre version.
   const surplus = r.trackName.replace(/^[^([-]*/, '');
-  if (INTERDITS.test(surplus) || INTERDITS.test(r.collectionName ?? '')) return null;
+  // Une mention interdite (remix…) est acceptée si le titre du catalogue la nomme : certains tubes sont un remix
+  // (« Cheerleader (Felix Jaehn Remix) »). La mention exacte doit alors figurer dans le titre trouvé.
+  const remixVoulu = INTERDITS.test(c.titre);
+  if (remixVoulu && !normaliser(r.trackName).includes(normaliser(c.titre.replace(/^[^([]*/, '').replace(/[()[\]]/g, '')))) return null;
+  if (!remixVoulu && (INTERDITS.test(surplus) || INTERDITS.test(r.collectionName ?? ''))) return null;
   if (mentionsDouteuses(r.trackName, c.titre).length) return null;
 
   let s = accord;

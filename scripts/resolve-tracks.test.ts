@@ -90,3 +90,17 @@ describe('cas réels relevés à l’audit', () => {
     expect(mentionsDouteuses('Zitti e buoni (Eurovision 2021 - Italy)', 'Zitti e buoni')).toEqual([]);
   });
 });
+
+describe('tubes qui sont un remix', () => {
+  const c = { id: 'x', titre: 'Cheerleader (Felix Jaehn Remix)', artiste: 'OMI', annee: 2014, trackId: null, tags: [] };
+  const r = (trackName: string) => ({ trackId: 1, kind: 'song', previewUrl: 'u', artistName: 'OMI', trackName, collectionName: 'Me 4 U' });
+  it('accepte le remix nommé dans le titre du catalogue', () => {
+    expect(score(c, r('Cheerleader (Felix Jaehn Remix) [Radio Edit]'))).not.toBeNull();
+  });
+  it('refuse un autre remix', () => {
+    expect(score(c, r('Cheerleader (Ricky Remix)'))).toBeNull();
+  });
+  it('refuse toujours les remix pour un titre normal', () => {
+    expect(score({ ...c, titre: 'Cheerleader' }, r('Cheerleader (Felix Jaehn Remix)'))).toBeNull();
+  });
+});
