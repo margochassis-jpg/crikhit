@@ -1,0 +1,23 @@
+# Crik'Hit — réglages pour un hébergement Apache (dépôt FTP). Ignoré par GitHub Pages.
+
+# Type MIME du manifest PWA
+AddType application/manifest+json .webmanifest
+
+# Le service worker et la page d'accueil ne doivent pas rester en cache :
+# sinon les mises à jour du jeu n'arrivent pas sur l'iPad.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|png|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # En dernier pour l'emporter sur la règle précédente :
+  <FilesMatch "^(sw\.js|index\.html|registerSW\.js|manifest\.webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+# Forcer HTTPS (obligatoire pour installer la PWA sur l'iPad)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>

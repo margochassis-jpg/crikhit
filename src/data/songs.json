@@ -1,0 +1,5918 @@
+[
+  {
+    "id": "edith-piaf-l-hymne-a-l-amour",
+    "titre": "L'Hymne à l'amour",
+    "artiste": "Édith Piaf",
+    "annee": 1950,
+    "trackId": 530319573,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "edith-piaf-padam-padam",
+    "titre": "Padam… padam…",
+    "artiste": "Édith Piaf",
+    "annee": 1951,
+    "trackId": 591787450,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "georges-brassens-le-gorille",
+    "titre": "Le Gorille",
+    "artiste": "Georges Brassens",
+    "annee": 1952,
+    "trackId": 1400927191,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "georges-brassens-la-mauvaise-reputation",
+    "titre": "La Mauvaise Réputation",
+    "artiste": "Georges Brassens",
+    "annee": 1952,
+    "trackId": 1400927047,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bill-haley-rock-around-the-clock",
+    "titre": "Rock Around the Clock",
+    "artiste": "Bill Haley & His Comets",
+    "annee": 1954,
+    "trackId": 1859012150,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "rosemary-clooney-mambo-italiano",
+    "titre": "Mambo Italiano",
+    "artiste": "Rosemary Clooney",
+    "annee": 1954,
+    "trackId": 912741248,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "little-richard-tutti-frutti",
+    "titre": "Tutti Frutti",
+    "artiste": "Little Richard",
+    "annee": 1955,
+    "trackId": 1440936639,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-platters-only-you-and-you-alone",
+    "titre": "Only You (And You Alone)",
+    "artiste": "The Platters",
+    "annee": 1955,
+    "trackId": 1017391300,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "carl-perkins-blue-suede-shoes",
+    "titre": "Blue Suede Shoes",
+    "artiste": "Carl Perkins",
+    "annee": 1956,
+    "trackId": 1890339100,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dalida-bambino",
+    "titre": "Bambino",
+    "artiste": "Dalida",
+    "annee": 1956,
+    "trackId": 1442705839,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "doris-day-que-sera-sera-whatever-will-be-will-be",
+    "titre": "Que Sera, Sera (Whatever Will Be, Will Be)",
+    "artiste": "Doris Day",
+    "annee": 1956,
+    "trackId": 921229372,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-heartbreak-hotel",
+    "titre": "Heartbreak Hotel",
+    "artiste": "Elvis Presley",
+    "annee": 1956,
+    "trackId": 1880565693,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-hound-dog",
+    "titre": "Hound Dog",
+    "artiste": "Elvis Presley",
+    "annee": 1956,
+    "trackId": 1032724281,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-love-me-tender",
+    "titre": "Love Me Tender",
+    "artiste": "Elvis Presley",
+    "annee": 1956,
+    "trackId": 1032724358,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "jacques-brel-quand-on-n-a-que-l-amour",
+    "titre": "Quand on n'a que l'amour",
+    "artiste": "Jacques Brel",
+    "annee": 1956,
+    "trackId": 1617138044,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "bobby-helms-jingle-bell-rock",
+    "titre": "Jingle Bell Rock",
+    "artiste": "Bobby Helms",
+    "annee": 1957,
+    "trackId": 1358462132,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "buddy-holly-peggy-sue",
+    "titre": "Peggy Sue",
+    "artiste": "Buddy Holly",
+    "annee": 1957,
+    "trackId": 1021294271,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-jailhouse-rock",
+    "titre": "Jailhouse Rock",
+    "artiste": "Elvis Presley",
+    "annee": 1957,
+    "trackId": 1106775198,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-blue-christmas",
+    "titre": "Blue Christmas",
+    "artiste": "Elvis Presley",
+    "annee": 1957,
+    "trackId": 676288368,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "jerry-lee-lewis-great-balls-of-fire",
+    "titre": "Great Balls of Fire",
+    "artiste": "Jerry Lee Lewis",
+    "annee": 1957,
+    "trackId": 1016490097,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "paul-anka-diana",
+    "titre": "Diana",
+    "artiste": "Paul Anka",
+    "annee": 1957,
+    "trackId": 913531137,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-everly-brothers-bye-bye-love",
+    "titre": "Bye Bye Love",
+    "artiste": "The Everly Brothers",
+    "annee": 1957,
+    "trackId": 213606221,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "brenda-lee-rockin-around-the-christmas-tree",
+    "titre": "Rockin' Around the Christmas Tree",
+    "artiste": "Brenda Lee",
+    "annee": 1958,
+    "trackId": 571007322,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "chuck-berry-johnny-b-goode",
+    "titre": "Johnny B. Goode",
+    "artiste": "Chuck Berry",
+    "annee": 1958,
+    "trackId": 1425230917,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "domenico-modugno-nel-blu-dipinto-di-blu-volare",
+    "titre": "Nel blu dipinto di blu (Volare)",
+    "artiste": "Domenico Modugno",
+    "annee": 1958,
+    "trackId": 925818000,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "eddie-cochran-summertime-blues",
+    "titre": "Summertime Blues",
+    "artiste": "Eddie Cochran",
+    "annee": 1958,
+    "trackId": 1444140830,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "peggy-lee-fever",
+    "titre": "Fever",
+    "artiste": "Peggy Lee",
+    "annee": 1958,
+    "trackId": 716632560,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ritchie-valens-la-bamba",
+    "titre": "La Bamba",
+    "artiste": "Ritchie Valens",
+    "annee": 1958,
+    "trackId": 330465339,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "serge-gainsbourg-le-poinconneur-des-lilas",
+    "titre": "Le Poinçonneur des Lilas",
+    "artiste": "Serge Gainsbourg",
+    "annee": 1958,
+    "trackId": 1391621158,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bobby-darin-dream-lover",
+    "titre": "Dream Lover",
+    "artiste": "Bobby Darin",
+    "annee": 1959,
+    "trackId": 920768275,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "edith-piaf-milord",
+    "titre": "Milord",
+    "artiste": "Édith Piaf",
+    "annee": 1959,
+    "trackId": 918681794,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-brel-ne-me-quitte-pas",
+    "titre": "Ne me quitte pas",
+    "artiste": "Jacques Brel",
+    "annee": 1959,
+    "trackId": 1188726048,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "charles-aznavour-tu-t-laisses-aller",
+    "titre": "Tu t'laisses aller",
+    "artiste": "Charles Aznavour",
+    "annee": 1960,
+    "trackId": 464553249,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "charles-aznavour-je-m-voyais-deja",
+    "titre": "Je m'voyais déjà",
+    "artiste": "Charles Aznavour",
+    "annee": 1960,
+    "trackId": 1743408953,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "chubby-checker-the-twist",
+    "titre": "The Twist",
+    "artiste": "Chubby Checker",
+    "annee": 1960,
+    "trackId": 1531774328,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "edith-piaf-non-je-ne-regrette-rien",
+    "titre": "Non, je ne regrette rien",
+    "artiste": "Édith Piaf",
+    "annee": 1960,
+    "trackId": 591787437,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "ray-charles-georgia-on-my-mind",
+    "titre": "Georgia on My Mind",
+    "artiste": "Ray Charles",
+    "annee": 1960,
+    "trackId": 476390356,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ben-e-king-stand-by-me",
+    "titre": "Stand by Me",
+    "artiste": "Ben E. King",
+    "annee": 1961,
+    "trackId": 880423676,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "chubby-checker-let-s-twist-again",
+    "titre": "Let's Twist Again",
+    "artiste": "Chubby Checker",
+    "annee": 1961,
+    "trackId": 1443091056,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elvis-presley-can-t-help-falling-in-love",
+    "titre": "Can't Help Falling in Love",
+    "artiste": "Elvis Presley",
+    "annee": 1961,
+    "trackId": 951228445,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-retiens-la-nuit",
+    "titre": "Retiens la nuit",
+    "artiste": "Johnny Hallyday",
+    "annee": 1961,
+    "trackId": 1440856581,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "ray-charles-hit-the-road-jack",
+    "titre": "Hit the Road Jack",
+    "artiste": "Ray Charles",
+    "annee": 1961,
+    "trackId": 903334778,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "claude-francois-belles-belles-belles",
+    "titre": "Belles ! Belles ! Belles !",
+    "artiste": "Claude François",
+    "annee": 1962,
+    "trackId": 897291352,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "francoise-hardy-tous-les-garcons-et-les-filles",
+    "titre": "Tous les garçons et les filles",
+    "artiste": "Françoise Hardy",
+    "annee": 1962,
+    "trackId": 1641552313,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-brel-le-plat-pays",
+    "titre": "Le Plat Pays",
+    "artiste": "Jacques Brel",
+    "annee": 1962,
+    "trackId": 1440651729,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "brigitte-bardot-la-madrague",
+    "titre": "La Madrague",
+    "artiste": "Brigitte Bardot",
+    "annee": 1963,
+    "trackId": 1442566360,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "charles-aznavour-for-me-formidable",
+    "titre": "For me formidable",
+    "artiste": "Charles Aznavour",
+    "annee": 1963,
+    "trackId": 1743409343,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "darlene-love-christmas-baby-please-come-home",
+    "titre": "Christmas (Baby Please Come Home)",
+    "artiste": "Darlene Love",
+    "annee": 1963,
+    "trackId": 725784311,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-da-dou-ron-ron",
+    "titre": "Da dou ron ron",
+    "artiste": "Johnny Hallyday",
+    "annee": 1963,
+    "trackId": 1444182616,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "serge-gainsbourg-la-javanaise",
+    "titre": "La Javanaise",
+    "artiste": "Serge Gainsbourg",
+    "annee": 1963,
+    "trackId": 1399081515,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "sheila-l-ecole-est-finie",
+    "titre": "L'école est finie",
+    "artiste": "Sheila",
+    "annee": 1963,
+    "trackId": 203121251,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-beach-boys-surfin-u-s-a",
+    "titre": "Surfin' U.S.A.",
+    "artiste": "The Beach Boys",
+    "annee": 1963,
+    "trackId": 716001672,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-twist-and-shout",
+    "titre": "Twist and Shout",
+    "artiste": "The Beatles",
+    "annee": 1963,
+    "trackId": 1441165136,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-she-loves-you",
+    "titre": "She Loves You",
+    "artiste": "The Beatles",
+    "annee": 1963,
+    "trackId": 1441133611,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-i-want-to-hold-your-hand",
+    "titre": "I Want to Hold Your Hand",
+    "artiste": "The Beatles",
+    "annee": 1963,
+    "trackId": 1468023761,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-ronettes-be-my-baby",
+    "titre": "Be My Baby",
+    "artiste": "The Ronettes",
+    "annee": 1963,
+    "trackId": 518081286,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-ronettes-sleigh-ride",
+    "titre": "Sleigh Ride",
+    "artiste": "The Ronettes",
+    "annee": 1963,
+    "trackId": 336037282,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "charles-aznavour-hier-encore",
+    "titre": "Hier encore",
+    "artiste": "Charles Aznavour",
+    "annee": 1964,
+    "trackId": 1770780582,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "francoise-hardy-mon-amie-la-rose",
+    "titre": "Mon amie la rose",
+    "artiste": "Françoise Hardy",
+    "annee": 1964,
+    "trackId": 268219908,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "georges-brassens-les-copains-d-abord",
+    "titre": "Les Copains d'abord",
+    "artiste": "Georges Brassens",
+    "annee": 1964,
+    "trackId": 1444007586,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-le-penitencier",
+    "titre": "Le Pénitencier",
+    "artiste": "Johnny Hallyday",
+    "annee": 1964,
+    "trackId": 1444098006,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "martha-and-the-vandellas-dancing-in-the-street",
+    "titre": "Dancing in the Street",
+    "artiste": "Martha and the Vandellas",
+    "annee": 1964,
+    "trackId": 533770639,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "petula-clark-downtown",
+    "titre": "Downtown",
+    "artiste": "Petula Clark",
+    "annee": 1964,
+    "trackId": 1676489651,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "roy-orbison-oh-pretty-woman",
+    "titre": "Oh, Pretty Woman",
+    "artiste": "Roy Orbison",
+    "annee": 1964,
+    "trackId": 304582644,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "serge-gainsbourg-couleur-cafe",
+    "titre": "Couleur café",
+    "artiste": "Serge Gainsbourg",
+    "annee": 1964,
+    "trackId": 1399081525,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "sylvie-vartan-la-plus-belle-pour-aller-danser",
+    "titre": "La plus belle pour aller danser",
+    "artiste": "Sylvie Vartan",
+    "annee": 1964,
+    "trackId": 1755356831,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-animals-the-house-of-the-rising-sun",
+    "titre": "The House of the Rising Sun",
+    "artiste": "The Animals",
+    "annee": 1964,
+    "trackId": 697238871,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-kinks-you-really-got-me",
+    "titre": "You Really Got Me",
+    "artiste": "The Kinks",
+    "annee": 1964,
+    "trackId": 1436281753,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-temptations-my-girl",
+    "titre": "My Girl",
+    "artiste": "The Temptations",
+    "annee": 1964,
+    "trackId": 1423301921,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "barbara-gottingen",
+    "titre": "Göttingen",
+    "artiste": "Barbara",
+    "annee": 1965,
+    "trackId": 1444122232,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "charles-aznavour-la-boheme",
+    "titre": "La Bohème",
+    "artiste": "Charles Aznavour",
+    "annee": 1965,
+    "trackId": 1743413442,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "christophe-aline",
+    "titre": "Aline",
+    "artiste": "Christophe",
+    "annee": 1965,
+    "trackId": 1434429669,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "france-gall-poupee-de-cire-poupee-de-son",
+    "titre": "Poupée de cire, poupée de son",
+    "artiste": "France Gall",
+    "annee": 1965,
+    "trackId": 6817066859,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-brel-ces-gens-la",
+    "titre": "Ces gens-là",
+    "artiste": "Jacques Brel",
+    "annee": 1965,
+    "trackId": 1443144721,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "james-brown-i-got-you-i-feel-good",
+    "titre": "I Got You (I Feel Good)",
+    "artiste": "James Brown",
+    "annee": 1965,
+    "trackId": 1434916901,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "simon-the-sound-of-silence",
+    "titre": "The Sound of Silence",
+    "artiste": "Simon & Garfunkel",
+    "annee": 1965,
+    "trackId": 551039992,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-help",
+    "titre": "Help!",
+    "artiste": "The Beatles",
+    "annee": 1965,
+    "trackId": 1441164536,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-yesterday",
+    "titre": "Yesterday",
+    "artiste": "The Beatles",
+    "annee": 1965,
+    "trackId": 1441133496,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-mamas-california-dreamin",
+    "titre": "California Dreamin'",
+    "artiste": "The Mamas & the Papas",
+    "annee": 1965,
+    "trackId": 1440796325,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-righteous-brothers-unchained-melody",
+    "titre": "Unchained Melody",
+    "artiste": "The Righteous Brothers",
+    "annee": 1965,
+    "trackId": 1487452451,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-rolling-stones-i-can-t-get-no-satisfaction",
+    "titre": "(I Can't Get No) Satisfaction",
+    "artiste": "The Rolling Stones",
+    "annee": 1965,
+    "trackId": 1469560209,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "antoine-les-elucubrations-d-antoine",
+    "titre": "Les Élucubrations d'Antoine",
+    "artiste": "Antoine",
+    "annee": 1966,
+    "trackId": 1874930144,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bobby-hebb-sunny",
+    "titre": "Sunny",
+    "artiste": "Bobby Hebb",
+    "annee": 1966,
+    "trackId": 1440918584,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "frank-sinatra-strangers-in-the-night",
+    "titre": "Strangers in the Night",
+    "artiste": "Frank Sinatra",
+    "annee": 1966,
+    "trackId": 1443424289,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "jacques-dutronc-les-play-boys",
+    "titre": "Les Play-boys",
+    "artiste": "Jacques Dutronc",
+    "annee": 1966,
+    "trackId": 271049022,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-dutronc-et-moi-et-moi-et-moi",
+    "titre": "Et moi, et moi, et moi",
+    "artiste": "Jacques Dutronc",
+    "annee": 1966,
+    "trackId": 270985207,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "mireille-mathieu-mon-credo",
+    "titre": "Mon crédo",
+    "artiste": "Mireille Mathieu",
+    "annee": 1966,
+    "trackId": 1545074368,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "nancy-sinatra-these-boots-are-made-for-walkin",
+    "titre": "These Boots Are Made for Walkin'",
+    "artiste": "Nancy Sinatra",
+    "annee": 1966,
+    "trackId": 720559406,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sheila-bang-bang",
+    "titre": "Bang Bang",
+    "artiste": "Sheila",
+    "annee": 1966,
+    "trackId": 203121307,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-beach-boys-good-vibrations",
+    "titre": "Good Vibrations",
+    "artiste": "The Beach Boys",
+    "annee": 1966,
+    "trackId": 725819811,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-yellow-submarine",
+    "titre": "Yellow Submarine",
+    "artiste": "The Beatles",
+    "annee": 1966,
+    "trackId": 1643396123,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-monkees-i-m-a-believer",
+    "titre": "I'm a Believer",
+    "artiste": "The Monkees",
+    "annee": 1966,
+    "trackId": 176080628,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-rolling-stones-paint-it-black",
+    "titre": "Paint It Black",
+    "artiste": "The Rolling Stones",
+    "annee": 1966,
+    "trackId": 1440745782,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-troggs-wild-thing",
+    "titre": "Wild Thing",
+    "artiste": "The Troggs",
+    "annee": 1966,
+    "trackId": 1475182476,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "aretha-franklin-respect",
+    "titre": "Respect",
+    "artiste": "Aretha Franklin",
+    "annee": 1967,
+    "trackId": 878000348,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "brigitte-bardot-harley-davidson",
+    "titre": "Harley Davidson",
+    "artiste": "Brigitte Bardot",
+    "annee": 1967,
+    "trackId": 1442567221,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "charles-aznavour-emmenez-moi",
+    "titre": "Emmenez-moi",
+    "artiste": "Charles Aznavour",
+    "annee": 1967,
+    "trackId": 1709154260,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "claude-francois-comme-d-habitude",
+    "titre": "Comme d'habitude",
+    "artiste": "Claude François",
+    "annee": 1967,
+    "trackId": 1443781791,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "louis-armstrong-what-a-wonderful-world",
+    "titre": "What a Wonderful World",
+    "artiste": "Louis Armstrong",
+    "annee": 1967,
+    "trackId": 1644158128,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "marvin-gaye-ain-t-no-mountain-high-enough",
+    "titre": "Ain't No Mountain High Enough",
+    "artiste": "Marvin Gaye & Tammi Terrell",
+    "annee": 1967,
+    "trackId": 1435008045,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "nino-ferrer-le-telefon",
+    "titre": "Le Téléfon",
+    "artiste": "Nino Ferrer",
+    "annee": 1967,
+    "trackId": 1440762591,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "procol-harum-a-whiter-shade-of-pale",
+    "titre": "A Whiter Shade of Pale",
+    "artiste": "Procol Harum",
+    "annee": 1967,
+    "trackId": 1682051688,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-doors-light-my-fire",
+    "titre": "Light My Fire",
+    "artiste": "The Doors",
+    "annee": 1967,
+    "trackId": 1192962303,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-monkees-daydream-believer",
+    "titre": "Daydream Believer",
+    "artiste": "The Monkees",
+    "annee": 1967,
+    "trackId": 23419779,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "francoise-hardy-comment-te-dire-adieu",
+    "titre": "Comment te dire adieu",
+    "artiste": "Françoise Hardy",
+    "annee": 1968,
+    "trackId": 6818465959,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-brel-vesoul",
+    "titre": "Vesoul",
+    "artiste": "Jacques Brel",
+    "annee": 1968,
+    "trackId": 1440652008,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "jacques-dutronc-il-est-cinq-heures-paris-s-eveille",
+    "titre": "Il est cinq heures, Paris s'éveille",
+    "artiste": "Jacques Dutronc",
+    "annee": 1968,
+    "trackId": 271049029,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "joe-dassin-siffler-sur-la-colline",
+    "titre": "Siffler sur la colline",
+    "artiste": "Joe Dassin",
+    "annee": 1968,
+    "trackId": 311331449,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "serge-gainsbourg-bonnie-and-clyde",
+    "titre": "Bonnie and Clyde",
+    "artiste": "Serge Gainsbourg & Brigitte Bardot",
+    "annee": 1968,
+    "trackId": 1399081537,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "simon-mrs-robinson",
+    "titre": "Mrs. Robinson",
+    "artiste": "Simon & Garfunkel",
+    "annee": 1968,
+    "trackId": 203304387,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "steppenwolf-born-to-be-wild",
+    "titre": "Born to Be Wild",
+    "artiste": "Steppenwolf",
+    "annee": 1968,
+    "trackId": 1440860171,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sylvie-vartan-irresistiblement",
+    "titre": "Irrésistiblement",
+    "artiste": "Sylvie Vartan",
+    "annee": 1968,
+    "trackId": 1614632362,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-beatles-hey-jude",
+    "titre": "Hey Jude",
+    "artiste": "The Beatles",
+    "annee": 1968,
+    "trackId": 1441134371,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "creedence-clearwater-revival-proud-mary",
+    "titre": "Proud Mary",
+    "artiste": "Creedence Clearwater Revival",
+    "annee": 1969,
+    "trackId": 1444435257,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "creedence-clearwater-revival-bad-moon-rising",
+    "titre": "Bad Moon Rising",
+    "artiste": "Creedence Clearwater Revival",
+    "annee": 1969,
+    "trackId": 1440952840,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "david-bowie-space-oddity",
+    "titre": "Space Oddity",
+    "artiste": "David Bowie",
+    "annee": 1969,
+    "trackId": 1090471540,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "frank-sinatra-my-way",
+    "titre": "My Way",
+    "artiste": "Frank Sinatra",
+    "annee": 1969,
+    "trackId": 1440858717,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "georges-moustaki-le-meteque",
+    "titre": "Le Métèque",
+    "artiste": "Georges Moustaki",
+    "annee": 1969,
+    "trackId": 1682883986,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "joe-dassin-les-champs-elysees",
+    "titre": "Les Champs-Élysées",
+    "artiste": "Joe Dassin",
+    "annee": 1969,
+    "trackId": 311331447,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-que-je-t-aime",
+    "titre": "Que je t'aime",
+    "artiste": "Johnny Hallyday",
+    "annee": 1969,
+    "trackId": 1478126981,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "neil-diamond-sweet-caroline",
+    "titre": "Sweet Caroline",
+    "artiste": "Neil Diamond",
+    "annee": 1969,
+    "trackId": 1436753577,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "serge-gainsbourg-je-t-aime-moi-non-plus",
+    "titre": "Je t'aime… moi non plus",
+    "artiste": "Serge Gainsbourg & Jane Birkin",
+    "annee": 1969,
+    "trackId": 6776868294,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-archies-sugar-sugar",
+    "titre": "Sugar, Sugar",
+    "artiste": "The Archies",
+    "annee": 1969,
+    "trackId": 518740324,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-come-together",
+    "titre": "Come Together",
+    "artiste": "The Beatles",
+    "annee": 1969,
+    "trackId": 1441164430,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "barbara-l-aigle-noir",
+    "titre": "L'Aigle noir",
+    "artiste": "Barbara",
+    "annee": 1970,
+    "trackId": 1440825236,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "elton-john-your-song",
+    "titre": "Your Song",
+    "artiste": "Elton John",
+    "annee": 1970,
+    "trackId": 1440810937,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "jose-feliciano-feliz-navidad",
+    "titre": "Feliz Navidad",
+    "artiste": "José Feliciano",
+    "annee": 1970,
+    "trackId": 255615879,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "simon-bridge-over-troubled-water",
+    "titre": "Bridge over Troubled Water",
+    "artiste": "Simon & Garfunkel",
+    "annee": 1970,
+    "trackId": 324127934,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-beatles-let-it-be",
+    "titre": "Let It Be",
+    "artiste": "The Beatles",
+    "annee": 1970,
+    "trackId": 1441164738,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-jackson-5-santa-claus-is-coming-to-town",
+    "titre": "Santa Claus Is Coming to Town",
+    "artiste": "The Jackson 5",
+    "annee": 1970,
+    "trackId": 1452949489,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "bill-withers-ain-t-no-sunshine",
+    "titre": "Ain't No Sunshine",
+    "artiste": "Bill Withers",
+    "annee": 1971,
+    "trackId": 293521573,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "don-mclean-american-pie",
+    "titre": "American Pie",
+    "artiste": "Don McLean",
+    "annee": 1971,
+    "trackId": 724850320,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "john-lennon-imagine",
+    "titre": "Imagine",
+    "artiste": "John Lennon",
+    "annee": 1971,
+    "trackId": 1440853776,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "john-lennon-happy-xmas-war-is-over",
+    "titre": "Happy Xmas (War Is Over)",
+    "artiste": "John Lennon & Yoko Ono",
+    "annee": 1971,
+    "trackId": 721282590,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "michel-delpech-pour-un-flirt",
+    "titre": "Pour un flirt",
+    "artiste": "Michel Delpech",
+    "annee": 1971,
+    "trackId": 1444087654,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "nicoletta-mamy-blue",
+    "annee": 1971,
+    "titre": "Mamy Blue",
+    "artiste": "Nicoletta",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1444095632
+  },
+  {
+    "id": "serge-reggiani-l-italien",
+    "titre": "L'Italien",
+    "artiste": "Serge Reggiani",
+    "annee": 1971,
+    "trackId": 1463600816,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bill-withers-lean-on-me",
+    "titre": "Lean on Me",
+    "artiste": "Bill Withers",
+    "annee": 1972,
+    "trackId": 989376991,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "claude-francois-le-lundi-au-soleil",
+    "titre": "Le Lundi au soleil",
+    "artiste": "Claude François",
+    "annee": 1972,
+    "trackId": 253642806,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "dalida-pour-ne-pas-vivre-seul",
+    "annee": 1972,
+    "titre": "Pour ne pas vivre seul",
+    "artiste": "Dalida",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1453116308
+  },
+  {
+    "id": "elton-john-rocket-man",
+    "titre": "Rocket Man (I Think It's Going to Be a Long, Long Time)",
+    "artiste": "Elton John",
+    "annee": 1972,
+    "trackId": 1452863700,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elton-john-crocodile-rock",
+    "titre": "Crocodile Rock",
+    "artiste": "Elton John",
+    "annee": 1972,
+    "trackId": 1440926343,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "joe-dassin-salut-les-amoureux",
+    "titre": "Salut les amoureux",
+    "artiste": "Joe Dassin",
+    "annee": 1972,
+    "trackId": 260903108,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-fugain-fais-comme-l-oiseau",
+    "annee": 1972,
+    "titre": "Fais comme l'oiseau",
+    "artiste": "Michel Fugain",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1676468563
+  },
+  {
+    "id": "michel-fugain-une-belle-histoire",
+    "annee": 1972,
+    "titre": "Une belle histoire",
+    "artiste": "Michel Fugain",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1676468896
+  },
+  {
+    "id": "mort-shuman-le-lac-majeur",
+    "annee": 1972,
+    "titre": "Le Lac Majeur",
+    "artiste": "Mort Shuman",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1873903793
+  },
+  {
+    "id": "stevie-wonder-superstition",
+    "titre": "Superstition",
+    "artiste": "Stevie Wonder",
+    "annee": 1972,
+    "trackId": 1440808985,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dalida-il-venait-d-avoir-18-ans",
+    "titre": "Il venait d'avoir 18 ans",
+    "artiste": "Dalida",
+    "annee": 1973,
+    "trackId": 1736775906,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "dalida-paroles-paroles",
+    "titre": "Paroles, paroles",
+    "artiste": "Dalida & Alain Delon",
+    "annee": 1973,
+    "trackId": 1440931652,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "elton-john-step-into-christmas",
+    "titre": "Step into Christmas",
+    "artiste": "Elton John",
+    "annee": 1973,
+    "trackId": 1484999360,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "francoise-hardy-message-personnel",
+    "titre": "Message personnel",
+    "artiste": "Françoise Hardy",
+    "annee": 1973,
+    "trackId": 1715757690,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-la-musique-que-j-aime",
+    "titre": "La musique que j'aime",
+    "artiste": "Johnny Hallyday",
+    "annee": 1973,
+    "trackId": 1445885856,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "maxime-le-forestier-san-francisco",
+    "titre": "San Francisco",
+    "artiste": "Maxime Le Forestier",
+    "annee": 1973,
+    "trackId": 1443801257,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-delpech-les-divorces",
+    "annee": 1973,
+    "titre": "Les Divorcés",
+    "artiste": "Michel Delpech",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1444087648
+  },
+  {
+    "id": "michel-sardou-la-maladie-d-amour",
+    "titre": "La Maladie d'amour",
+    "artiste": "Michel Sardou",
+    "annee": 1973,
+    "trackId": 1586953037,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "serge-lama-je-suis-malade",
+    "annee": 1973,
+    "titre": "Je suis malade",
+    "artiste": "Serge Lama",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1443499909
+  },
+  {
+    "id": "sheila-les-gondoles-a-venise",
+    "annee": 1973,
+    "titre": "Les Gondoles à Venise",
+    "artiste": "Sheila & Ringo",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 203121452
+  },
+  {
+    "id": "slade-merry-xmas-everybody",
+    "titre": "Merry Xmas Everybody",
+    "artiste": "Slade",
+    "annee": 1973,
+    "trackId": 6781238591,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "abba-waterloo",
+    "titre": "Waterloo",
+    "artiste": "ABBA",
+    "annee": 1974,
+    "trackId": 1530392253,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "alain-souchon-j-ai-dix-ans",
+    "titre": "J'ai dix ans",
+    "artiste": "Alain Souchon",
+    "annee": 1974,
+    "trackId": 292768801,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "annie-cordy-la-bonne-du-cure",
+    "titre": "La Bonne du curé",
+    "artiste": "Annie Cordy",
+    "annee": 1974,
+    "trackId": 1676495837,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "carl-douglas-kung-fu-fighting",
+    "titre": "Kung Fu Fighting",
+    "artiste": "Carl Douglas",
+    "annee": 1974,
+    "trackId": 1436092826,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "christophe-les-mots-bleus",
+    "titre": "Les Mots bleus",
+    "artiste": "Christophe",
+    "annee": 1974,
+    "trackId": 1776572508,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "dalida-gigi-l-amoroso",
+    "titre": "Gigi l'amoroso",
+    "artiste": "Dalida",
+    "annee": 1974,
+    "trackId": 1442430055,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "daniel-guichard-mon-vieux",
+    "titre": "Mon vieux",
+    "artiste": "Daniel Guichard",
+    "annee": 1974,
+    "trackId": 1444069780,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "lynyrd-skynyrd-sweet-home-alabama",
+    "titre": "Sweet Home Alabama",
+    "artiste": "Lynyrd Skynyrd",
+    "annee": 1974,
+    "trackId": 1484424470,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michel-delpech-le-chasseur",
+    "annee": 1974,
+    "titre": "Le Chasseur",
+    "artiste": "Michel Delpech",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1440645728
+  },
+  {
+    "id": "abba-mamma-mia",
+    "titre": "Mamma Mia",
+    "artiste": "ABBA",
+    "annee": 1975,
+    "trackId": 1440861294,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bruce-springsteen-born-to-run",
+    "titre": "Born to Run",
+    "artiste": "Bruce Springsteen",
+    "annee": 1975,
+    "trackId": 310730214,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gerard-lenorman-la-ballade-des-gens-heureux",
+    "titre": "La Ballade des gens heureux",
+    "artiste": "Gérard Lenorman",
+    "annee": 1975,
+    "trackId": 1399787336,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "joe-dassin-l-ete-indien",
+    "titre": "L'Été indien",
+    "artiste": "Joe Dassin",
+    "annee": 1975,
+    "trackId": 260903263,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "joe-dassin-et-si-tu-n-existais-pas",
+    "titre": "Et si tu n'existais pas",
+    "artiste": "Joe Dassin",
+    "annee": 1975,
+    "trackId": 260903677,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-delpech-quand-j-etais-chanteur",
+    "titre": "Quand j'étais chanteur",
+    "artiste": "Michel Delpech",
+    "annee": 1975,
+    "trackId": 1440645873,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-jonasz-les-vacances-au-bord-de-la-mer",
+    "annee": 1975,
+    "titre": "Les Vacances au bord de la mer",
+    "artiste": "Michel Jonasz",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1240248752
+  },
+  {
+    "id": "michel-sardou-le-france",
+    "annee": 1975,
+    "titre": "Le France",
+    "artiste": "Michel Sardou",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1890341698
+  },
+  {
+    "id": "nino-ferrer-le-sud",
+    "titre": "Le Sud",
+    "artiste": "Nino Ferrer",
+    "annee": 1975,
+    "trackId": 1440762083,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "pussycat-mississippi",
+    "titre": "Mississippi",
+    "artiste": "Pussycat",
+    "annee": 1975,
+    "trackId": 1439904919,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "queen-bohemian-rhapsody",
+    "titre": "Bohemian Rhapsody",
+    "artiste": "Queen",
+    "annee": 1975,
+    "trackId": 6781024437,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-dancing-queen",
+    "titre": "Dancing Queen",
+    "artiste": "ABBA",
+    "annee": 1976,
+    "trackId": 1530392860,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-fernando",
+    "titre": "Fernando",
+    "artiste": "ABBA",
+    "annee": 1976,
+    "trackId": 1530392495,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-money-money-money",
+    "titre": "Money, Money, Money",
+    "artiste": "ABBA",
+    "annee": 1976,
+    "trackId": 1440820532,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "boney-m-daddy-cool",
+    "titre": "Daddy Cool",
+    "artiste": "Boney M.",
+    "annee": 1976,
+    "trackId": 842661534,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "claude-francois-cette-annee-la",
+    "titre": "Cette année-là",
+    "artiste": "Claude François",
+    "annee": 1976,
+    "trackId": 1614670425,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "elton-john-don-t-go-breaking-my-heart",
+    "titre": "Don't Go Breaking My Heart",
+    "artiste": "Elton John & Kiki Dee",
+    "annee": 1976,
+    "trackId": 1440913387,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michel-sardou-je-vais-t-aimer",
+    "titre": "Je vais t'aimer",
+    "artiste": "Michel Sardou",
+    "annee": 1976,
+    "trackId": 1586952583,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "rose-royce-car-wash",
+    "titre": "Car Wash",
+    "artiste": "Rose Royce",
+    "annee": 1976,
+    "trackId": 402279832,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "alain-souchon-allo-maman-bobo",
+    "titre": "Allô maman bobo",
+    "artiste": "Alain Souchon",
+    "annee": 1977,
+    "trackId": 292768634,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bee-gees-stayin-alive",
+    "titre": "Stayin' Alive",
+    "artiste": "Bee Gees",
+    "annee": 1977,
+    "trackId": 1422968382,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bee-gees-how-deep-is-your-love",
+    "titre": "How Deep Is Your Love",
+    "artiste": "Bee Gees",
+    "annee": 1977,
+    "trackId": 1445670144,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "boney-m-ma-baker",
+    "titre": "Ma Baker",
+    "artiste": "Boney M.",
+    "annee": 1977,
+    "trackId": 220201226,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "carlos-big-bisou",
+    "annee": 1977,
+    "titre": "Big Bisou",
+    "artiste": "Carlos",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1469481357
+  },
+  {
+    "id": "claude-francois-alexandrie-alexandra",
+    "titre": "Alexandrie Alexandra",
+    "artiste": "Claude François",
+    "annee": 1977,
+    "trackId": 1614669014,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "claude-francois-magnolias-for-ever",
+    "titre": "Magnolias for Ever",
+    "artiste": "Claude François",
+    "annee": 1977,
+    "trackId": 1628883036,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "david-bowie-heroes",
+    "titre": "Heroes",
+    "artiste": "David Bowie",
+    "annee": 1977,
+    "trackId": 1255089792,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "donna-summer-i-feel-love",
+    "titre": "I Feel Love",
+    "artiste": "Donna Summer",
+    "annee": 1977,
+    "trackId": 1442959426,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "eagles-hotel-california",
+    "titre": "Hotel California",
+    "artiste": "Eagles",
+    "annee": 1977,
+    "trackId": 779290515,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "fleetwood-mac-dreams",
+    "titre": "Dreams",
+    "artiste": "Fleetwood Mac",
+    "annee": 1977,
+    "trackId": 651880154,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "francis-cabrel-petite-marie",
+    "titre": "Petite Marie",
+    "artiste": "Francis Cabrel",
+    "annee": 1977,
+    "trackId": 316980256,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-delpech-le-loir-et-cher",
+    "titre": "Le Loir-et-Cher",
+    "artiste": "Michel Delpech",
+    "annee": 1977,
+    "trackId": 1440645855,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "plastic-bertrand-ca-plane-pour-moi",
+    "titre": "Ça plane pour moi",
+    "artiste": "Plastic Bertrand",
+    "annee": 1977,
+    "trackId": 1650622324,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "queen-we-will-rock-you",
+    "titre": "We Will Rock You",
+    "artiste": "Queen",
+    "annee": 1977,
+    "trackId": 6781074741,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "renaud-laisse-beton",
+    "titre": "Laisse béton",
+    "artiste": "Renaud",
+    "annee": 1977,
+    "trackId": 1443999520,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "stevie-wonder-sir-duke",
+    "titre": "Sir Duke",
+    "artiste": "Stevie Wonder",
+    "annee": 1977,
+    "trackId": 6829016306,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-take-a-chance-on-me",
+    "titre": "Take a Chance on Me",
+    "artiste": "ABBA",
+    "annee": 1978,
+    "trackId": 1530393143,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bee-gees-night-fever",
+    "titre": "Night Fever",
+    "artiste": "Bee Gees",
+    "annee": 1978,
+    "trackId": 1445669644,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "boney-m-rasputin",
+    "titre": "Rasputin",
+    "artiste": "Boney M.",
+    "annee": 1978,
+    "trackId": 842661537,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "boney-m-rivers-of-babylon",
+    "titre": "Rivers of Babylon",
+    "artiste": "Boney M.",
+    "annee": 1978,
+    "trackId": 220141077,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "chic-le-freak",
+    "titre": "Le Freak",
+    "artiste": "Chic",
+    "annee": 1978,
+    "trackId": 1437139162,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "daniel-balavoine-le-chanteur",
+    "titre": "Le Chanteur",
+    "artiste": "Daniel Balavoine",
+    "annee": 1978,
+    "trackId": 1541238866,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "dire-straits-sultans-of-swing",
+    "titre": "Sultans of Swing",
+    "artiste": "Dire Straits",
+    "annee": 1978,
+    "trackId": 1440801919,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "earth-september",
+    "titre": "September",
+    "artiste": "Earth, Wind & Fire",
+    "annee": 1978,
+    "trackId": 1456446747,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gloria-gaynor-i-will-survive",
+    "titre": "I Will Survive",
+    "artiste": "Gloria Gaynor",
+    "annee": 1978,
+    "trackId": 1475169107,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "john-travolta-you-re-the-one-that-i-want",
+    "titre": "You're the One That I Want",
+    "artiste": "John Travolta & Olivia Newton-John",
+    "annee": 1978,
+    "trackId": 1440844700,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "julien-clerc-ma-preference",
+    "titre": "Ma préférence",
+    "artiste": "Julien Clerc",
+    "annee": 1978,
+    "trackId": 703066543,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-sardou-en-chantant",
+    "titre": "En chantant",
+    "artiste": "Michel Sardou",
+    "annee": 1978,
+    "trackId": 1586952300,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-police-roxanne",
+    "titre": "Roxanne",
+    "artiste": "The Police",
+    "annee": 1978,
+    "trackId": 1440805065,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "village-people-y-m-c-a",
+    "titre": "Y.M.C.A.",
+    "artiste": "Village People",
+    "annee": 1978,
+    "trackId": 504994461,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-gimme-gimme-gimme-a-man-after-midnight",
+    "titre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "artiste": "ABBA",
+    "annee": 1979,
+    "trackId": 1440817183,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ac-dc-highway-to-hell",
+    "titre": "Highway to Hell",
+    "artiste": "AC/DC",
+    "annee": 1979,
+    "trackId": 574044008,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "anita-ward-ring-my-bell",
+    "titre": "Ring My Bell",
+    "artiste": "Anita Ward",
+    "annee": 1979,
+    "trackId": 1296251642,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "blondie-heart-of-glass",
+    "titre": "Heart of Glass",
+    "artiste": "Blondie",
+    "annee": 1979,
+    "trackId": 724579519,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dalida-laissez-moi-danser-monday-tuesday",
+    "titre": "Laissez-moi danser (Monday, Tuesday)",
+    "artiste": "Dalida",
+    "annee": 1979,
+    "trackId": 1445180233,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "donna-summer-hot-stuff",
+    "titre": "Hot Stuff",
+    "artiste": "Donna Summer",
+    "annee": 1979,
+    "trackId": 1425179373,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "earth-boogie-wonderland",
+    "titre": "Boogie Wonderland",
+    "artiste": "Earth, Wind & Fire",
+    "annee": 1979,
+    "trackId": 523223725,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "francis-cabrel-je-l-aime-a-mourir",
+    "titre": "Je l'aime à mourir",
+    "artiste": "Francis Cabrel",
+    "annee": 1979,
+    "trackId": 270148950,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-ma-gueule",
+    "titre": "Ma gueule",
+    "artiste": "Johnny Hallyday",
+    "annee": 1979,
+    "trackId": 1442585258,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "laurent-voulzy-le-c-ur-grenadine",
+    "annee": 1979,
+    "titre": "Le Cœur grenadine",
+    "artiste": "Laurent Voulzy",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 275438983
+  },
+  {
+    "id": "lio-banana-split",
+    "titre": "Banana Split",
+    "artiste": "Lio",
+    "annee": 1979,
+    "trackId": 472076437,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "paul-mccartney-wonderful-christmastime",
+    "titre": "Wonderful Christmastime",
+    "artiste": "Paul McCartney",
+    "annee": 1979,
+    "trackId": 1440953981,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "pink-floyd-another-brick-in-the-wall-pt-2",
+    "titre": "Another Brick in the Wall, Pt. 2",
+    "artiste": "Pink Floyd",
+    "annee": 1979,
+    "trackId": 1065975638,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "queen-don-t-stop-me-now",
+    "titre": "Don't Stop Me Now",
+    "artiste": "Queen",
+    "annee": 1979,
+    "trackId": 6781076300,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "richard-cocciante-le-coup-de-soleil",
+    "titre": "Le Coup de soleil",
+    "artiste": "Richard Cocciante",
+    "annee": 1979,
+    "trackId": 1884644013,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-buggles-video-killed-the-radio-star",
+    "titre": "Video Killed the Radio Star",
+    "artiste": "The Buggles",
+    "annee": 1979,
+    "trackId": 1445282590,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-police-message-in-a-bottle",
+    "titre": "Message in a Bottle",
+    "artiste": "The Police",
+    "annee": 1979,
+    "trackId": 1440805070,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "abba-the-winner-takes-it-all",
+    "titre": "The Winner Takes It All",
+    "artiste": "ABBA",
+    "annee": 1980,
+    "trackId": 1530394058,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "alain-bashung-gaby-oh-gaby",
+    "titre": "Gaby oh Gaby",
+    "artiste": "Alain Bashung",
+    "annee": 1980,
+    "trackId": 1403785365,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "annie-cordy-tata-yoyo",
+    "titre": "Tata Yoyo",
+    "artiste": "Annie Cordy",
+    "annee": 1980,
+    "trackId": 1676489703,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "blondie-call-me",
+    "titre": "Call Me",
+    "artiste": "Blondie",
+    "annee": 1980,
+    "trackId": 716231650,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bob-marley-could-you-be-loved",
+    "titre": "Could You Be Loved",
+    "artiste": "Bob Marley & The Wailers",
+    "annee": 1980,
+    "trackId": 1446343188,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "daniel-balavoine-mon-fils-ma-bataille",
+    "titre": "Mon fils ma bataille",
+    "artiste": "Daniel Balavoine",
+    "annee": 1980,
+    "trackId": 1541238946,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "france-gall-il-jouait-du-piano-debout",
+    "titre": "Il jouait du piano debout",
+    "artiste": "France Gall",
+    "annee": 1980,
+    "trackId": 571511186,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "gerard-lenorman-si-j-etais-president",
+    "titre": "Si j'étais président",
+    "artiste": "Gérard Lenorman",
+    "annee": 1980,
+    "trackId": 1586153232,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "j-j-lionel-la-danse-des-canards",
+    "titre": "La Danse des canards",
+    "artiste": "J.J. Lionel",
+    "annee": 1980,
+    "trackId": 161135249,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "kool-celebration",
+    "titre": "Celebration",
+    "artiste": "Kool & the Gang",
+    "annee": 1980,
+    "trackId": 1444855071,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michel-berger-la-groupie-du-pianiste",
+    "titre": "La Groupie du pianiste",
+    "artiste": "Michel Berger",
+    "annee": 1980,
+    "trackId": 543068145,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "pierre-bachelet-elle-est-d-ailleurs",
+    "annee": 1980,
+    "titre": "Elle est d'ailleurs",
+    "artiste": "Pierre Bachelet",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 254139254
+  },
+  {
+    "id": "queen-another-one-bites-the-dust",
+    "titre": "Another One Bites the Dust",
+    "artiste": "Queen",
+    "annee": 1980,
+    "trackId": 6781075002,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "taxi-girl-cherchez-le-garcon",
+    "titre": "Cherchez le garçon",
+    "artiste": "Taxi Girl",
+    "annee": 1980,
+    "trackId": 693408505,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "trust-antisocial",
+    "titre": "Antisocial",
+    "artiste": "Trust",
+    "annee": 1980,
+    "trackId": 253539651,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "alain-bashung-vertige-de-l-amour",
+    "titre": "Vertige de l'amour",
+    "artiste": "Alain Bashung",
+    "annee": 1981,
+    "trackId": 1443865637,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "chagrin-d-amour-chacun-fait-c-qui-lui-plait",
+    "titre": "Chacun fait (c'qui lui plaît)",
+    "artiste": "Chagrin d'amour",
+    "annee": 1981,
+    "trackId": 1437169292,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "france-gall-resiste",
+    "titre": "Résiste",
+    "artiste": "France Gall",
+    "annee": 1981,
+    "trackId": 571511187,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "herbert-leonard-pour-le-plaisir",
+    "titre": "Pour le plaisir",
+    "artiste": "Herbert Léonard",
+    "annee": 1981,
+    "trackId": 6797443488,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "herve-cristiani-il-est-libre-max",
+    "titre": "Il est libre Max",
+    "artiste": "Hervé Cristiani",
+    "annee": 1981,
+    "trackId": 65783879,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-il-suffira-d-un-signe",
+    "titre": "Il suffira d'un signe",
+    "artiste": "Jean-Jacques Goldman",
+    "annee": 1981,
+    "trackId": 253565223,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "journey-don-t-stop-believin",
+    "titre": "Don't Stop Believin'",
+    "artiste": "Journey",
+    "annee": 1981,
+    "trackId": 159173808,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michel-sardou-les-lacs-du-connemara",
+    "titre": "Les Lacs du Connemara",
+    "artiste": "Michel Sardou",
+    "annee": 1981,
+    "trackId": 1586952305,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michel-sardou-etre-une-femme",
+    "titre": "Être une femme",
+    "artiste": "Michel Sardou",
+    "annee": 1981,
+    "trackId": 1586952834,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "olivia-newton-john-physical",
+    "titre": "Physical",
+    "artiste": "Olivia Newton-John",
+    "annee": 1981,
+    "trackId": 1880871417,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "phil-collins-in-the-air-tonight",
+    "titre": "In the Air Tonight",
+    "artiste": "Phil Collins",
+    "annee": 1981,
+    "trackId": 1148642451,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "queen-under-pressure",
+    "titre": "Under Pressure",
+    "artiste": "Queen & David Bowie",
+    "annee": 1981,
+    "trackId": 6781024200,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "soft-cell-tainted-love",
+    "titre": "Tainted Love",
+    "artiste": "Soft Cell",
+    "annee": 1981,
+    "trackId": 1421042054,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-human-league-don-t-you-want-me",
+    "titre": "Don't You Want Me",
+    "artiste": "The Human League",
+    "annee": 1981,
+    "trackId": 724437870,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "celine-dion-d-amour-ou-d-amitie",
+    "titre": "D'amour ou d'amitié",
+    "artiste": "Céline Dion",
+    "annee": 1982,
+    "trackId": 271266710,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "elegance-vacances-j-oublie-tout",
+    "titre": "Vacances j'oublie tout",
+    "artiste": "Elegance",
+    "annee": 1982,
+    "trackId": 510004458,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "indochine-l-aventurier",
+    "titre": "L'Aventurier",
+    "artiste": "Indochine",
+    "annee": 1982,
+    "trackId": 254294691,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-quand-la-musique-est-bonne",
+    "titre": "Quand la musique est bonne",
+    "artiste": "Jean-Jacques Goldman",
+    "annee": 1982,
+    "trackId": 272821511,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-comme-toi",
+    "titre": "Comme toi",
+    "artiste": "Jean-Jacques Goldman",
+    "annee": 1982,
+    "trackId": 272821506,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "julien-clerc-femmes-je-vous-aime",
+    "titre": "Femmes… je vous aime",
+    "artiste": "Julien Clerc",
+    "annee": 1982,
+    "trackId": 734962425,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "philippe-lavil-il-tape-sur-des-bambous",
+    "titre": "Il tape sur des bambous",
+    "artiste": "Philippe Lavil",
+    "annee": 1982,
+    "trackId": 1308923065,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "survivor-eye-of-the-tiger",
+    "titre": "Eye of the Tiger",
+    "artiste": "Survivor",
+    "annee": 1982,
+    "trackId": 533021889,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "telephone-cendrillon",
+    "titre": "Cendrillon",
+    "artiste": "Téléphone",
+    "annee": 1982,
+    "trackId": 696819361,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "toto-africa",
+    "titre": "Africa",
+    "artiste": "Toto",
+    "annee": 1982,
+    "trackId": 185717604,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "billy-joel-uptown-girl",
+    "titre": "Uptown Girl",
+    "artiste": "Billy Joel",
+    "annee": 1983,
+    "trackId": 259814810,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bonnie-tyler-total-eclipse-of-the-heart",
+    "titre": "Total Eclipse of the Heart",
+    "artiste": "Bonnie Tyler",
+    "annee": 1983,
+    "trackId": 1504111288,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "corinne-hermes-si-la-vie-est-cadeau",
+    "titre": "Si la vie est cadeau",
+    "artiste": "Corinne Hermès",
+    "annee": 1983,
+    "trackId": 1489563736,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "cyndi-lauper-girls-just-want-to-have-fun",
+    "titre": "Girls Just Want to Have Fun",
+    "artiste": "Cyndi Lauper",
+    "annee": 1983,
+    "trackId": 795192833,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dalida-mourir-sur-scene",
+    "titre": "Mourir sur scène",
+    "artiste": "Dalida",
+    "annee": 1983,
+    "trackId": 1440931656,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "david-bowie-let-s-dance",
+    "titre": "Let's Dance",
+    "artiste": "David Bowie",
+    "annee": 1983,
+    "trackId": 699924945,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "elton-john-i-m-still-standing",
+    "titre": "I'm Still Standing",
+    "artiste": "Elton John",
+    "annee": 1983,
+    "trackId": 1452865258,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "eurythmics-sweet-dreams-are-made-of-this",
+    "titre": "Sweet Dreams (Are Made of This)",
+    "artiste": "Eurythmics",
+    "annee": 1983,
+    "trackId": 308221829,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "frankie-goes-to-hollywood-relax",
+    "titre": "Relax",
+    "artiste": "Frankie Goes to Hollywood",
+    "annee": 1983,
+    "trackId": 1364954665,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gilbert-montagne-on-va-s-aimer",
+    "titre": "On va s'aimer",
+    "artiste": "Gilbert Montagné",
+    "annee": 1983,
+    "trackId": 1444058074,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "irene-cara-flashdance-what-a-feeling",
+    "titre": "Flashdance… What a Feeling",
+    "artiste": "Irene Cara",
+    "annee": 1983,
+    "trackId": 284659248,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "la-compagnie-creole-c-est-bon-pour-le-moral",
+    "titre": "C'est bon pour le moral",
+    "artiste": "La Compagnie Créole",
+    "annee": 1983,
+    "trackId": 449832643,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "lionel-richie-all-night-long-all-night",
+    "titre": "All Night Long (All Night)",
+    "artiste": "Lionel Richie",
+    "annee": 1983,
+    "trackId": 1440832460,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "madonna-holiday",
+    "titre": "Holiday",
+    "artiste": "Madonna",
+    "annee": 1983,
+    "trackId": 80815632,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michael-jackson-billie-jean",
+    "titre": "Billie Jean",
+    "artiste": "Michael Jackson",
+    "annee": 1983,
+    "trackId": 269573364,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michael-jackson-beat-it",
+    "titre": "Beat It",
+    "artiste": "Michael Jackson",
+    "annee": 1983,
+    "trackId": 269573341,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "renaud-morgane-de-toi",
+    "titre": "Morgane de toi",
+    "artiste": "Renaud",
+    "annee": 1983,
+    "trackId": 1443235933,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "renaud-des-que-le-vent-soufflera",
+    "titre": "Dès que le vent soufflera",
+    "artiste": "Renaud",
+    "annee": 1983,
+    "trackId": 1443235833,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-police-every-breath-you-take",
+    "titre": "Every Breath You Take",
+    "artiste": "The Police",
+    "annee": 1983,
+    "trackId": 1440805336,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "band-aid-do-they-know-it-s-christmas",
+    "titre": "Do They Know It's Christmas?",
+    "artiste": "Band Aid",
+    "annee": 1984,
+    "trackId": 1445001424,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "bronski-beat-smalltown-boy",
+    "titre": "Smalltown Boy",
+    "artiste": "Bronski Beat",
+    "annee": 1984,
+    "trackId": 1434868877,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "cookie-dingler-femme-liberee",
+    "titre": "Femme libérée",
+    "artiste": "Cookie Dingler",
+    "annee": 1984,
+    "trackId": 1821781455,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "etienne-daho-week-end-a-rome",
+    "titre": "Week-end à Rome",
+    "artiste": "Étienne Daho",
+    "annee": 1984,
+    "trackId": 695899754,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "george-michael-careless-whisper",
+    "titre": "Careless Whisper",
+    "artiste": "George Michael",
+    "annee": 1984,
+    "trackId": 193085066,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gilbert-montagne-les-sunlights-des-tropiques",
+    "titre": "Les Sunlights des tropiques",
+    "artiste": "Gilbert Montagné",
+    "annee": 1984,
+    "trackId": 1444058073,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-encore-un-matin",
+    "titre": "Encore un matin",
+    "artiste": "Jean-Jacques Goldman",
+    "annee": 1984,
+    "trackId": 1475936702,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-envole-moi",
+    "titre": "Envole-moi",
+    "artiste": "Jean-Jacques Goldman",
+    "annee": 1984,
+    "trackId": 1475936567,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jeanne-mas-toute-premiere-fois",
+    "titre": "Toute première fois",
+    "artiste": "Jeanne Mas",
+    "annee": 1984,
+    "trackId": 710450468,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "kassav-zouk-la-se-sel-medikaman-nou-ni",
+    "titre": "Zouk-la-sé sèl médikaman nou ni",
+    "artiste": "Kassav'",
+    "annee": 1984,
+    "trackId": 988399964,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "kenny-loggins-footloose",
+    "titre": "Footloose",
+    "artiste": "Kenny Loggins",
+    "annee": 1984,
+    "trackId": 1058079258,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "laura-branigan-self-control",
+    "titre": "Self Control",
+    "artiste": "Laura Branigan",
+    "annee": 1984,
+    "trackId": 1522457539,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "les-rita-mitsouko-marcia-baila",
+    "titre": "Marcia Baila",
+    "artiste": "Les Rita Mitsouko",
+    "annee": 1984,
+    "trackId": 1231274166,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "lionel-richie-hello",
+    "titre": "Hello",
+    "artiste": "Lionel Richie",
+    "annee": 1984,
+    "trackId": 1445750162,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "madonna-like-a-virgin",
+    "titre": "Like a Virgin",
+    "artiste": "Madonna",
+    "annee": 1984,
+    "trackId": 80815215,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "peter-besoin-de-rien-envie-de-toi",
+    "titre": "Besoin de rien, envie de toi",
+    "artiste": "Peter & Sloane",
+    "annee": 1984,
+    "trackId": 1881707190,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "prince-purple-rain",
+    "titre": "Purple Rain",
+    "artiste": "Prince",
+    "annee": 1984,
+    "trackId": 1746833484,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "queen-i-want-to-break-free",
+    "titre": "I Want to Break Free",
+    "artiste": "Queen",
+    "annee": 1984,
+    "trackId": 6781461224,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "queen-radio-ga-ga",
+    "titre": "Radio Ga Ga",
+    "artiste": "Queen",
+    "annee": 1984,
+    "trackId": 6781461213,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ray-parker-jr-ghostbusters",
+    "titre": "Ghostbusters",
+    "artiste": "Ray Parker Jr.",
+    "annee": 1984,
+    "trackId": 1719230705,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "stevie-wonder-i-just-called-to-say-i-love-you",
+    "titre": "I Just Called to Say I Love You",
+    "artiste": "Stevie Wonder",
+    "annee": 1984,
+    "trackId": 1745600109,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "telephone-un-autre-monde",
+    "titre": "Un autre monde",
+    "artiste": "Téléphone",
+    "annee": 1984,
+    "trackId": 695862451,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "wham-wake-me-up-before-you-go-go",
+    "titre": "Wake Me Up Before You Go-Go",
+    "artiste": "Wham!",
+    "annee": 1984,
+    "trackId": 193084947,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "wham-last-christmas",
+    "titre": "Last Christmas",
+    "artiste": "Wham!",
+    "annee": 1984,
+    "trackId": 282658482,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "daniel-balavoine-l-aziza",
+    "titre": "L'Aziza",
+    "artiste": "Daniel Balavoine",
+    "annee": 1985,
+    "trackId": 1440753249,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "daniel-balavoine-tous-les-cris-les-s-o-s",
+    "titre": "Tous les cris les S.O.S.",
+    "artiste": "Daniel Balavoine",
+    "annee": 1985,
+    "trackId": 1868642409,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "etienne-daho-tombe-pour-la-france",
+    "titre": "Tombé pour la France",
+    "artiste": "Étienne Daho",
+    "annee": 1985,
+    "trackId": 696228231,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "falco-rock-me-amadeus",
+    "titre": "Rock Me Amadeus",
+    "artiste": "Falco",
+    "annee": 1985,
+    "trackId": 1080798632,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gold-capitaine-abandonne",
+    "titre": "Capitaine abandonné",
+    "artiste": "Gold",
+    "annee": 1985,
+    "trackId": 1668377180,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "gold-ville-de-lumiere",
+    "titre": "Ville de lumière",
+    "artiste": "Gold",
+    "annee": 1985,
+    "trackId": 1713850116,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "indochine-3e-sexe",
+    "titre": "3e sexe",
+    "artiste": "Indochine",
+    "annee": 1985,
+    "trackId": 254263793,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-je-te-donne",
+    "titre": "Je te donne",
+    "artiste": "Jean-Jacques Goldman & Michael Jones",
+    "annee": 1985,
+    "trackId": 1475936937,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jeanne-mas-johnny-johnny",
+    "titre": "Johnny, Johnny",
+    "artiste": "Jeanne Mas",
+    "annee": 1985,
+    "trackId": 691548184,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-quelque-chose-de-tennessee",
+    "titre": "Quelque chose de Tennessee",
+    "artiste": "Johnny Hallyday",
+    "annee": 1985,
+    "trackId": 1444009082,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "kate-bush-running-up-that-hill-a-deal-with-god",
+    "titre": "Running Up That Hill (A Deal with God)",
+    "artiste": "Kate Bush",
+    "annee": 1985,
+    "trackId": 1675375090,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "la-compagnie-creole-le-bal-masque",
+    "titre": "Le Bal masqué",
+    "artiste": "La Compagnie Créole",
+    "annee": 1985,
+    "trackId": 449768501,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "laurent-voulzy-belle-ile-en-mer-marie-galante",
+    "annee": 1985,
+    "titre": "Belle-Île-en-Mer, Marie-Galante",
+    "artiste": "Laurent Voulzy",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1540550629
+  },
+  {
+    "id": "marc-lavoine-elle-a-les-yeux-revolver",
+    "titre": "Elle a les yeux revolver…",
+    "artiste": "Marc Lavoine",
+    "annee": 1985,
+    "trackId": 1478299947,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "partenaire-particulier-partenaire-particulier",
+    "titre": "Partenaire particulier",
+    "artiste": "Partenaire Particulier",
+    "annee": 1985,
+    "trackId": 317316719,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "renaud-mistral-gagnant",
+    "titre": "Mistral gagnant",
+    "artiste": "Renaud",
+    "annee": 1985,
+    "trackId": 693589921,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bon-jovi-livin-on-a-prayer",
+    "titre": "Livin' on a Prayer",
+    "artiste": "Bon Jovi",
+    "annee": 1986,
+    "trackId": 1422955211,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "catherine-lara-nuit-magique",
+    "titre": "Nuit magique",
+    "artiste": "Catherine Lara",
+    "annee": 1986,
+    "trackId": 1443865072,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "desireless-voyage-voyage",
+    "titre": "Voyage, voyage",
+    "artiste": "Desireless",
+    "annee": 1986,
+    "trackId": 322417717,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "elsa-t-en-va-pas",
+    "titre": "T'en va pas",
+    "artiste": "Elsa",
+    "annee": 1986,
+    "trackId": 388368124,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "etienne-daho-epaule-tattoo",
+    "titre": "Épaule tattoo",
+    "artiste": "Étienne Daho",
+    "annee": 1986,
+    "trackId": 693299665,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "europe-the-final-countdown",
+    "titre": "The Final Countdown",
+    "artiste": "Europe",
+    "annee": 1986,
+    "trackId": 1787331601,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "images-les-demons-de-minuit",
+    "titre": "Les Démons de minuit",
+    "artiste": "Images",
+    "annee": 1986,
+    "trackId": 322814101,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jeanne-mas-en-rouge-et-noir",
+    "titre": "En rouge et noir",
+    "artiste": "Jeanne Mas",
+    "annee": 1986,
+    "trackId": 710450474,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-l-envie",
+    "titre": "L'Envie",
+    "artiste": "Johnny Hallyday",
+    "annee": 1986,
+    "trackId": 1443183784,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-je-te-promets",
+    "titre": "Je te promets",
+    "artiste": "Johnny Hallyday",
+    "annee": 1986,
+    "trackId": 1440857112,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "julie-pietri-eve-leve-toi",
+    "titre": "Ève lève-toi",
+    "artiste": "Julie Pietri",
+    "annee": 1986,
+    "trackId": 6809826202,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "la-compagnie-creole-ca-fait-rire-les-oiseaux",
+    "titre": "Ça fait rire les oiseaux",
+    "artiste": "La Compagnie Créole",
+    "annee": 1986,
+    "trackId": 449756911,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "les-rita-mitsouko-andy",
+    "titre": "Andy",
+    "artiste": "Les Rita Mitsouko",
+    "annee": 1986,
+    "trackId": 1231274093,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "les-rita-mitsouko-c-est-comme-ca",
+    "titre": "C'est comme ça",
+    "artiste": "Les Rita Mitsouko",
+    "annee": 1986,
+    "trackId": 1231274100,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "luna-parker-tes-etats-d-ame-eric",
+    "titre": "Tes états d'âme… Éric",
+    "artiste": "Luna Parker",
+    "annee": 1986,
+    "trackId": 1443533229,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "mylene-farmer-libertine",
+    "titre": "Libertine",
+    "artiste": "Mylène Farmer",
+    "annee": 1986,
+    "trackId": 1443936190,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "prince-kiss",
+    "titre": "Kiss",
+    "artiste": "Prince",
+    "annee": 1986,
+    "trackId": 321026861,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sabine-paturel-les-betises",
+    "titre": "Les Bêtises",
+    "artiste": "Sabine Paturel",
+    "annee": 1986,
+    "trackId": 1752863908,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "stephanie-ouragan",
+    "titre": "Ouragan",
+    "artiste": "Stéphanie",
+    "annee": 1986,
+    "trackId": 1852915342,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "the-bangles-walk-like-an-egyptian",
+    "titre": "Walk Like an Egyptian",
+    "artiste": "The Bangles",
+    "annee": 1986,
+    "trackId": 285529705,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "france-gall-ella-elle-l-a",
+    "titre": "Ella, elle l'a",
+    "artiste": "France Gall",
+    "annee": 1987,
+    "trackId": 543060736,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "france-gall-babacar",
+    "titre": "Babacar",
+    "artiste": "France Gall",
+    "annee": 1987,
+    "trackId": 543060734,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "george-michael-faith",
+    "titre": "Faith",
+    "artiste": "George Michael",
+    "annee": 1987,
+    "trackId": 282658468,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "guesch-patti-etienne",
+    "titre": "Étienne",
+    "artiste": "Guesch Patti",
+    "annee": 1987,
+    "trackId": 1729466921,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-jacques-goldman-elle-a-fait-un-bebe-toute-seule",
+    "annee": 1987,
+    "titre": "Elle a fait un bébé toute seule",
+    "artiste": "Jean-Jacques Goldman",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 268143373
+  },
+  {
+    "id": "jean-jacques-goldman-la-bas",
+    "titre": "Là-bas",
+    "artiste": "Jean-Jacques Goldman & Sirima",
+    "annee": 1987,
+    "trackId": 268143172,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "madonna-la-isla-bonita",
+    "titre": "La Isla Bonita",
+    "artiste": "Madonna",
+    "annee": 1987,
+    "trackId": 80815277,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "maxime-le-forestier-ne-quelque-part",
+    "titre": "Né quelque part",
+    "artiste": "Maxime Le Forestier",
+    "annee": 1987,
+    "trackId": 1444054767,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michael-jackson-bad",
+    "titre": "Bad",
+    "artiste": "Michael Jackson",
+    "annee": 1987,
+    "trackId": 656497469,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mylene-farmer-sans-contrefacon",
+    "titre": "Sans contrefaçon",
+    "artiste": "Mylène Farmer",
+    "annee": 1987,
+    "trackId": 1855831043,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "patricia-kaas-mademoiselle-chante-le-blues",
+    "titre": "Mademoiselle chante le blues",
+    "artiste": "Patricia Kaas",
+    "annee": 1987,
+    "trackId": 1444015653,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "rick-astley-never-gonna-give-you-up",
+    "titre": "Never Gonna Give You Up",
+    "artiste": "Rick Astley",
+    "annee": 1987,
+    "trackId": 1559523359,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "u2-with-or-without-you",
+    "titre": "With or Without You",
+    "artiste": "U2",
+    "annee": 1987,
+    "trackId": 1440729860,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "vanessa-paradis-joe-le-taxi",
+    "titre": "Joe le taxi",
+    "artiste": "Vanessa Paradis",
+    "annee": 1987,
+    "trackId": 1444066523,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "whitney-houston-i-wanna-dance-with-somebody-who-loves-me",
+    "titre": "I Wanna Dance with Somebody (Who Loves Me)",
+    "artiste": "Whitney Houston",
+    "annee": 1987,
+    "trackId": 840431935,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "bobby-mcferrin-don-t-worry-be-happy",
+    "titre": "Don't Worry, Be Happy",
+    "artiste": "Bobby McFerrin",
+    "annee": 1988,
+    "trackId": 723398328,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "cliff-richard-mistletoe-and-wine",
+    "titre": "Mistletoe and Wine",
+    "artiste": "Cliff Richard",
+    "annee": 1988,
+    "trackId": 699673579,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "debut-de-soiree-nuit-de-folie",
+    "titre": "Nuit de folie",
+    "artiste": "Début de Soirée",
+    "annee": 1988,
+    "trackId": 1569640105,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jacques-higelin-tombe-du-ciel",
+    "titre": "Tombé du ciel",
+    "artiste": "Jacques Higelin",
+    "annee": 1988,
+    "trackId": 1240286548,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "michael-jackson-smooth-criminal",
+    "titre": "Smooth Criminal",
+    "artiste": "Michael Jackson",
+    "annee": 1988,
+    "trackId": 336644176,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "patricia-kaas-mon-mec-a-moi",
+    "titre": "Mon mec à moi",
+    "artiste": "Patricia Kaas",
+    "annee": 1988,
+    "trackId": 1444015634,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "jean-pierre-francois-je-te-survivrai",
+    "annee": 1989,
+    "titre": "Je te survivrai",
+    "artiste": "Jean-Pierre François",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 6777975814
+  },
+  {
+    "id": "kaoma-lambada",
+    "titre": "Lambada",
+    "artiste": "Kaoma",
+    "annee": 1989,
+    "trackId": 320818205,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "madonna-like-a-prayer",
+    "titre": "Like a Prayer",
+    "artiste": "Madonna",
+    "annee": 1989,
+    "trackId": 83445997,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "noir-desir-aux-sombres-heros-de-l-amer",
+    "titre": "Aux sombres héros de l'amer",
+    "artiste": "Noir Désir",
+    "annee": 1989,
+    "trackId": 1440855329,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "patrick-bruel-casser-la-voix",
+    "titre": "Casser la voix",
+    "artiste": "Patrick Bruel",
+    "annee": 1989,
+    "trackId": 595750352,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "phil-collins-another-day-in-paradise",
+    "titre": "Another Day in Paradise",
+    "artiste": "Phil Collins",
+    "annee": 1989,
+    "trackId": 1148701937,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "philippe-lafontaine-c-ur-de-loup",
+    "titre": "Cœur de loup",
+    "artiste": "Philippe Lafontaine",
+    "annee": 1989,
+    "trackId": 1448868743,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "roch-voisine-helene",
+    "titre": "Hélène",
+    "artiste": "Roch Voisine",
+    "annee": 1989,
+    "trackId": 254214693,
+    "tags": [
+      "fr",
+      "qc"
+    ]
+  },
+  {
+    "id": "technotronic-pump-up-the-jam",
+    "titre": "Pump Up the Jam",
+    "artiste": "Technotronic",
+    "annee": 1989,
+    "trackId": 1440800296,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "c-c-music-factory-gonna-make-you-sweat-everybody-dance-now",
+    "titre": "Gonna Make You Sweat (Everybody Dance Now)",
+    "artiste": "C+C Music Factory",
+    "annee": 1990,
+    "trackId": 193044536,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "madonna-vogue",
+    "titre": "Vogue",
+    "artiste": "Madonna",
+    "annee": 1990,
+    "trackId": 1622113785,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mc-hammer-u-can-t-touch-this",
+    "titre": "U Can't Touch This",
+    "artiste": "MC Hammer",
+    "annee": 1990,
+    "trackId": 724315201,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mc-solaar-bouge-de-la",
+    "annee": 1990,
+    "titre": "Bouge de là",
+    "artiste": "MC Solaar",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1572972314
+  },
+  {
+    "id": "sinead-o-connor-nothing-compares-2-u",
+    "titre": "Nothing Compares 2 U",
+    "artiste": "Sinéad O'Connor",
+    "annee": 1990,
+    "trackId": 1629105153,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "thierry-hazard-le-jerk",
+    "annee": 1990,
+    "titre": "Le Jerk",
+    "artiste": "Thierry Hazard",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1676473047
+  },
+  {
+    "id": "vanilla-ice-ice-ice-baby",
+    "titre": "Ice Ice Baby",
+    "artiste": "Vanilla Ice",
+    "annee": 1990,
+    "trackId": 292538652,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "metallica-enter-sandman",
+    "titre": "Enter Sandman",
+    "artiste": "Metallica",
+    "annee": 1991,
+    "trackId": 1571983951,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "michael-jackson-black-or-white",
+    "titre": "Black or White",
+    "artiste": "Michael Jackson",
+    "annee": 1991,
+    "trackId": 322847191,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mylene-farmer-desenchantee",
+    "titre": "Désenchantée",
+    "artiste": "Mylène Farmer",
+    "annee": 1991,
+    "trackId": 1443550005,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "nirvana-smells-like-teen-spirit",
+    "titre": "Smells Like Teen Spirit",
+    "artiste": "Nirvana",
+    "annee": 1991,
+    "trackId": 1440783625,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "r-e-m-losing-my-religion",
+    "titre": "Losing My Religion",
+    "artiste": "R.E.M.",
+    "annee": 1991,
+    "trackId": 1442996689,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "jordy-dur-dur-d-etre-bebe",
+    "titre": "Dur dur d'être bébé !",
+    "artiste": "Jordy",
+    "annee": 1992,
+    "trackId": 1777620020,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "radiohead-creep",
+    "titre": "Creep",
+    "artiste": "Radiohead",
+    "annee": 1992,
+    "trackId": 922360286,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "snap-rhythm-is-a-dancer",
+    "titre": "Rhythm Is a Dancer",
+    "artiste": "Snap!",
+    "annee": 1992,
+    "trackId": 1437330578,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "whitney-houston-i-will-always-love-you",
+    "titre": "I Will Always Love You",
+    "artiste": "Whitney Houston",
+    "annee": 1992,
+    "trackId": 6800091770,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "2-unlimited-no-limit",
+    "titre": "No Limit",
+    "artiste": "2 Unlimited",
+    "annee": 1993,
+    "trackId": 1537984200,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "alain-souchon-foule-sentimentale",
+    "titre": "Foule sentimentale",
+    "artiste": "Alain Souchon",
+    "annee": 1993,
+    "trackId": 697669407,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "axelle-red-sensualite",
+    "titre": "Sensualité",
+    "artiste": "Axelle Red",
+    "annee": 1993,
+    "trackId": 1488309588,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "culture-beat-mr-vain",
+    "titre": "Mr. Vain",
+    "artiste": "Culture Beat",
+    "annee": 1993,
+    "trackId": 505475126,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "haddaway-what-is-love",
+    "titre": "What Is Love",
+    "artiste": "Haddaway",
+    "annee": 1993,
+    "trackId": 1465685662,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "francis-cabrel-la-corrida",
+    "titre": "La Corrida",
+    "artiste": "Francis Cabrel",
+    "annee": 1994,
+    "trackId": 270148968,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "iam-je-danse-le-mia",
+    "titre": "Je danse le Mia",
+    "artiste": "IAM",
+    "annee": 1994,
+    "trackId": 945574656,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "mariah-carey-all-i-want-for-christmas-is-you",
+    "titre": "All I Want for Christmas Is You",
+    "artiste": "Mariah Carey",
+    "annee": 1994,
+    "trackId": 585972803,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "the-cranberries-zombie",
+    "titre": "Zombie",
+    "artiste": "The Cranberries",
+    "annee": 1994,
+    "trackId": 1762669878,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "celine-dion-pour-que-tu-m-aimes-encore",
+    "titre": "Pour que tu m'aimes encore",
+    "artiste": "Céline Dion",
+    "annee": 1995,
+    "trackId": 265089697,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "coolio-gangsta-s-paradise",
+    "titre": "Gangsta's Paradise",
+    "artiste": "Coolio",
+    "annee": 1995,
+    "trackId": 1206676136,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "oasis-wonderwall",
+    "titre": "Wonderwall",
+    "artiste": "Oasis",
+    "annee": 1995,
+    "trackId": 1517447333,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "pulp-common-people",
+    "titre": "Common People",
+    "artiste": "Pulp",
+    "annee": 1995,
+    "trackId": 1699708338,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "robert-miles-children",
+    "titre": "Children",
+    "artiste": "Robert Miles",
+    "annee": 1995,
+    "trackId": 1604576402,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "fugees-killing-me-softly-with-his-song",
+    "titre": "Killing Me Softly with His Song",
+    "artiste": "Fugees",
+    "annee": 1996,
+    "trackId": 1054461710,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gala-freed-from-desire",
+    "titre": "Freed from Desire",
+    "artiste": "Gala",
+    "annee": 1996,
+    "trackId": 287592533,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "khaled-aicha",
+    "titre": "Aïcha",
+    "artiste": "Khaled",
+    "annee": 1996,
+    "trackId": 584733350,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "mr-president-coco-jamboo",
+    "titre": "Coco Jamboo",
+    "artiste": "Mr. President",
+    "annee": 1996,
+    "trackId": 1877126088,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "no-doubt-don-t-speak",
+    "titre": "Don't Speak",
+    "artiste": "No Doubt",
+    "annee": 1996,
+    "trackId": 1440845557,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "spice-girls-wannabe",
+    "titre": "Wannabe",
+    "artiste": "Spice Girls",
+    "annee": 1996,
+    "trackId": 723398294,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "aqua-barbie-girl",
+    "titre": "Barbie Girl",
+    "artiste": "Aqua",
+    "annee": 1997,
+    "trackId": 1440768563,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "backstreet-boys-everybody-backstreet-s-back",
+    "titre": "Everybody (Backstreet's Back)",
+    "artiste": "Backstreet Boys",
+    "annee": 1997,
+    "trackId": 533020725,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "celine-dion-my-heart-will-go-on",
+    "titre": "My Heart Will Go On",
+    "artiste": "Céline Dion",
+    "annee": 1997,
+    "trackId": 250478333,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "chumbawamba-tubthumping",
+    "titre": "Tubthumping",
+    "artiste": "Chumbawamba",
+    "annee": 1997,
+    "trackId": 713773457,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "natalie-imbruglia-torn",
+    "titre": "Torn",
+    "artiste": "Natalie Imbruglia",
+    "annee": 1997,
+    "trackId": 263570536,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "robbie-williams-angels",
+    "titre": "Angels",
+    "artiste": "Robbie Williams",
+    "annee": 1997,
+    "trackId": 724157504,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-verve-bitter-sweet-symphony",
+    "titre": "Bitter Sweet Symphony",
+    "artiste": "The Verve",
+    "annee": 1997,
+    "trackId": 725845091,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "alain-bashung-la-nuit-je-mens",
+    "annee": 1998,
+    "titre": "La nuit je mens",
+    "artiste": "Alain Bashung",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1442567000
+  },
+  {
+    "id": "britney-spears-baby-one-more-time",
+    "titre": "…Baby One More Time",
+    "artiste": "Britney Spears",
+    "annee": 1998,
+    "trackId": 273143820,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "celine-dion-s-il-suffisait-d-aimer",
+    "titre": "S'il suffisait d'aimer",
+    "artiste": "Céline Dion",
+    "annee": 1998,
+    "trackId": 212138062,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "cher-believe",
+    "titre": "Believe",
+    "artiste": "Cher",
+    "annee": 1998,
+    "trackId": 73273491,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "garou-belle",
+    "titre": "Belle",
+    "artiste": "Garou, Daniel Lavoie & Patrick Fiori",
+    "annee": 1998,
+    "trackId": 205580898,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "johnny-hallyday-allumer-le-feu",
+    "titre": "Allumer le feu",
+    "artiste": "Johnny Hallyday",
+    "annee": 1998,
+    "trackId": 1443797372,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "larusso-tu-m-oublieras",
+    "annee": 1998,
+    "titre": "Tu m'oublieras",
+    "artiste": "Larusso",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 696040072
+  },
+  {
+    "id": "manau-la-tribu-de-dana",
+    "annee": 1998,
+    "titre": "La Tribu de Dana",
+    "artiste": "Manau",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1440921722
+  },
+  {
+    "id": "backstreet-boys-i-want-it-that-way",
+    "titre": "I Want It That Way",
+    "artiste": "Backstreet Boys",
+    "annee": 1999,
+    "trackId": 283567164,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "christina-aguilera-genie-in-a-bottle",
+    "titre": "Genie in a Bottle",
+    "artiste": "Christina Aguilera",
+    "annee": 1999,
+    "trackId": 1308542773,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "lou-bega-mambo-no-5-a-little-bit-of",
+    "titre": "Mambo No. 5 (A Little Bit Of…)",
+    "artiste": "Lou Bega",
+    "annee": 1999,
+    "trackId": 1750462267,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ricky-martin-livin-la-vida-loca",
+    "titre": "Livin' la Vida Loca",
+    "artiste": "Ricky Martin",
+    "annee": 1999,
+    "trackId": 192821659,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "zebda-tomber-la-chemise",
+    "titre": "Tomber la chemise",
+    "artiste": "Zebda",
+    "annee": 1999,
+    "trackId": 1442826612,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "alizee-moi-lolita",
+    "titre": "Moi… Lolita",
+    "artiste": "Alizée",
+    "annee": 2000,
+    "trackId": 1391459931,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "britney-spears-oops-i-did-it-again",
+    "titre": "Oops!… I Did It Again",
+    "artiste": "Britney Spears",
+    "annee": 2000,
+    "trackId": 1806140836,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "coldplay-yellow",
+    "titre": "Yellow",
+    "artiste": "Coldplay",
+    "annee": 2000,
+    "trackId": 1122782283,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "damien-sargue-les-rois-du-monde",
+    "titre": "Les Rois du monde",
+    "artiste": "Damien Sargue, Grégori Baquet & Philippe d'Avilla",
+    "annee": 2000,
+    "trackId": 6784697908,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "garou-seul",
+    "titre": "Seul",
+    "artiste": "Garou",
+    "annee": 2000,
+    "trackId": 253577409,
+    "tags": [
+      "fr",
+      "qc"
+    ]
+  },
+  {
+    "id": "henri-salvador-jardin-d-hiver",
+    "annee": 2000,
+    "titre": "Jardin d'hiver",
+    "artiste": "Henri Salvador",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 697417379
+  },
+  {
+    "id": "u2-beautiful-day",
+    "titre": "Beautiful Day",
+    "artiste": "U2",
+    "annee": 2000,
+    "trackId": 1440729857,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "garou-sous-le-vent",
+    "titre": "Sous le vent",
+    "artiste": "Garou & Céline Dion",
+    "annee": 2001,
+    "trackId": 253577417,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "kylie-minogue-can-t-get-you-out-of-my-head",
+    "titre": "Can't Get You Out of My Head",
+    "artiste": "Kylie Minogue",
+    "annee": 2001,
+    "trackId": 726320692,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mylene-farmer-les-mots",
+    "titre": "Les Mots",
+    "artiste": "Mylène Farmer & Seal",
+    "annee": 2001,
+    "trackId": 1541205729,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "noir-desir-le-vent-nous-portera",
+    "titre": "Le Vent nous portera",
+    "artiste": "Noir Désir",
+    "annee": 2001,
+    "trackId": 1440863472,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "shakira-whenever-wherever",
+    "titre": "Whenever, Wherever",
+    "artiste": "Shakira",
+    "annee": 2001,
+    "trackId": 188261029,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "eminem-lose-yourself",
+    "titre": "Lose Yourself",
+    "artiste": "Eminem",
+    "annee": 2002,
+    "trackId": 1440903439,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "indochine-j-ai-demande-a-la-lune",
+    "titre": "J'ai demandé à la lune",
+    "artiste": "Indochine",
+    "annee": 2002,
+    "trackId": 1308653778,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "renaud-manhattan-kaboul",
+    "titre": "Manhattan-Kaboul",
+    "artiste": "Renaud & Axelle Red",
+    "annee": 2002,
+    "trackId": 1449625251,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "50-cent-in-da-club",
+    "titre": "In da Club",
+    "artiste": "50 Cent",
+    "annee": 2003,
+    "trackId": 1440907550,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "beyonce-crazy-in-love",
+    "titre": "Crazy in Love",
+    "artiste": "Beyoncé",
+    "annee": 2003,
+    "trackId": 201274644,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "florent-pagny-ma-liberte-de-penser",
+    "annee": 2003,
+    "titre": "Ma liberté de penser",
+    "artiste": "Florent Pagny",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1443486391
+  },
+  {
+    "id": "in-grid-tu-es-foutu",
+    "annee": 2003,
+    "titre": "Tu es foutu",
+    "artiste": "In-Grid",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 152764437
+  },
+  {
+    "id": "mickey-3d-respire",
+    "titre": "Respire",
+    "artiste": "Mickey 3D",
+    "annee": 2003,
+    "trackId": 693715685,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "outkast-hey-ya",
+    "titre": "Hey Ya!",
+    "artiste": "OutKast",
+    "annee": 2003,
+    "trackId": 1774799818,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-white-stripes-seven-nation-army",
+    "titre": "Seven Nation Army",
+    "artiste": "The White Stripes",
+    "annee": 2003,
+    "trackId": 1533513537,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "tragedie-hey-oh",
+    "annee": 2003,
+    "titre": "Hey Oh",
+    "artiste": "Tragédie",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1483612772
+  },
+  {
+    "id": "amel-bent-ma-philosophie",
+    "titre": "Ma philosophie",
+    "artiste": "Amel Bent",
+    "annee": 2004,
+    "trackId": 255114040,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "calogero-si-seulement-je-pouvais-lui-manquer",
+    "annee": 2004,
+    "titre": "Si seulement je pouvais lui manquer",
+    "artiste": "Calogero",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1442260890
+  },
+  {
+    "id": "k-maro-femme-like-u-donne-moi-ton-corps",
+    "titre": "Femme Like U (Donne-moi ton corps)",
+    "artiste": "K-Maro",
+    "annee": 2004,
+    "trackId": 1674218597,
+    "tags": [
+      "fr",
+      "qc"
+    ]
+  },
+  {
+    "id": "sinsemilia-tout-le-bonheur-du-monde",
+    "titre": "Tout le bonheur du monde",
+    "artiste": "Sinsemilia",
+    "annee": 2004,
+    "trackId": 1534140438,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "bob-sinclar-love-generation",
+    "titre": "Love Generation",
+    "artiste": "Bob Sinclar",
+    "annee": 2005,
+    "trackId": 79392152,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gorillaz-feel-good-inc",
+    "titre": "Feel Good Inc.",
+    "artiste": "Gorillaz",
+    "annee": 2005,
+    "trackId": 850583586,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "madonna-hung-up",
+    "titre": "Hung Up",
+    "artiste": "Madonna",
+    "annee": 2005,
+    "trackId": 91989806,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "amy-winehouse-rehab",
+    "titre": "Rehab",
+    "artiste": "Amy Winehouse",
+    "annee": 2006,
+    "trackId": 1440856220,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gnarls-barkley-crazy",
+    "titre": "Crazy",
+    "artiste": "Gnarls Barkley",
+    "annee": 2006,
+    "trackId": 145544307,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "shakira-hips-don-t-lie",
+    "titre": "Hips Don't Lie",
+    "artiste": "Shakira",
+    "annee": 2006,
+    "trackId": 1817217063,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "camille-le-festin",
+    "titre": "Le Festin",
+    "artiste": "Camille",
+    "annee": 2007,
+    "trackId": 712408739,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "christophe-willem-double-je",
+    "titre": "Double je",
+    "artiste": "Christophe Willem",
+    "annee": 2007,
+    "trackId": 250323666,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "leona-lewis-bleeding-love",
+    "titre": "Bleeding Love",
+    "artiste": "Leona Lewis",
+    "annee": 2007,
+    "trackId": 345289046,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mark-ronson-valerie",
+    "titre": "Valerie",
+    "artiste": "Mark Ronson & Amy Winehouse",
+    "annee": 2007,
+    "trackId": 259214627,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "rihanna-umbrella",
+    "titre": "Umbrella",
+    "artiste": "Rihanna",
+    "annee": 2007,
+    "trackId": 1441154437,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "beyonce-single-ladies-put-a-ring-on-it",
+    "titre": "Single Ladies (Put a Ring on It)",
+    "artiste": "Beyoncé",
+    "annee": 2008,
+    "trackId": 295784137,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "c-ur-de-pirate-comme-des-enfants",
+    "titre": "Comme des enfants",
+    "artiste": "Cœur de pirate",
+    "annee": 2008,
+    "trackId": 1713942728,
+    "tags": [
+      "fr",
+      "qc"
+    ]
+  },
+  {
+    "id": "coldplay-viva-la-vida",
+    "titre": "Viva la Vida",
+    "artiste": "Coldplay",
+    "annee": 2008,
+    "trackId": 1122773680,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "duffy-mercy",
+    "titre": "Mercy",
+    "artiste": "Duffy",
+    "annee": 2008,
+    "trackId": 1446776993,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gregoire-toi-moi",
+    "annee": 2008,
+    "titre": "Toi + moi",
+    "artiste": "Grégoire",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1434083889
+  },
+  {
+    "id": "lady-gaga-poker-face",
+    "titre": "Poker Face",
+    "artiste": "Lady Gaga",
+    "annee": 2008,
+    "trackId": 1442536859,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "helmut-fritz-ca-m-enerve",
+    "titre": "Ça m'énerve",
+    "artiste": "Helmut Fritz",
+    "annee": 2009,
+    "trackId": 305988848,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "lady-gaga-bad-romance",
+    "titre": "Bad Romance",
+    "artiste": "Lady Gaga",
+    "annee": 2009,
+    "trackId": 1444396356,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "stromae-alors-on-danse",
+    "titre": "Alors on danse",
+    "artiste": "Stromae",
+    "annee": 2009,
+    "trackId": 1444872841,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "the-black-eyed-peas-i-gotta-feeling",
+    "titre": "I Gotta Feeling",
+    "artiste": "The Black Eyed Peas",
+    "annee": 2009,
+    "trackId": 1440773907,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "adele-rolling-in-the-deep",
+    "titre": "Rolling in the Deep",
+    "artiste": "Adele",
+    "annee": 2010,
+    "trackId": 403037877,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "shakira-waka-waka-this-time-for-africa",
+    "titre": "Waka Waka (This Time for Africa)",
+    "artiste": "Shakira",
+    "annee": 2010,
+    "trackId": 843677867,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "zaz-je-veux",
+    "titre": "Je veux",
+    "artiste": "Zaz",
+    "annee": 2010,
+    "trackId": 693461512,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "adele-someone-like-you",
+    "titre": "Someone Like You",
+    "artiste": "Adele",
+    "annee": 2011,
+    "trackId": 1545376023,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "david-guetta-titanium",
+    "titre": "Titanium",
+    "artiste": "David Guetta",
+    "annee": 2011,
+    "trackId": 726390516,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gotye-somebody-that-i-used-to-know",
+    "titre": "Somebody That I Used to Know",
+    "artiste": "Gotye",
+    "annee": 2011,
+    "trackId": 1519616587,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "jessie-j-price-tag",
+    "titre": "Price Tag",
+    "artiste": "Jessie J",
+    "annee": 2011,
+    "trackId": 1446021147,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "justin-bieber-mistletoe",
+    "titre": "Mistletoe",
+    "artiste": "Justin Bieber",
+    "annee": 2011,
+    "trackId": 1440650039,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "lmfao-party-rock-anthem",
+    "titre": "Party Rock Anthem",
+    "artiste": "LMFAO",
+    "annee": 2011,
+    "trackId": 1440756789,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "maroon-5-moves-like-jagger",
+    "titre": "Moves Like Jagger",
+    "artiste": "Maroon 5",
+    "annee": 2011,
+    "trackId": 1440855997,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "mika-elle-me-dit",
+    "titre": "Elle me dit",
+    "artiste": "Mika",
+    "annee": 2011,
+    "trackId": 1442937728,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "rihanna-we-found-love",
+    "titre": "We Found Love",
+    "artiste": "Rihanna",
+    "annee": 2011,
+    "trackId": 1443062143,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "adele-skyfall",
+    "titre": "Skyfall",
+    "artiste": "Adele",
+    "annee": 2012,
+    "trackId": 566322365,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "imagine-dragons-radioactive",
+    "titre": "Radioactive",
+    "artiste": "Imagine Dragons",
+    "annee": 2012,
+    "trackId": 1440860488,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "psy-gangnam-style",
+    "titre": "Gangnam Style",
+    "artiste": "PSY",
+    "annee": 2012,
+    "trackId": 1445144527,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "rihanna-diamonds",
+    "titre": "Diamonds",
+    "artiste": "Rihanna",
+    "annee": 2012,
+    "trackId": 1443232440,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "anais-delva-liberee-delivree",
+    "annee": 2013,
+    "titre": "Libérée, délivrée",
+    "artiste": "Anaïs Delva",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1442974971
+  },
+  {
+    "id": "avicii-wake-me-up",
+    "titre": "Wake Me Up",
+    "artiste": "Avicii",
+    "annee": 2013,
+    "trackId": 1530325787,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "daft-punk-get-lucky",
+    "titre": "Get Lucky",
+    "artiste": "Daft Punk",
+    "annee": 2013,
+    "trackId": 636968288,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "idina-menzel-let-it-go",
+    "titre": "Let It Go",
+    "artiste": "Idina Menzel",
+    "annee": 2013,
+    "trackId": 1440618281,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "indila-derniere-danse",
+    "titre": "Dernière danse",
+    "artiste": "Indila",
+    "annee": 2013,
+    "trackId": 1440815153,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "john-legend-all-of-me",
+    "titre": "All of Me",
+    "artiste": "John Legend",
+    "annee": 2013,
+    "trackId": 1441844542,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "katy-perry-roar",
+    "titre": "Roar",
+    "artiste": "Katy Perry",
+    "annee": 2013,
+    "trackId": 1440818897,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "kelly-clarkson-underneath-the-tree",
+    "titre": "Underneath the Tree",
+    "artiste": "Kelly Clarkson",
+    "annee": 2013,
+    "trackId": 721070716,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "lorde-royals",
+    "titre": "Royals",
+    "artiste": "Lorde",
+    "annee": 2013,
+    "trackId": 1594982922,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "maitre-gims-bella",
+    "titre": "Bella",
+    "artiste": "Maître Gims",
+    "annee": 2013,
+    "trackId": 749321955,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "maitre-gims-j-me-tire",
+    "annee": 2013,
+    "titre": "J'me tire",
+    "artiste": "Maître Gims",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 749310621
+  },
+  {
+    "id": "onerepublic-counting-stars",
+    "titre": "Counting Stars",
+    "artiste": "OneRepublic",
+    "annee": 2013,
+    "trackId": 1440862803,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "pharrell-williams-happy",
+    "titre": "Happy",
+    "artiste": "Pharrell Williams",
+    "annee": 2013,
+    "trackId": 863835363,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "stromae-papaoutai",
+    "titre": "Papaoutai",
+    "artiste": "Stromae",
+    "annee": 2013,
+    "trackId": 1440856007,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "stromae-formidable",
+    "titre": "Formidable",
+    "artiste": "Stromae",
+    "annee": 2013,
+    "trackId": 990804827,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "stromae-tous-les-memes",
+    "titre": "Tous les mêmes",
+    "artiste": "Stromae",
+    "annee": 2013,
+    "trackId": 1440856013,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "ariana-grande-santa-tell-me",
+    "titre": "Santa Tell Me",
+    "artiste": "Ariana Grande",
+    "annee": 2014,
+    "trackId": 1444319982,
+    "tags": [
+      "int",
+      "noel"
+    ]
+  },
+  {
+    "id": "black-m-sur-ma-route",
+    "titre": "Sur ma route",
+    "artiste": "Black M",
+    "annee": 2014,
+    "trackId": 1057643172,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "christine-and-the-queens-christine",
+    "titre": "Christine",
+    "artiste": "Christine and the Queens",
+    "annee": 2014,
+    "trackId": 1325689477,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "clean-bandit-rather-be",
+    "titre": "Rather Be",
+    "artiste": "Clean Bandit",
+    "annee": 2014,
+    "trackId": 742117652,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ed-sheeran-thinking-out-loud",
+    "titre": "Thinking Out Loud",
+    "artiste": "Ed Sheeran",
+    "annee": 2014,
+    "trackId": 858518134,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "kendji-girac-andalouse",
+    "titre": "Andalouse",
+    "artiste": "Kendji Girac",
+    "annee": 2014,
+    "trackId": 1779558595,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "louane-je-vole",
+    "titre": "Je vole",
+    "artiste": "Louane",
+    "annee": 2014,
+    "trackId": 1799767180,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "mark-ronson-uptown-funk",
+    "titre": "Uptown Funk",
+    "artiste": "Mark Ronson",
+    "annee": 2014,
+    "trackId": 943946671,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sam-smith-stay-with-me",
+    "titre": "Stay with Me",
+    "artiste": "Sam Smith",
+    "annee": 2014,
+    "trackId": 1536993755,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "taylor-swift-shake-it-off",
+    "titre": "Shake It Off",
+    "artiste": "Taylor Swift",
+    "annee": 2014,
+    "trackId": 1445882199,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "vianney-pas-la",
+    "titre": "Pas là",
+    "artiste": "Vianney",
+    "annee": 2014,
+    "trackId": 1446912628,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "adele-hello",
+    "titre": "Hello",
+    "artiste": "Adele",
+    "annee": 2015,
+    "trackId": 1051332387,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "louane-jour-1",
+    "titre": "Jour 1",
+    "artiste": "Louane",
+    "annee": 2015,
+    "trackId": 1799766694,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "maitre-gims-sapes-comme-jamais",
+    "titre": "Sapés comme jamais",
+    "artiste": "Maître Gims",
+    "annee": 2015,
+    "trackId": 1041473132,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "maitre-gims-est-ce-que-tu-m-aimes",
+    "annee": 2015,
+    "titre": "Est-ce que tu m'aimes ?",
+    "artiste": "Maître Gims",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1442578433
+  },
+  {
+    "id": "major-lazer-lean-on",
+    "titre": "Lean On",
+    "artiste": "Major Lazer & DJ Snake",
+    "annee": 2015,
+    "trackId": 1858200208,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "willy-william-ego",
+    "titre": "Ego",
+    "artiste": "Willy William",
+    "annee": 2015,
+    "trackId": 1592222453,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "justin-timberlake-can-t-stop-the-feeling",
+    "titre": "Can't Stop the Feeling!",
+    "artiste": "Justin Timberlake",
+    "annee": 2016,
+    "trackId": 1573772966,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sia-cheap-thrills",
+    "titre": "Cheap Thrills",
+    "artiste": "Sia",
+    "annee": 2016,
+    "trackId": 1055074640,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "vianney-je-m-en-vais",
+    "titre": "Je m'en vais",
+    "artiste": "Vianney",
+    "annee": 2016,
+    "trackId": 1448498375,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "camila-cabello-havana",
+    "titre": "Havana",
+    "artiste": "Camila Cabello",
+    "annee": 2017,
+    "trackId": 1321217032,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "ed-sheeran-shape-of-you",
+    "titre": "Shape of You",
+    "artiste": "Ed Sheeran",
+    "annee": 2017,
+    "trackId": 1193701392,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "imagine-dragons-believer",
+    "titre": "Believer",
+    "artiste": "Imagine Dragons",
+    "annee": 2017,
+    "trackId": 1411628233,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "luis-fonsi-despacito",
+    "titre": "Despacito",
+    "artiste": "Luis Fonsi",
+    "annee": 2017,
+    "trackId": 1447401620,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "orelsan-basique",
+    "titre": "Basique",
+    "artiste": "Orelsan",
+    "annee": 2017,
+    "trackId": 1788306382,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "angele-ta-reine",
+    "annee": 2018,
+    "titre": "Ta reine",
+    "artiste": "Angèle",
+    "tags": [
+      "fr",
+      "be"
+    ],
+    "trackId": 1434408441
+  },
+  {
+    "id": "angele-tout-oublier",
+    "titre": "Tout oublier",
+    "artiste": "Angèle & Roméo Elvis",
+    "annee": 2018,
+    "trackId": 1434408435,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "aya-nakamura-djadja",
+    "titre": "Djadja",
+    "artiste": "Aya Nakamura",
+    "annee": 2018,
+    "trackId": 1484019266,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "aya-nakamura-copines",
+    "titre": "Copines",
+    "artiste": "Aya Nakamura",
+    "annee": 2018,
+    "trackId": 1484019268,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "lady-gaga-shallow",
+    "titre": "Shallow",
+    "artiste": "Lady Gaga & Bradley Cooper",
+    "annee": 2018,
+    "trackId": 1434371887,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "lil-nas-x-old-town-road",
+    "titre": "Old Town Road",
+    "artiste": "Lil Nas X",
+    "annee": 2018,
+    "trackId": 1456313177,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "angele-balance-ton-quoi",
+    "titre": "Balance ton quoi",
+    "artiste": "Angèle",
+    "annee": 2019,
+    "trackId": 1434408433,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "aya-nakamura-pookie",
+    "titre": "Pookie",
+    "artiste": "Aya Nakamura",
+    "annee": 2019,
+    "trackId": 1484019269,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "billie-eilish-bad-guy",
+    "titre": "Bad Guy",
+    "artiste": "Billie Eilish",
+    "annee": 2019,
+    "trackId": 1450695739,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dua-lipa-don-t-start-now",
+    "titre": "Don't Start Now",
+    "artiste": "Dua Lipa",
+    "annee": 2019,
+    "trackId": 1552269070,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "shawn-mendes-senorita",
+    "titre": "Señorita",
+    "artiste": "Shawn Mendes & Camila Cabello",
+    "annee": 2019,
+    "trackId": 1474313941,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "the-weeknd-blinding-lights",
+    "titre": "Blinding Lights",
+    "artiste": "The Weeknd",
+    "annee": 2019,
+    "trackId": 1505683988,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "tones-and-i-dance-monkey",
+    "titre": "Dance Monkey",
+    "artiste": "Tones and I",
+    "annee": 2019,
+    "trackId": 1575203930,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "vitaa-avant-toi",
+    "annee": 2019,
+    "titre": "Avant toi",
+    "artiste": "Vitaa & Slimane",
+    "tags": [
+      "fr"
+    ],
+    "trackId": 1741015198
+  },
+  {
+    "id": "dua-lipa-levitating",
+    "titre": "Levitating",
+    "artiste": "Dua Lipa",
+    "annee": 2020,
+    "trackId": 1551179407,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "gjon-s-tears-tout-l-univers",
+    "titre": "Tout l'univers",
+    "artiste": "Gjon's Tears",
+    "annee": 2020,
+    "trackId": 1617388371,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "glass-animals-heat-waves",
+    "titre": "Heat Waves",
+    "artiste": "Glass Animals",
+    "annee": 2020,
+    "trackId": 1681997803,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "angele-bruxelles-je-t-aime",
+    "titre": "Bruxelles je t'aime",
+    "artiste": "Angèle",
+    "annee": 2021,
+    "trackId": 1611578829,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "barbara-pravi-voila",
+    "titre": "Voilà",
+    "artiste": "Barbara Pravi",
+    "annee": 2021,
+    "trackId": 1592352556,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "ed-sheeran-bad-habits",
+    "titre": "Bad Habits",
+    "artiste": "Ed Sheeran",
+    "annee": 2021,
+    "trackId": 1581087532,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "maneskin-zitti-e-buoni",
+    "titre": "Zitti e buoni",
+    "artiste": "Måneskin",
+    "annee": 2021,
+    "trackId": 1558504599,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "olivia-rodrigo-drivers-license",
+    "titre": "drivers license",
+    "artiste": "Olivia Rodrigo",
+    "annee": 2021,
+    "trackId": 1560735480,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "stromae-sante",
+    "titre": "Santé",
+    "artiste": "Stromae",
+    "annee": 2021,
+    "trackId": 1621698809,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "the-kid-laroi-stay",
+    "titre": "Stay",
+    "artiste": "The Kid LAROI & Justin Bieber",
+    "annee": 2021,
+    "trackId": 1574968888,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "harry-styles-as-it-was",
+    "titre": "As It Was",
+    "artiste": "Harry Styles",
+    "annee": 2022,
+    "trackId": 1615585008,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "stromae-l-enfer",
+    "titre": "L'enfer",
+    "artiste": "Stromae",
+    "annee": 2022,
+    "trackId": 1636015322,
+    "tags": [
+      "fr",
+      "be"
+    ]
+  },
+  {
+    "id": "taylor-swift-anti-hero",
+    "titre": "Anti-Hero",
+    "artiste": "Taylor Swift",
+    "annee": 2022,
+    "trackId": 1689131533,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dua-lipa-dance-the-night",
+    "titre": "Dance the Night",
+    "artiste": "Dua Lipa",
+    "annee": 2023,
+    "trackId": 6772180437,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "dua-lipa-houdini",
+    "titre": "Houdini",
+    "artiste": "Dua Lipa",
+    "annee": 2023,
+    "trackId": 1714502827,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "la-zarra-evidemment",
+    "titre": "Évidemment",
+    "artiste": "La Zarra",
+    "annee": 2023,
+    "trackId": 1673032905,
+    "tags": [
+      "fr",
+      "qc"
+    ]
+  },
+  {
+    "id": "loreen-tattoo",
+    "titre": "Tattoo",
+    "artiste": "Loreen",
+    "annee": 2023,
+    "trackId": 1672056675,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "miley-cyrus-flowers",
+    "titre": "Flowers",
+    "artiste": "Miley Cyrus",
+    "annee": 2023,
+    "trackId": 1702906535,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "zaho-de-sagazan-la-symphonie-des-eclairs",
+    "titre": "La Symphonie des éclairs",
+    "artiste": "Zaho de Sagazan",
+    "annee": 2023,
+    "trackId": 1770020887,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "benson-boone-beautiful-things",
+    "titre": "Beautiful Things",
+    "artiste": "Benson Boone",
+    "annee": 2024,
+    "trackId": 1724488124,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "billie-eilish-birds-of-a-feather",
+    "titre": "Birds of a Feather",
+    "artiste": "Billie Eilish",
+    "annee": 2024,
+    "trackId": 1739659142,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "lady-gaga-die-with-a-smile",
+    "titre": "Die with a Smile",
+    "artiste": "Lady Gaga & Bruno Mars",
+    "annee": 2024,
+    "trackId": 1792667027,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "lola-young-messy",
+    "titre": "Messy",
+    "artiste": "Lola Young",
+    "annee": 2024,
+    "trackId": 1746042186,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "rose-apt",
+    "titre": "APT.",
+    "artiste": "ROSÉ & Bruno Mars",
+    "annee": 2024,
+    "trackId": 1771105935,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "sabrina-carpenter-espresso",
+    "titre": "Espresso",
+    "artiste": "Sabrina Carpenter",
+    "annee": 2024,
+    "trackId": 1752214923,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "slimane-mon-amour",
+    "titre": "Mon amour",
+    "artiste": "Slimane",
+    "annee": 2024,
+    "trackId": 1741015048,
+    "tags": [
+      "fr"
+    ]
+  },
+  {
+    "id": "stromae-ma-meilleure-ennemie",
+    "annee": 2024,
+    "titre": "Ma meilleure ennemie",
+    "artiste": "Stromae & Pomme",
+    "tags": [
+      "fr",
+      "be"
+    ],
+    "trackId": 1803662805
+  },
+  {
+    "id": "alex-warren-ordinary",
+    "titre": "Ordinary",
+    "artiste": "Alex Warren",
+    "annee": 2025,
+    "trackId": 1804419953,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "huntr-x-golden",
+    "titre": "Golden",
+    "artiste": "HUNTR/X",
+    "annee": 2025,
+    "trackId": 1867521421,
+    "tags": [
+      "int"
+    ]
+  },
+  {
+    "id": "lady-gaga-abracadabra",
+    "titre": "Abracadabra",
+    "artiste": "Lady Gaga",
+    "annee": 2025,
+    "trackId": 1792667005,
+    "tags": [
+      "int"
+    ]
+  }
+]
