@@ -812,3 +812,185 @@ h3 {
   font-weight: 600;
   opacity: 0.8;
 }
+
+/* ===== Écran partagé (mode table) : une moitié par camp, platine au centre ===== */
+.plateau {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.camp {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 0;
+  overflow: hidden;
+  padding: 10px 12px 4px;
+}
+.camp.haut {
+  transform: rotate(180deg);
+}
+.camp-entete {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0 8px;
+  order: 2; /* noms au bord de la table, frise vers le centre */
+}
+.camp .frise {
+  order: 1;
+  min-height: 0;
+  padding: 8px 16px;
+}
+.camp .frise > :first-child {
+  margin-left: auto;
+}
+.camp .frise > :last-child {
+  margin-right: auto;
+}
+.camp .carte {
+  width: 120px;
+  height: 164px;
+  border-radius: 14px;
+  padding: 8px 8px 10px;
+}
+.camp .carte .annee {
+  font-size: 34px;
+}
+.camp .carte .titre {
+  font-size: 13px;
+}
+.camp .carte .artiste {
+  font-size: 12px;
+}
+.camp .creneau {
+  height: 164px;
+}
+.camp .frise.placement .creneau {
+  width: 64px;
+}
+.camp .carte.mystere {
+  width: 120px;
+  height: 164px;
+}
+.platine-zone {
+  position: relative;
+  border-block: 1px solid #ffffff1f;
+  background: radial-gradient(ellipse at center, #ffffff0d, transparent 70%);
+  padding: 10px 64px;
+  transition: transform 0.6s cubic-bezier(0.6, 0, 0.3, 1);
+}
+.platine-zone.haut {
+  transform: rotate(180deg);
+}
+.platine-contenu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+.platine-texte {
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  min-width: 0;
+}
+.platine-texte h2 {
+  margin: 0;
+}
+.consigne {
+  font-size: 20px;
+  font-weight: 700;
+}
+.platine {
+  flex: 0 0 auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, #111 0 2px, #1d1d1d 2px 4px);
+  box-shadow: 0 0 0 4px #ffffff18, var(--ombre);
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.platine::after {
+  content: '';
+  position: absolute;
+  inset: 36%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #111 0 10%, var(--accent) 11%);
+}
+.platine.tourne {
+  animation: tourne 2.4s linear infinite;
+}
+.platine-point {
+  position: relative;
+  z-index: 1;
+  font-weight: 900;
+  font-size: 22px;
+  color: #fff;
+}
+.menu-plateau {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.fil-tour {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: var(--couleur);
+  box-shadow: 0 0 18px var(--couleur);
+  pointer-events: none;
+}
+.fil-tour.bas {
+  bottom: 0;
+}
+.fil-tour.haut {
+  top: 0;
+}
+@media (max-height: 700px) {
+  .platine {
+    width: 84px;
+    height: 84px;
+  }
+  .camp .carte,
+  .camp .carte.mystere,
+  .camp .creneau {
+    height: 116px;
+  }
+  .camp .carte {
+    width: 88px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .platine.tourne {
+    animation: none;
+  }
+}
+@media (max-width: 600px) {
+  .platine-zone {
+    padding: 8px 52px 8px 12px;
+  }
+  .platine-contenu {
+    gap: 10px;
+  }
+  .platine {
+    width: 56px;
+    height: 56px;
+  }
+  .platine-texte h2 {
+    font-size: 22px;
+  }
+  .consigne {
+    font-size: 16px;
+  }
+  .camp-entete .puce-joueur {
+    max-width: 100%;
+  }
+}

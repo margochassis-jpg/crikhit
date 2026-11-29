@@ -31,10 +31,11 @@ import {
   Oriente,
   PaveNumerique,
   useAntiVeille,
-  type Prise,
 } from './composants';
 import { Fin } from './Fin';
+import { Controles, Message, prisesManche } from './jeuCommun';
 import { Menu } from './Menu';
+import { Plateau } from './Plateau';
 
 function useLecteur(): EtatLecteur {
   const [etat, setEtat] = useState(lecteur.etat);
@@ -90,6 +91,16 @@ export function Jeu() {
   const table = prefs.modeTable && partie.joueurs.some((j) => j.cote);
   const cote: Cote = !table ? 'bas' : partie.phase === 'contestation' ? coteContestataires(partie) : coteActif(partie);
   const reveler = partie.phase === 'revelation' || partie.phase === 'resultat';
+
+  // Mode table en compétitif : écran partagé (une moitié par camp, platine au centre).
+  if (table && !estCoop(partie) && !reveler) {
+    return (
+      <>
+        <Plateau audio={audio} onMenu={() => setMenu(true)} />
+        {menu && <Menu onFermer={() => setMenu(false)} />}
+      </>
+    );
+  }
 
   const corps = (
     <>
@@ -171,16 +182,6 @@ function BandeauOppose() {
   );
 }
 
-function Message() {
-  const { partie } = useApp();
-  const m = partie?.manche?.message;
-  return m ? (
-    <div className="message-discret" key={m + partie?.manche?.chansonId}>
-      {m}
-    </div>
-  ) : null;
-}
-
 // ---------------------------------------------------------------------------
 // 1. Au tour de…
 // ---------------------------------------------------------------------------
@@ -248,37 +249,6 @@ function Intro({ audio }: { audio: EtatLecteur }) {
 // ---------------------------------------------------------------------------
 // 2-3. Écoute et placement
 // ---------------------------------------------------------------------------
-function Controles({ audio }: { audio: EtatLecteur }) {
-  const enLecture = audio.statut === 'lecture';
-  return (
-    <div className="ligne" style={{ justifyContent: 'center', flexWrap: 'nowrap' }}>
-      <div className={`ondes${enLecture ? '' : ' arret'}`} aria-hidden>
-        <span />
-        <span />
-        <span />
-        <span />
-        <span />
-      </div>
-      <div className="lecteur">
-        <button
-          className="btn rond secondaire"
-          style={{ width: 68, height: 68, fontSize: 28 }}
-          onClick={() => (enLecture ? lecteur.pause() : void lecteur.jouer())}
-          aria-label={enLecture ? 'Pause' : 'Lecture'}
-        >
-          {enLecture ? '❚❚' : '▶'}
-        </button>
-        <div className="progression" role="progressbar" aria-valuenow={Math.round(audio.progression * 100)}>
-          <div style={{ width: `${audio.progression * 100}%` }} />
-        </div>
-        <button className="btn fantome" onClick={() => void lecteur.reecouter()}>
-          ↺ Réécouter
-        </button>
-      </div>
-    </div>
-  );
-}
-
 function Ecoute({ audio }: { audio: EtatLecteur }) {
   const { partie, catalogue, jouer } = useApp();
   const e = partie!;
@@ -337,16 +307,6 @@ function SaisieAnnee() {
 // ---------------------------------------------------------------------------
 // 4. Contestation
 // ---------------------------------------------------------------------------
-function prisesManche(e: EtatJeu): Prise[] {
-  const m = e.manche!;
-  const nom = (id: string) => e.joueurs.find((j) => j.id === id)!;
-  const actif = joueurActif(e);
-  return [
-    ...(m.position !== null ? [{ position: m.position, couleur: actif.couleur, nom: actif.nom }] : []),
-    ...m.contestations.map((c) => ({ position: c.position, couleur: nom(c.joueurId).couleur, nom: nom(c.joueurId).nom })),
-  ];
-}
-
 function Contestation() {
   const { partie, catalogue, jouer } = useApp();
   const e = partie!;
