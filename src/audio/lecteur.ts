@@ -2,7 +2,7 @@
  * Lecteur audio de Crik'Hit.
  * - Safari iOS exige un geste utilisateur : débloquer() est appelé au premier appui,
  *   et jouer() est toujours déclenché par un appui (bouton « Écouter »).
- * - Source : fichier importé (IndexedDB) s'il existe, sinon extrait iTunes.
+ * - Source : fichier importé (IndexedDB) s'il existe, sinon extrait iTunes, sinon extrait Deezer.
  * - Point de départ et durée d'écoute (30 s, 60 s, complet) pour les fichiers importés.
  * - Préchargement des prochaines chansons (URL d'extrait + données audio).
  * - Extrait introuvable ou en erreur → statut « indisponible » (le jeu tire une autre chanson).
@@ -31,7 +31,7 @@ export interface SourceAudio {
   /** Durée d'écoute en secondes, ou null pour le morceau complet. */
   duree: number | null;
   pochette: string | null;
-  origine: 'fichier' | 'itunes';
+  origine: 'fichier' | 'itunes' | 'deezer';
   /** Libère l'URL d'objet (fichier importé). */
   liberer?: () => void;
 }
@@ -50,9 +50,16 @@ export interface EtatLecteur {
   longueur: number | null;
 }
 
+export interface SourceExtraits {
+  recuperer(ids: number[]): Promise<Map<number, Extrait | null>>;
+  oublier(id: number): void;
+}
+
 export interface Dependances {
   creerAudio: () => ElementAudio;
-  extraits: { recuperer(ids: number[]): Promise<Map<number, Extrait | null>>; oublier(id: number): void };
+  extraits: SourceExtraits;
+  /** Seconde source (Deezer) pour les chansons sans trackId iTunes. */
+  deezer?: SourceExtraits;
   fichierPour: (chansonId: string) => Promise<FichierAudio | null>;
   creerUrlObjet: (b: Blob) => string;
   revoquerUrlObjet: (u: string) => void;
@@ -139,11 +146,19 @@ export class Lecteur {
         liberer: () => this.d.revoquerUrlObjet(url),
       };
     }
-    if (chanson.trackId === null) return null;
+    const distante = this.sourceDistante(chanson);
+    if (!distante) return null;
     if (!this.d.enLigne()) throw new ErreurHorsLigne();
-    const e = (await this.d.extraits.recuperer([chanson.trackId])).get(chanson.trackId);
+    const e = (await distante.service.recuperer([distante.id])).get(distante.id);
     if (!e) return null;
-    return { url: e.previewUrl, debut: 0, duree: null, pochette: e.pochette, origine: 'itunes' };
+    return { url: e.previewUrl, debut: 0, duree: null, pochette: e.pochette, origine: distante.origine };
+  }
+
+  /** Extrait en ligne d'une chanson : iTunes en priorité, sinon Deezer. */
+  private sourceDistante(c: Chanson): { service: SourceExtraits; id: number; origine: 'itunes' | 'deezer' } | null {
+    if (c.trackId !== null) return { service: this.d.extraits, id: c.trackId, origine: 'itunes' };
+    if (c.deezerId && this.d.deezer) return { service: this.d.deezer, id: c.deezerId, origine: 'deezer' };
+    return null;
   }
 
   /**
@@ -153,6 +168,7 @@ export class Lecteur {
   async precharger(chansons: Chanson[]): Promise<string[]> {
     const ids = chansons.map((c) => c.trackId).filter((x): x is number => x !== null);
     if (ids.length && this.d.enLigne()) await this.d.extraits.recuperer(ids).catch(() => undefined);
+    // Les extraits Deezer sont résolus un par un dans preparer().
     const introuvables: string[] = [];
     await Promise.all(
       chansons.map(async (c) => {
@@ -175,7 +191,7 @@ export class Lecteur {
 
   private async preparer(c: Chanson): Promise<SourceAudio | null> {
     const s = await this.resoudre(c);
-    if (!s || s.origine !== 'itunes' || !this.d.precharger) return s;
+    if (!s || s.origine === 'fichier' || !this.d.precharger) return s;
     try {
       const blob = await this.d.precharger(s.url);
       const url = this.d.creerUrlObjet(blob);
@@ -271,13 +287,14 @@ export class Lecteur {
   private async surErreur() {
     const c = this.chanson;
     if (!c || !this.source || this.source.url === SILENCE) return;
-    if (!this.d.enLigne() && this.source.origine === 'itunes') {
+    if (!this.d.enLigne() && this.source.origine !== 'fichier') {
       this.majEtat({ statut: 'hors-ligne' });
       return;
     }
-    if (this.source.origine === 'itunes' && c.trackId !== null && this.relances === 0) {
+    const distante = this.sourceDistante(c);
+    if (this.source.origine !== 'fichier' && distante && this.relances === 0) {
       this.relances++;
-      this.d.extraits.oublier(c.trackId);
+      distante.service.oublier(distante.id);
       this.source = null;
       const s = await this.resoudre(c).catch(() => null);
       if (s && this.chanson?.id === c.id) {

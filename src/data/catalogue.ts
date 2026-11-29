@@ -14,5 +14,5 @@ export function construireCatalogue(perso: Chanson[] = []): Catalogue {
 /** Une chanson est jouable si elle a un extrait en ligne ou un fichier importé. */
 export function estJouable(s: Chanson, fichiersLocaux: Set<string>, enLigne: boolean): boolean {
   if (fichiersLocaux.has(s.id)) return true;
-  return enLigne && s.trackId !== null;
+  return enLigne && (s.trackId !== null || Boolean(s.deezerId));
 }

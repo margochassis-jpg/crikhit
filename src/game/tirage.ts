@@ -25,8 +25,9 @@ export function estFrancophone(c: Chanson): boolean {
   return c.tags.includes('fr') || c.tags.includes('be');
 }
 
+/** Décennie d'une année ; tout ce qui précède 1950 est regroupé avec les années 1940 (« Avant 50 »). */
 export function decennie(annee: number): number {
-  return Math.floor(annee / 10) * 10;
+  return Math.max(1940, Math.floor(annee / 10) * 10);
 }
 
 /** Chansons éligibles selon les filtres de la partie. */
@@ -38,6 +39,7 @@ export function filtrerCatalogue(
   return Object.values(catalogue)
     .filter((c) => filtres.noel || !c.tags.includes('noel'))
     .filter((c) => !filtres.francophoneUniquement || estFrancophone(c))
+    .filter((c) => !filtres.style || c.tags.includes(filtres.style))
     .filter((c) => filtres.decennies.length === 0 || filtres.decennies.includes(decennie(c.annee)))
     .filter(disponible)
     .map((c) => c.id);

@@ -1,0 +1,309 @@
+# Playlist « Summer party » envoyée le 2026-11-29 — étiquette « ete »
+# Titres déjà au catalogue : on ajoute seulement l'étiquette.
+1986|Voyage, voyage|Desireless|fr,ete
+1997|Everybody (Backstreet's Back)|Backstreet Boys|int,ete
+1986|The Final Countdown|Europe|int,ete
+1979|Banana Split|Lio|fr,be,ete
+1992|Would I Lie to You?|Charles & Eddie|int,ete
+2002|Stach Stach|Bratisla Boys|fr,ete
+2017|Havana|Camila Cabello|int,ete
+2023|Flowers|Miley Cyrus|int,ete
+2011|Titanium|David Guetta|int,ete
+1958|Nel blu dipinto di blu (Volare)|Domenico Modugno|int,ete
+1997|My Heart Will Go On|Céline Dion|int,ete
+2019|Con calma|Daddy Yankee|int,ete
+1981|Tainted Love|Soft Cell|int,ete
+1988|Don't Worry, Be Happy|Bobby McFerrin|int,ete
+1987|With or Without You|U2|int,ete
+1989|Pump Up the Jam|Technotronic|int,ete
+2014|Uptown Funk|Mark Ronson|int,ete
+1992|Creep|Radiohead|int,ete
+1989|Another Day in Paradise|Phil Collins|int,ete
+1983|Billie Jean|Michael Jackson|int,ete
+2000|Who Let the Dogs Out|Baha Men|int,ete
+1980|Could You Be Loved|Bob Marley & The Wailers|int,ete
+1999|Livin' la Vida Loca|Ricky Martin|int,ete
+2019|Pookie|Aya Nakamura|fr,ete
+1979|Hot Stuff|Donna Summer|int,ete
+2010|Bumpy Ride|Mohombi|int,ete
+1999|Mambo No. 5 (A Little Bit Of…)|Lou Bega|int,ete
+1964|Downtown|Petula Clark|int,ete
+1989|Lambada|Kaoma|int,ete
+1996|Killing Me Softly with His Song|Fugees|int,ete
+1965|California Dreamin'|The Mamas & the Papas|int,ete
+1976|Daddy Cool|Boney M.|int,ete
+2016|Can't Stop the Feeling!|Justin Timberlake|int,ete
+1981|Physical|Olivia Newton-John|int,ete
+1997|Samba de Janeiro|Bellini|int,ete
+2007|Bleeding Love|Leona Lewis|int,ete
+1961|Stand by Me|Ben E. King|int,ete
+1983|All Night Long (All Night)|Lionel Richie|int,ete
+1981|Centerfold|The J. Geils Band|int,ete
+2017|Shape of You|Ed Sheeran|int,ete
+1986|Walk Like an Egyptian|The Bangles|int,ete
+1984|Toute première fois|Jeanne Mas|fr,ete
+1985|Walking on Sunshine|Katrina and the Waves|int,ete
+1980|Call Me|Blondie|int,ete
+2017|Despacito|Luis Fonsi|int,ete
+2016|This Girl|Kungs|int,ete
+1993|Mets de l'huile|Regg'Lyss|fr,ete
+2021|Stay|The Kid LAROI & Justin Bieber|int,ete
+1997|Angels|Robbie Williams|int,ete
+1994|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John|int,ete
+2020|Levitating|Dua Lipa|int,ete
+2005|Love Generation|Bob Sinclar|int,ete
+2001|Can't Get You Out of My Head|Kylie Minogue|int,ete
+1975|Mamma Mia|ABBA|int,ete
+2001|Whenever, Wherever|Shakira|int,ete
+1996|Freed from Desire|Gala|int,ete
+1978|I Will Survive|Gloria Gaynor|int,ete
+2008|No Stress|Laurent Wolf|int,ete
+1990|Gonna Make You Sweat (Everybody Dance Now)|C+C Music Factory|int,ete
+2013|Wake Me Up|Avicii|int,ete
+2009|Ça m'énerve|Helmut Fritz|fr,ete
+1982|Il tape sur des bambous|Philippe Lavil|fr,ete
+1984|Like a Virgin|Madonna|int,ete
+2011|What Makes You Beautiful|One Direction|int,ete
+1984|Ghostbusters|Ray Parker Jr.|int,ete
+2017|Believer|Imagine Dragons|int,ete
+1974|Kung Fu Fighting|Carl Douglas|int,ete
+1986|Livin' on a Prayer|Bon Jovi|int,ete
+1976|Don't Go Breaking My Heart|Elton John & Kiki Dee|int,ete
+1980|Another One Bites the Dust|Queen|int,ete
+1978|September|Earth, Wind & Fire|int,ete
+2016|HandClap|Fitz and the Tantrums|int,ete
+2011|Rabiosa|Shakira|int,ete
+2018|Old Town Road|Lil Nas X|int,ete
+2005|Sur un air latino|Lorie|fr,ete
+2012|Logobitombo|Moussier Tombola|fr,ete
+# Nouveaux titres
+1991|Gypsy Woman (She's Homeless)|Crystal Waters|int,ete
+1972|Amoureuse|Véronique Sanson|fr,ete
+2019|Memories|Maroon 5|int,ete
+2018|X|Nicky Jam & J Balvin|int,ete
+2010|Airplanes|B.o.B|int,ete
+2000|I'm Outta Love|Anastacia|int,ete
+2000|Bye Bye Bye|*NSYNC|int,ete
+1998|Follow the Leader|The Soca Boys|int,ete
+1994|Here Comes the Hotstepper|Ini Kamoze|int,ete
+1995|I'll Be There for You|The Rembrandts|int,ete
+2001|The Middle|Jimmy Eat World|int,ete
+2012|Girl on Fire|Alicia Keys|int,ete
+1998|Suavemente|Elvis Crespo|int,ete
+2021|Love Tonight|Shouse|int,ete
+2021|I Wanna Be Your Slave|Måneskin|int,ete
+2019|Loco contigo|DJ Snake|int,ete
+1974|Lady Lay|Pierre Groscolas|fr,ete
+2020|Control|Zoe Wees|int,ete
+1991|No Son of Mine|Genesis|int,ete
+2010|Non non non (Écouter Barbara)|Camélia Jordana|fr,ete
+1985|Tchiki boum|Niagara|fr,ete
+2014|Prayer in C|Lilly Wood and the Prick|int,ete
+1977|The Passenger|Iggy Pop|int,ete
+1989|Swing the Mood|Jive Bunny and the Mastermixers|int,ete
+1985|Conga|Miami Sound Machine|int,ete
+1982|I'm So Excited|The Pointer Sisters|int,ete
+1989|I Don't Want a Lover|Texas|int,ete
+1997|Around the World|Daft Punk|int,ete
+1990|The Power|Snap!|int,ete
+1995|Boom Boom Boom|The Outhere Brothers|int,ete
+2001|Get the Party Started|P!nk|int,ete
+1998|Miami|Will Smith|int,ete
+1990|Bo le lavabo|Vincent Lagaf'|fr,ete
+2006|Maneater|Nelly Furtado|int,ete
+1978|Love Is in the Air|John Paul Young|int,ete
+1983|Reggae Night|Jimmy Cliff|int,ete
+2006|C'est les vacances|Ilona Mitrecey|fr,ete
+2012|One Day / Reckoning Song|Asaf Avidan|int,ete
+2022|Calm Down|Rema|int,ete
+2016|My Way|Calvin Harris|int,ete
+1987|Need You Tonight|INXS|int,ete
+1973|Rosalie|Carlos|fr,ete
+2011|Balada|Gusttavo Lima|int,ete
+2002|Satisfaction|Benny Benassi|int,ete
+2005|Everytime We Touch|Cascada|int,ete
+1976|Samba mambo|France Gall|fr,ete
+2017|Mafiosa|Lartiste|fr,ete
+2015|Makeba|Jain|int,ete
+2006|Chasing Cars|Snow Patrol|int,ete
+1999|All Star|Smash Mouth|int,ete
+2007|Beautiful Liar|Beyoncé & Shakira|int,ete
+2015|See You Again|Wiz Khalifa|int,ete
+1988|Du soleil dans la nuit|Gérard Blanc|fr,ete
+1967|San Francisco (Be Sure to Wear Flowers in Your Hair)|Scott McKenzie|int,ete
+2021|Le Temps|Tayc|fr,ete
+1999|La Bomba|King Africa|int,ete
+1988|Talkin' 'bout a Revolution|Tracy Chapman|int,ete
+2011|Sexy and I Know It|LMFAO|int,ete
+1960|It's Now or Never|Elvis Presley|int,ete
+1994|Basket Case|Green Day|int,ete
+2022|Never Going Home|Kungs|int,ete
+2012|Starships|Nicki Minaj|int,ete
+2003|Bring Me to Life|Evanescence|int,ete
+2020|Mood|24kGoldn|int,ete
+2000|Daddy DJ|Daddy DJ|int,ete
+1963|Summer Holiday|Cliff Richard & The Shadows|int,ete
+1993|Two Princes|Spin Doctors|int,ete
+1994|Kiss from a Rose|Seal|int,ete
+2007|Glamorous|Fergie|int,ete
+2002|Complicated|Avril Lavigne|int,ete
+2004|La Positive Attitude|Lorie|fr,ete
+2014|Budapest|George Ezra|int,ete
+1993|Macarena|Los del Río|int,ete
+2005|La camisa negra|Juanes|int,ete
+1986|Dancing on the Ceiling|Lionel Richie|int,ete
+1965|Stop! In the Name of Love|The Supremes|int,ete
+1975|I Love Rock 'n' Roll|The Arrows|int,ete
+2023|Le Feu|Kendji Girac & Vianney|fr,ete
+2020|Kings & Queens|Ava Max|int,ete
+2021|Cover Me in Sunshine|P!nk|int,ete
+1970|Darla dirladada|Dalida|fr,ete
+2011|Hangover|Taio Cruz|int,ete
+2014|Shut Up and Dance|Walk the Moon|int,ete
+1979|Hooray! Hooray! It's a Holi-Holiday|Boney M.|int,ete
+2020|Save Your Tears|The Weeknd|int,ete
+2014|Chandelier|Sia|int,ete
+1980|I'm Coming Out|Diana Ross|int,ete
+1971|Brown Sugar|The Rolling Stones|int,ete
+1995|Mysterious Girl|Peter Andre|int,ete
+2007|Crank That (Soulja Boy)|Soulja Boy|int,ete
+2007|Beautiful Girls|Sean Kingston|int,ete
+1992|Baby Got Back|Sir Mix-a-Lot|int,ete
+2011|Ai se eu te pego|Michel Teló|int,ete
+2011|Celui|Colonel Reyel|fr,ete
+1998|You Get What You Give|New Radicals|int,ete
+2001|U Remind Me|Usher|int,ete
+2004|Gasolina|Daddy Yankee|int,ete
+1992|Sweat (A La La La La Long)|Inner Circle|int,ete
+2023|Gimme Love|Sia|int,ete
+1999|Let's Get Loud|Jennifer Lopez|int,ete
+1993|What's Up?|4 Non Blondes|int,ete
+2008|I Kissed a Girl|Katy Perry|int,ete
+2006|SexyBack|Justin Timberlake|int,ete
+2007|Girlfriend|Avril Lavigne|int,ete
+1974|I Shot the Sheriff|Eric Clapton|int,ete
+1967|Happy Together|The Turtles|int,ete
+2022|2 Be Loved (Am I Ready)|Lizzo|int,ete
+2023|Teka|DJ Snake & Peso Pluma|int,ete
+2018|Comportement|Aya Nakamura|fr,ete
+2019|Some Say|Nea|int,ete
+2008|I'm Yours|Jason Mraz|int,ete
+2009|Replay|Iyaz|int,ete
+1987|Bamboléo|Gipsy Kings|int,ete
+2010|The Time (Dirty Bit)|The Black Eyed Peas|int,ete
+2021|Little Bit of Love|Tom Grennan|int,ete
+2005|Pon de Replay|Rihanna|int,ete
+1997|Il est vraiment phénoménal|Phenomenal Club|fr,ete
+1984|Forever Young|Alphaville|int,ete
+1988|Perfect|Fairground Attraction|int,ete
+1995|Lemon Tree|Fool's Garden|int,ete
+1993|The Rhythm of the Night|Corona|int,ete
+1996|No Diggity|Blackstreet|int,ete
+1989|Une chanson d'été|François Valéry|fr,ete
+2013|Dis-moi oui (Marina)|Keen'V|fr,ete
+2010|La Fiesta|Patrick Sébastien|fr,ete
+2003|Get Busy|Sean Paul|int,ete
+2015|Ain't Nobody (Loves Me Better)|Felix Jaehn|int,ete
+2015|Conmigo|Kendji Girac|fr,ete
+2022|Snap|Rosa Linn|int,ete
+2006|Rock This Party (Everybody Dance Now)|Bob Sinclar|int,ete
+2010|Hello|Martin Solveig & Dragonette|int,ete
+2018|High Hopes|Panic! at the Disco|int,ete
+2016|Perfect Strangers|Jonas Blue|int,ete
+2004|Since U Been Gone|Kelly Clarkson|int,ete
+2010|Tombé sous le charme|Christophe Maé|fr,ete
+2018|Alright|Jain|int,ete
+1999|Maria Maria|Santana|int,ete
+1999|No Scrubs|TLC|int,ete
+2010|Welcome to St. Tropez|DJ Antoine|int,ete
+2016|Les Limites|Julien Doré|fr,ete
+1975|All by Myself|Eric Carmen|int,ete
+2003|Papi chulo… te traigo el mmmm|Lorna|int,ete
+2000|Rock DJ|Robbie Williams|int,ete
+2020|Say So|Doja Cat|int,ete
+2010|Baby|Justin Bieber|int,ete
+2009|Right Round|Flo Rida|int,ete
+2019|Jerusalema|Master KG|int,ete
+1992|The World Is Stone|Cyndi Lauper|int,ete
+1970|ABC|The Jackson 5|int,ete
+2003|Never Leave You (Uh Oooh, Uh Oooh)|Lumidee|int,ete
+1973|Live and Let Die|Wings|int,ete
+2004|What You Waiting For?|Gwen Stefani|int,ete
+1965|I Can't Help Myself (Sugar Pie, Honey Bunch)|Four Tops|int,ete
+2002|Hot in Herre|Nelly|int,ete
+2007|C chô ça brûle|Magic System|fr,ete
+2013|La La La|Naughty Boy|int,ete
+2009|Ayo Technology|Milow|int,be,ete
+1996|Ironic|Alanis Morissette|int,ete
+1996|Woman|Neneh Cherry|int,ete
+2004|1, 2 Step|Ciara|int,ete
+2004|Accidentally in Love|Counting Crows|int,ete
+1985|Burning Heart|Survivor|int,ete
+1994|Can You Feel the Love Tonight|Elton John|int,ete
+2014|Bang Bang|Jessie J, Ariana Grande & Nicki Minaj|int,ete
+2008|Sweet About Me|Gabriella Cilmi|int,ete
+1975|That's the Way (I Like It)|KC and the Sunshine Band|int,ete
+2017|HUMBLE.|Kendrick Lamar|int,ete
+1972|Stuck in the Middle with You|Stealers Wheel|int,ete
+2001|Baila (Sexy Thing)|Zucchero|int,ete
+2014|Sing|Ed Sheeran|int,ete
+1999|Éteins la lumière|Axel Bauer|fr,ete
+2016|One Dance|Drake|int,ete
+1990|Enjoy the Silence|Depeche Mode|int,ete
+1983|Moonlight Shadow|Mike Oldfield|int,ete
+2005|Don't Cha|The Pussycat Dolls|int,ete
+1974|Rock Your Baby|George McCrae|int,ete
+2010|Les Lionnes|Yannick Noah|fr,ete
+1992|Jump|Kris Kross|int,ete
+2009|Break Your Heart|Taio Cruz|int,ete
+1964|The Girl from Ipanema|Stan Getz & João Gilberto|int,ete
+2011|We Are Young|fun.|int,ete
+2023|Kiss Me|Dermot Kennedy|int,ete
+1977|Bélinda|Claude François|fr,ete
+2007|Big Girl (You Are Beautiful)|Mika|int,ete
+1996|Lovefool|The Cardigans|int,ete
+2009|Stereo Love|Edward Maya|int,ete
+1995|This Is How We Do It|Montell Jordan|int,ete
+2024|Ceux qu'on était|Pierre Garnier|fr,ete
+2023|Baby Said|Måneskin|int,ete
+1978|Summer Nights|John Travolta & Olivia Newton-John|int,ete
+2002|A Thousand Miles|Vanessa Carlton|int,ete
+2021|Pepas|Farruko|int,ete
+1991|Baila me|Gipsy Kings|int,ete
+2012|Don't You Worry Child|Swedish House Mafia|int,ete
+1980|You and Me|Spargo|int,ete
+1964|I Get Around|The Beach Boys|int,ete
+2004|This Love|Maroon 5|int,ete
+2008|Just Dance|Lady Gaga|int,ete
+1993|Mr. Jones|Counting Crows|int,ete
+2012|Summertime Sadness|Lana Del Rey|int,ete
+2010|Just the Way You Are|Bruno Mars|int,ete
+2022|Atterrissage|Ronisia|fr,ete
+1976|You Should Be Dancing|Bee Gees|int,ete
+1986|La Chenille|La Bande à Basile|fr,ete
+2013|Watch Out for This (Bumaye)|Major Lazer|int,ete
+1990|Wind of Change|Scorpions|int,ete
+1979|My Sharona|The Knack|int,ete
+1989|She Drives Me Crazy|Fine Young Cannibals|int,ete
+1961|Hello Mary Lou|Ricky Nelson|int,ete
+1984|When the Rain Begins to Fall|Jermaine Jackson & Pia Zadora|int,ete
+1982|It's Raining Men|The Weather Girls|int,ete
+2020|We Are the People|Martin Garrix|int,ete
+1982|Last Night a D.J. Saved My Life|Indeep|int,ete
+1983|Red Red Wine|UB40|int,ete
+2014|Fancy|Iggy Azalea|int,ete
+2001|I'm a Slave 4 U|Britney Spears|int,ete
+1987|Syé bwa|Kassav'|fr,ete
+2021|Rock My Body|R3HAB, INNA & Sash!|int,ete
+2017|Infinity|Jaymes Young|int,ete
+2021|My Universe|Coldplay & BTS|int,ete
+2015|Sorry|Justin Bieber|int,ete
+2016|J'ai cherché|Amir|fr,ete
+2011|Destination Rio|Collectif Métissé|fr,ete
+1981|Just Can't Get Enough|Depeche Mode|int,ete
+2009|Party in the U.S.A.|Miley Cyrus|int,ete
+1990|Nah Neh Nah|Vaya Con Dios|int,be,ete
+2022|About Damn Time|Lizzo|int,ete
+1969|Whole Lotta Love|Led Zeppelin|int,ete
+1985|The Power of Love|Huey Lewis and the News|int,ete
+1983|Mise au point|Jakie Quartz|fr,ete

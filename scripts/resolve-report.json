@@ -3520,5 +3520,2771 @@
     "trouve": "Måneskin – ZITTI E BUONI (Eurovision Version)",
     "album": "ZITTI E BUONI (Eurovision Version) - Single",
     "candidats": 2
+  },
+  "mistinguett-mon-homme": {
+    "attendu": "Mistinguett – Mon homme (1920)",
+    "trouve": "Mistinguett – Mon homme",
+    "album": "Mistinguett : Succès et raretés (1920-1931)",
+    "candidats": 41
+  },
+  "josephine-baker-j-ai-deux-amours": {
+    "attendu": "Joséphine Baker – J'ai deux amours (1930)",
+    "trouve": "Joséphine Baker – J'ai deux amours",
+    "album": "Les chansons d'or (Remasterisé en 2021)",
+    "candidats": 46
+  },
+  "charles-trenet-douce-france": {
+    "attendu": "Charles Trenet – Douce France (1947)",
+    "trouve": "Charles Trenet – Douce France",
+    "album": "Charles Trenet: Le siècle d'or",
+    "candidats": 48
+  },
+  "edith-piaf-la-vie-en-rose": {
+    "attendu": "Édith Piaf – La Vie en rose (1947)",
+    "trouve": "Edith PIAF – La vie en rose",
+    "album": "Edith Piaf - La vie en rose et ses plus belles chansons - EP",
+    "candidats": 39
+  },
+  "marcel-amont-l-amour-ca-fait-passer-le-temps": {
+    "attendu": "Marcel Amont – L'amour ça fait passer le temps (1954)",
+    "trouve": "Marcel Amont – L'amour ça fait passer le temps",
+    "album": "Décalage Horaire",
+    "candidats": 3
+  },
+  "dario-moreno-si-tu-vas-a-rio": {
+    "attendu": "Dario Moreno – Si tu vas à Rio (1958)",
+    "trouve": "Dario Moreno – Si tu vas à Rio (feat. Claude Bolling et son orchestre)",
+    "album": "Si tu vas à Rio (feat. Claude Bolling et son orchestre) [Mono version] - EP",
+    "candidats": 47
+  },
+  "bourvil-salade-de-fruits": {
+    "attendu": "Bourvil – Salade de fruits (1959)",
+    "trouve": "Bourvil – Salade de fruits",
+    "album": "La ballade irlandaise (Un oranger)",
+    "candidats": 49
+  },
+  "mouloudji-l-amour-l-amour-l-amour": {
+    "attendu": "Mouloudji – L'amour, l'amour, l'amour (1959)",
+    "trouve": "Mouloudji – L'amour l'amour l'amour",
+    "album": "Mouloudji: 36 Grands succès",
+    "candidats": 6
+  },
+  "gilbert-becaud-et-maintenant": {
+    "attendu": "Gilbert Bécaud – Et maintenant (1961)",
+    "trouve": "Gilbert Bécaud – Et maintenant",
+    "album": "Et maintenant (feat. Raymond Bernard et son orchestre) [Mono Version] - EP",
+    "candidats": 25
+  },
+  "hugues-aufray-santiano": {
+    "attendu": "Hugues Aufray – Santiano (1961)",
+    "trouve": "Hugues Aufray – Santiano",
+    "album": "Santiano (longbox)",
+    "candidats": 38
+  },
+  "francoise-hardy-le-temps-de-l-amour": {
+    "attendu": "Françoise Hardy – Le Temps de l'amour (1962)",
+    "trouve": "Françoise Hardy – Le Temps de L'amour",
+    "album": "Saga All Stars: Le Temps de l'Amour (The Singles 1962)",
+    "candidats": 25
+  },
+  "jeanne-moreau-le-tourbillon": {
+    "attendu": "Jeanne Moreau – Le Tourbillon (1962)",
+    "trouve": "Jeanne Moreau – Le Tourbillon",
+    "album": "Le Tourbillon - Single",
+    "candidats": 16
+  },
+  "johnny-hallyday-l-idole-des-jeunes": {
+    "attendu": "Johnny Hallyday – L'Idole des jeunes (1962)",
+    "trouve": "Johnny Hallyday – L'idole des jeunes",
+    "album": "50 plus belles chansons",
+    "candidats": 16
+  },
+  "richard-anthony-j-entends-siffler-le-train": {
+    "attendu": "Richard Anthony – J'entends siffler le train (1962)",
+    "trouve": "Richard Anthony – J'entends Siffler Le Train",
+    "album": "Tchin, Tchin - Single",
+    "candidats": 30
+  },
+  "sacha-distel-la-belle-vie": {
+    "attendu": "Sacha Distel – La Belle Vie (1962)",
+    "trouve": "Sacha Distel – La belle vie",
+    "album": "Chansons pour toi (Album 73)",
+    "candidats": 7
+  },
+  "alain-barriere-elle-etait-si-jolie": {
+    "attendu": "Alain Barrière – Elle était si jolie (1963)",
+    "trouve": "Alain Barrière – Elle Était Si Jolie",
+    "album": "Elle Était Si Jolie - Single",
+    "candidats": 12
+  },
+  "claude-francois-si-j-avais-un-marteau": {
+    "attendu": "Claude François – Si j'avais un marteau (1963)",
+    "trouve": "Claude François – Si j'avais un marteau",
+    "album": "Si j'avais un marteau",
+    "candidats": 9
+  },
+  "frank-alamo-ma-biche": {
+    "attendu": "Frank Alamo – Ma biche (1963)",
+    "trouve": "Frank Alamo – Ma Biche",
+    "album": "Da Doo Ron Ron",
+    "candidats": 4
+  },
+  "barbara-dis-quand-reviendras-tu": {
+    "attendu": "Barbara – Dis, quand reviendras-tu ? (1964)",
+    "trouve": "Barbara – Dis quand reviendras-tu ?",
+    "album": "L'essentiel de Barbara (Mono Version)",
+    "candidats": 18
+  },
+  "enrico-macias-les-filles-de-mon-pays": {
+    "attendu": "Enrico Macias – Les Filles de mon pays (1964)",
+    "trouve": "Enrico Macias – Les filles de mon pays",
+    "album": "Le meilleur d'Enrico Macias",
+    "candidats": 9
+  },
+  "jean-ferrat-la-montagne": {
+    "attendu": "Jean Ferrat – La Montagne (1964)",
+    "trouve": "Jean Ferrat – La montagne",
+    "album": "La montagne",
+    "candidats": 11
+  },
+  "marie-laforet-l-amour-comme-a-16-ans": {
+    "attendu": "Marie Laforêt – L'Amour comme à 16 ans (1964)",
+    "trouve": "Marie Laforêt – L'amour comme à 16 ans",
+    "album": "1973",
+    "candidats": 3
+  },
+  "claude-nougaro-armstrong": {
+    "attendu": "Claude Nougaro – Armstrong (1965)",
+    "trouve": "Claude Nougaro – Armstrong",
+    "album": "Jazz et java",
+    "candidats": 10
+  },
+  "nino-ferrer-mirza": {
+    "attendu": "Nino Ferrer – Mirza (1965)",
+    "trouve": "Nino Ferrer – Mirza",
+    "album": "Nino Ferrer",
+    "candidats": 11
+  },
+  "michel-polnareff-la-poupee-qui-fait-non": {
+    "attendu": "Michel Polnareff – La Poupée qui fait non (1966)",
+    "trouve": "Michel Polnareff – La poupée qui fait non",
+    "album": "Love Me Please Love Me",
+    "candidats": 8
+  },
+  "nicole-croisille-un-homme-et-une-femme": {
+    "attendu": "Nicole Croisille & Pierre Barouh – Un homme et une femme (1966)",
+    "trouve": "Nicole Croisille & Pierre Barouh – Un homme et une femme",
+    "album": "Claude Lelouch & Francis Lai - L'intégrale",
+    "candidats": 2
+  },
+  "anne-germain-chanson-des-jumelles": {
+    "attendu": "Anne Germain – Chanson des jumelles (1967)",
+    "trouve": "Anne Germain & Claude Parent – Chanson des jumelles (From \"Les demoiselles de Rochefort\")",
+    "album": "Hier & demain",
+    "candidats": 3
+  },
+  "jacques-dutronc-les-cactus": {
+    "attendu": "Jacques Dutronc – Les Cactus (1967)",
+    "trouve": "Jacques Dutronc – Les cactus",
+    "album": "En vogue",
+    "candidats": 8
+  },
+  "mireille-mathieu-la-derniere-valse": {
+    "attendu": "Mireille Mathieu – La Dernière Valse (1967)",
+    "trouve": "Mireille Mathieu – La dernière valse",
+    "album": "Magnifique! Mireille Mathieu",
+    "candidats": 3
+  },
+  "dalida-le-temps-des-fleurs": {
+    "attendu": "Dalida – Le Temps des fleurs (1968)",
+    "trouve": "Dalida – Le temps des fleurs",
+    "album": "Les Diamants Sont Eternels - Intégrale 25e Anniversaire",
+    "candidats": 13
+  },
+  "sylvie-vartan-comme-un-garcon": {
+    "attendu": "Sylvie Vartan – Comme un garçon (1968)",
+    "trouve": "Sylvie Vartan – Comme un garçon",
+    "album": "Sylvie",
+    "candidats": 8
+  },
+  "yves-montand-a-bicyclette": {
+    "attendu": "Yves Montand – À bicyclette (1968)",
+    "trouve": "Yves Montand – À bicyclette",
+    "album": "La bicyclette",
+    "candidats": 3
+  },
+  "mike-brant-laisse-moi-t-aimer": {
+    "attendu": "Mike Brant – Laisse-moi t'aimer (1969)",
+    "trouve": "Mike Brant – Laisse moi t'aimer",
+    "album": "Qui Saura",
+    "candidats": 12
+  },
+  "nino-ferrer-la-rua-madureira": {
+    "attendu": "Nino Ferrer – La Rua Madureira (1969)",
+    "trouve": "Nino Ferrer – La rua Madureira",
+    "album": "Nino Ferrer",
+    "candidats": 11
+  },
+  "isabelle-pierre-le-temps-est-bon": {
+    "attendu": "Isabelle Pierre – Le temps est bon (1971)",
+    "trouve": "Isabelle Pierre – Le temps est bon",
+    "album": "Le temps est bon",
+    "candidats": 3
+  },
+  "les-poppys-isabelle-je-t-aime": {
+    "attendu": "Les Poppys – Isabelle je t'aime (1971)",
+    "trouve": "Les Poppys – Isabelle je t'aime",
+    "album": "Halleluia maman / Isabelle je t'aime - Single",
+    "candidats": 2
+  },
+  "stone-et-charden-l-avventura": {
+    "attendu": "Stone et Charden – L'Avventura (1971)",
+    "trouve": "Stone & Charden – L'avventura",
+    "album": "Les grands succès : Stone et Charden",
+    "candidats": 9
+  },
+  "christian-delagrange-sans-toi-je-suis-seul": {
+    "attendu": "Christian Delagrange – Sans toi je suis seul (1972)",
+    "trouve": "Christian Delagrange – Sans toi je suis seul",
+    "album": "Anthologie 1970-1985",
+    "candidats": 11
+  },
+  "alain-barriere-tu-t-en-vas": {
+    "attendu": "Alain Barrière & Noëlle Cordier – Tu t'en vas (1974)",
+    "trouve": "Alain Barrière – Tu t'en vas (avec Noêlle Cordier)",
+    "album": "Best of Alain Barrière",
+    "candidats": 3
+  },
+  "c-jerome-c-est-moi": {
+    "attendu": "C. Jérôme – C'est moi (1974)",
+    "trouve": "C. Jérôme – C'est Moi",
+    "album": "Baby Boy",
+    "candidats": 6
+  },
+  "richard-anthony-amoureux-de-ma-femme": {
+    "attendu": "Richard Anthony – Amoureux de ma femme (1974)",
+    "trouve": "Richard Anthony – Amoureux De Ma Femme",
+    "album": "Écoute Dans Le Vent & Les Premiers Succès De Richard Anthony",
+    "candidats": 3
+  },
+  "dave-du-cote-de-chez-swann": {
+    "attendu": "Dave – Du côté de chez Swann (1975)",
+    "trouve": "Dave – Du côté de chez Swann",
+    "album": "Les grands succès de Dave",
+    "candidats": 9
+  },
+  "il-etait-une-fois-j-ai-encore-reve-d-elle": {
+    "attendu": "Il était une fois – J'ai encore rêvé d'elle (1975)",
+    "trouve": "Il Etait Une Fois – J'ai encore rêvé d'elle",
+    "album": "20 chansons d'or",
+    "candidats": 7
+  },
+  "renaud-hexagone": {
+    "attendu": "Renaud – Hexagone (1975)",
+    "trouve": "Renaud – Hexagone",
+    "album": "Amoureux de paname",
+    "candidats": 6
+  },
+  "eddy-mitchell-pas-de-boogie-woogie": {
+    "attendu": "Eddy Mitchell – Pas de boogie woogie (1976)",
+    "trouve": "Eddy Mitchell – Pas de boogie woogie",
+    "album": "Sur la route de memphis",
+    "candidats": 9
+  },
+  "jeane-manson-avant-de-nous-dire-adieu": {
+    "attendu": "Jeane Manson – Avant de nous dire adieu (1976)",
+    "trouve": "Jeane Manson – Avant de nous dire adieu",
+    "album": "Une Américaine à Paris",
+    "candidats": 6
+  },
+  "france-gall-si-maman-si": {
+    "attendu": "France Gall – Si maman si (1977)",
+    "trouve": "France Gall – Si maman si",
+    "album": "Evidemment (Deluxe Version)",
+    "candidats": 6
+  },
+  "laurent-voulzy-rockollection": {
+    "attendu": "Laurent Voulzy – Rockollection (1977)",
+    "trouve": "Laurent Voulzy – Rockollection",
+    "album": "21 souvenirs",
+    "candidats": 5
+  },
+  "marie-myriam-l-oiseau-et-l-enfant": {
+    "attendu": "Marie Myriam – L'Oiseau et l'Enfant (1977)",
+    "trouve": "Marie Myriam – L'oiseau et l'enfant",
+    "album": "L'oiseau et l'enfant - Single",
+    "candidats": 4
+  },
+  "herve-vilard-nous": {
+    "attendu": "Hervé Vilard – Nous (1979)",
+    "trouve": "Hervé Vilard – Nous",
+    "album": "Nous",
+    "candidats": 7
+  },
+  "diane-tell-si-j-etais-un-homme": {
+    "attendu": "Diane Tell – Si j'étais un homme (1980)",
+    "trouve": "Diane Tell – Si j'étais un homme",
+    "album": "En flèche",
+    "candidats": 6
+  },
+  "eddy-mitchell-couleur-menthe-a-l-eau": {
+    "attendu": "Eddy Mitchell – Couleur menthe à l'eau (1980)",
+    "trouve": "Eddy Mitchell – Couleur menthe à l'eau",
+    "album": "Eddy Mitchell",
+    "candidats": 11
+  },
+  "francis-cabrel-l-encre-de-tes-yeux": {
+    "attendu": "Francis Cabrel – L'Encre de tes yeux (1980)",
+    "trouve": "Francis Cabrel – L'encre de tes yeux",
+    "album": "L'essentiel (1977-2007)",
+    "candidats": 4
+  },
+  "francis-lalanne-la-maison-du-bonheur": {
+    "attendu": "Francis Lalanne – La Maison du bonheur (1980)",
+    "trouve": "Francis Lalanne – La maison du bonheur",
+    "album": "Rentre chez toi",
+    "candidats": 5
+  },
+  "frederic-francois-laisse-moi-vivre-ma-vie": {
+    "attendu": "Frédéric François – Laisse-moi vivre ma vie (1980)",
+    "trouve": "Frédéric François – Laisse-moi vivre ma vie",
+    "album": "Mes plus grands succès",
+    "candidats": 4
+  },
+  "bezu-la-queuleuleu": {
+    "attendu": "Bézu – La Queuleuleu (1981)",
+    "trouve": "Bézu – La queuleuleu",
+    "album": "Bézu au bal musette",
+    "candidats": 16
+  },
+  "jean-schultheis-confidence-pour-confidence": {
+    "attendu": "Jean Schultheis – Confidence pour confidence (1981)",
+    "trouve": "Jean Schultheis – Confidence pour Confidence",
+    "album": "Abracadabra",
+    "candidats": 7
+  },
+  "guy-marchand-destinee": {
+    "attendu": "Guy Marchand – Destinée (1982)",
+    "trouve": "Guy Marchand – Destinée",
+    "album": "Destinée",
+    "candidats": 3
+  },
+  "jean-luc-lahaye-femme-que-j-aime": {
+    "attendu": "Jean-Luc Lahaye – Femme que j'aime (1982)",
+    "trouve": "Jean-Luc Lahaye – Femme que j'aime",
+    "album": "Femme que j'aime (Le meilleur de Jean-Luc Lahaye)",
+    "candidats": 9
+  },
+  "les-forbans-chante": {
+    "attendu": "Les Forbans – Chante (1982)",
+    "trouve": "Les Forbans – Chante",
+    "album": "Anthologie Les Forbans",
+    "candidats": 6
+  },
+  "rose-laurens-africa": {
+    "attendu": "Rose Laurens – Africa (1982)",
+    "trouve": "Rose Laurens – Africa",
+    "album": "Africa - EP",
+    "candidats": 7
+  },
+  "thierry-pastor-le-coup-de-folie": {
+    "attendu": "Thierry Pastor – Le Coup de folie (1982)",
+    "trouve": "Thierry Pastor – Le coup de folie",
+    "album": "Le coup de folie",
+    "candidats": 6
+  },
+  "axel-bauer-cargo": {
+    "attendu": "Axel Bauer – Cargo (1983)",
+    "trouve": "Axel Bauer – Cargo",
+    "album": "La désintégrale",
+    "candidats": 2
+  },
+  "bandolero-paris-latino": {
+    "attendu": "Bandolero – Paris latino (1983)",
+    "trouve": "Bandolero – Paris Latino",
+    "album": "Paris Latino - Tango Tango",
+    "candidats": 8
+  },
+  "claude-barzotti-le-rital": {
+    "attendu": "Claude Barzotti – Le Rital (1983)",
+    "trouve": "Claude Barzotti – Le rital",
+    "album": "Le rital",
+    "candidats": 8
+  },
+  "laroche-valmont-t-as-le-look-coco": {
+    "attendu": "Laroche Valmont – T'as le look coco (1984)",
+    "trouve": "Laroche Valmont – T'as le look coco",
+    "album": "T'as le look coco/En un éclair - EP",
+    "candidats": 5
+  },
+  "gold-plus-pres-des-etoiles": {
+    "attendu": "Gold – Plus près des étoiles (1985)",
+    "trouve": "Gold – Plus près des étoiles",
+    "album": "Le Train de mes souvenirs",
+    "candidats": 4
+  },
+  "indochine-trois-nuits-par-semaine": {
+    "attendu": "Indochine – Trois nuits par semaine (1985)",
+    "trouve": "Indochine – Trois nuits par semaine",
+    "album": "3",
+    "candidats": 2
+  },
+  "caroline-legrand-j-aurais-voulu-te-dire": {
+    "attendu": "Caroline Legrand – J'aurais voulu te dire (1986)",
+    "trouve": "Caroline Legrand – J'aurais voulu te dire",
+    "album": "J'aurais voulu te dire - EP",
+    "candidats": 6
+  },
+  "corynne-charby-boule-de-flipper": {
+    "attendu": "Corynne Charby – Boule de flipper (1986)",
+    "trouve": "Corynne Charby – Boule de flipper (Edit)",
+    "album": "Toi",
+    "candidats": 7
+  },
+  "dorothee-hou-la-menteuse": {
+    "attendu": "Dorothée – Hou ! la menteuse (1986)",
+    "trouve": "Dorothée – Hou la menteuse",
+    "album": "Hou ! La menteuse",
+    "candidats": 5
+  },
+  "elli-medeiros-toi-mon-toit": {
+    "attendu": "Elli Medeiros – Toi mon toit (1986)",
+    "trouve": "Elli Medeiros – Toi mon toit",
+    "album": "Toi mon toit - Single",
+    "candidats": 2
+  },
+  "niagara-l-amour-a-la-plage": {
+    "attendu": "Niagara – L'Amour à la plage (1986)",
+    "trouve": "Niagara – L'amour à la plage",
+    "album": "Encore un dernier baiser",
+    "candidats": 2
+  },
+  "philippe-lavil-elle-prefere-l-amour-en-mer": {
+    "attendu": "Philippe Lavil – Elle préfère l'amour en mer (1986)",
+    "trouve": "Philippe Lavil – Elle préfère l'amour en mer",
+    "album": "La sélection : Philippe Lavil",
+    "candidats": 9
+  },
+  "sandra-kim-j-aime-la-vie": {
+    "attendu": "Sandra Kim – J'aime la vie (1986)",
+    "trouve": "Sandra Kim – J'aime la vie",
+    "album": "J'aime la vie (Expanded Edition)",
+    "candidats": 6
+  },
+  "france-gall-evidemment": {
+    "attendu": "France Gall – Évidemment (1987)",
+    "trouve": "France Gall – Evidemment",
+    "album": "Babacar (Remasterisé)",
+    "candidats": 6
+  },
+  "gerard-blanc-une-autre-histoire": {
+    "attendu": "Gérard Blanc – Une autre histoire (1987)",
+    "trouve": "Gérard Blanc – Une autre histoire",
+    "album": "Une autre histoire - EP",
+    "candidats": 10
+  },
+  "leopold-nord-c-est-l-amour": {
+    "attendu": "Léopold Nord & Vous – C'est l'amour (1987)",
+    "trouve": "Léopold Nord & Vous – C'est l'amour (Version originale)",
+    "album": "C'est l'amour",
+    "candidats": 4
+  },
+  "david-et-jonathan-est-ce-que-tu-viens-pour-les-vacances": {
+    "attendu": "David et Jonathan – Est-ce que tu viens pour les vacances ? (1988)",
+    "trouve": "David Jonathan – Est-ce que tu viens pour les vacances",
+    "album": "Nostalgie Camping Volume 2",
+    "candidats": 1
+  },
+  "elsa-un-roman-d-amitie": {
+    "attendu": "Elsa & Glenn Medeiros – Un roman d'amitié (1988)",
+    "trouve": "Elsa & Glenn Medeiros – Un Roman d'Amitié",
+    "album": "L'essentiel, 1986-1993",
+    "candidats": 2
+  },
+  "soldat-louis-du-rhum-des-femmes": {
+    "attendu": "Soldat Louis – Du rhum, des femmes (1988)",
+    "trouve": "Soldat Louis – Du rhum des femmes",
+    "album": "Les indispensables - Versions originales",
+    "candidats": 11
+  },
+  "francois-feldman-les-valses-de-vienne": {
+    "attendu": "François Feldman – Les Valses de Vienne (1989)",
+    "trouve": "François Feldman – Les valses de Vienne",
+    "album": "Une présence",
+    "candidats": 6
+  },
+  "francois-valery-aimons-nous-vivants": {
+    "attendu": "François Valéry – Aimons-nous vivants (1989)",
+    "trouve": "François Valéry – Aimons-nous vivants",
+    "album": "François Valéry 1987 - 1991",
+    "candidats": 2
+  },
+  "alain-souchon-l-amour-a-la-machine": {
+    "attendu": "Alain Souchon – L'Amour à la machine (1990)",
+    "trouve": "Alain Souchon – L'amour à la machine",
+    "album": "C'est deja ça",
+    "candidats": 5
+  },
+  "benny-b-vous-etes-fous": {
+    "attendu": "Benny B – Vous êtes fous ! (1990)",
+    "trouve": "Benny B – Vous êtes fous (feat. Daddy K) [Single edit]",
+    "album": "Vous êtes fous ! (feat. Daddy K) - EP",
+    "candidats": 4
+  },
+  "didier-barbelivien-a-toutes-les-filles": {
+    "attendu": "Didier Barbelivien & Félix Gray – À toutes les filles (1990)",
+    "trouve": "Didier Barbelivien & Félix Gray – À toutes les filles",
+    "album": "Didier Barbelivien chante",
+    "candidats": 2
+  },
+  "julien-clerc-fais-moi-une-place": {
+    "attendu": "Julien Clerc – Fais-moi une place (1990)",
+    "trouve": "Julien Clerc – Fais-moi une place",
+    "album": "Fais-moi une place",
+    "candidats": 8
+  },
+  "mecano-une-femme-avec-une-femme": {
+    "attendu": "Mecano – Une femme avec une femme (1990)",
+    "trouve": "Mecano – Une femme avec une femme",
+    "album": "Descanso Dominical (Bonus Tracks Edition)",
+    "candidats": 3
+  },
+  "michel-berger-le-paradis-blanc": {
+    "attendu": "Michel Berger – Le Paradis blanc (1990)",
+    "trouve": "Michel Berger – Le paradis blanc",
+    "album": "Ça ne tient pas debout (Remasterisé)",
+    "candidats": 5
+  },
+  "dany-brillant-suzette": {
+    "attendu": "Dany Brillant – Suzette (1991)",
+    "trouve": "Dany Brillant – Suzette",
+    "album": "C'est Ça Qui Est Bon",
+    "candidats": 3
+  },
+  "stephan-eicher-dejeuner-en-paix": {
+    "attendu": "Stephan Eicher – Déjeuner en paix (1991)",
+    "trouve": "Stephan Eicher – Déjeuner En Paix",
+    "album": "Engelberg",
+    "candidats": 7
+  },
+  "karine-costa-ce-reve-bleu": {
+    "attendu": "Karine Costa & Paolo Domingo – Ce rêve bleu (1992)",
+    "trouve": "Karine Costa & Paolo Domingo – Ce rêve bleu",
+    "album": "Aladdin (Bande Originale française du Film)",
+    "candidats": 2
+  },
+  "pow-wow-le-lion-est-mort-ce-soir": {
+    "attendu": "Pow Wow – Le lion est mort ce soir (1992)",
+    "trouve": "Pow Wow – Le Lion Est Mort Ce Soir",
+    "album": "Regagner Les Plaines",
+    "candidats": 2
+  },
+  "helene-je-m-appelle-helene": {
+    "attendu": "Hélène – Je m'appelle Hélène (1993)",
+    "trouve": "Hélène – Je m'appelle Hélène",
+    "album": "Hélène",
+    "candidats": 4
+  },
+  "patricia-kaas-il-me-dit-que-je-suis-belle": {
+    "attendu": "Patricia Kaas – Il me dit que je suis belle (1993)",
+    "trouve": "Patricia Kaas – Il me dit que je suis belle",
+    "album": "Rien ne s'arrête (1987-2001)",
+    "candidats": 2
+  },
+  "regg-lyss-mets-de-l-huile": {
+    "attendu": "Regg'Lyss – Mets de l'huile (1993)",
+    "trouve": "Regg'Lyss – Mets de l'huile !",
+    "album": "Regg'Lyss... Mets de l'huile ! - Single",
+    "candidats": 2
+  },
+  "francky-vincent-fruit-de-la-passion": {
+    "attendu": "Francky Vincent – Fruit de la passion (1994)",
+    "trouve": "Francky Vincent – Fruit de la passion",
+    "album": "Nostalgie Camping Volume 2",
+    "candidats": 2
+  },
+  "gerald-de-palmas-sur-la-route": {
+    "attendu": "Gérald De Palmas – Sur la route (1994)",
+    "trouve": "De Palmas – Sur la route",
+    "album": "Sur ma route",
+    "candidats": 3
+  },
+  "mc-solaar-nouveau-western": {
+    "attendu": "MC Solaar – Nouveau western (1994)",
+    "trouve": "MC Solaar – Nouveau western",
+    "album": "Prose combat",
+    "candidats": 1
+  },
+  "tonton-david-sur-et-certain": {
+    "attendu": "Tonton David – Sûr et certain (1994)",
+    "trouve": "Tonton David – Sûr et certain",
+    "album": "Allez leur dire",
+    "candidats": 1
+  },
+  "boris-soiree-disco": {
+    "attendu": "Boris – Soirée disco (1995)",
+    "trouve": "Boris – Soirée disco",
+    "album": "Boris",
+    "candidats": 1
+  },
+  "lilicub-voyage-en-italie": {
+    "attendu": "Lilicub – Voyage en Italie (1996)",
+    "trouve": "Lilicub – Voyage en Italie",
+    "album": "Lilicub",
+    "candidats": 3
+  },
+  "pascal-obispo-lucie": {
+    "attendu": "Pascal Obispo – Lucie (1996)",
+    "trouve": "Pascal Obispo – Lucie",
+    "album": "Superflu",
+    "candidats": 7
+  },
+  "stomy-bugsy-mon-papa-a-moi-est-un-gangster": {
+    "attendu": "Stomy Bugsy – Mon papa à moi est un gangster (1996)",
+    "trouve": "Stomy Bugsy – Mon papa à moi est un gangster",
+    "album": "Le calibre qu'il te faut",
+    "candidats": 2
+  },
+  "allan-theo-emmene-moi": {
+    "attendu": "Allan Théo – Emmène-moi (1997)",
+    "trouve": "Allan Théo – Emmène-Moi",
+    "album": "Emmène-Moi (Deluxe edition)",
+    "candidats": 3
+  },
+  "christophe-rippert-un-amour-de-vacances": {
+    "attendu": "Christophe Rippert – Un amour de vacances (1997)",
+    "trouve": "Christophe Rippert – Un amour de vacances",
+    "album": "Un amour de vacances",
+    "candidats": 1
+  },
+  "florent-pagny-savoir-aimer": {
+    "attendu": "Florent Pagny – Savoir aimer (1997)",
+    "trouve": "Florent Pagny – Savoir aimer",
+    "album": "Savoir aimer",
+    "candidats": 8
+  },
+  "jean-jacques-goldman-on-ira": {
+    "attendu": "Jean-Jacques Goldman – On ira (1997)",
+    "trouve": "J.J. Goldman – On ira",
+    "album": "En passant",
+    "candidats": 3
+  },
+  "jean-louis-aubert-alter-ego": {
+    "attendu": "Jean-Louis Aubert – Alter ego (1997)",
+    "trouve": "Jean-Louis Aubert – Alter ego",
+    "album": "Premières Prises",
+    "candidats": 5
+  },
+  "louise-attaque-ton-invitation": {
+    "attendu": "Louise Attaque – Ton invitation (1997)",
+    "trouve": "Louise Attaque – Ton invitation (Single Version)",
+    "album": "Louise Attaque",
+    "candidats": 5
+  },
+  "menelik-bye-bye": {
+    "attendu": "Ménélik – Bye Bye (1997)",
+    "trouve": "Ménélik – Bye bye",
+    "album": "Je me souviens",
+    "candidats": 1
+  },
+  "teri-moise-je-serai-la": {
+    "attendu": "Teri Moïse – Je serai là (1997)",
+    "trouve": "Teri Moïse – Je serai là",
+    "album": "Teri Moïse (Edition Deluxe)",
+    "candidats": 1
+  },
+  "bruno-pelletier-le-temps-des-cathedrales": {
+    "attendu": "Bruno Pelletier – Le Temps des cathédrales (1998)",
+    "trouve": "Bruno Pelletier – Le temps des cathédrales",
+    "album": "Notre Dame de Paris (Version Intégrale)",
+    "candidats": 1
+  },
+  "etienne-daho-le-premier-jour-du-reste-de-ta-vie": {
+    "attendu": "Étienne Daho – Le Premier Jour (du reste de ta vie) (1998)",
+    "trouve": "Étienne Daho – Le premier jour (du reste de ta vie)",
+    "album": "Le Premier Jour - Single",
+    "candidats": 4
+  },
+  "g-squad-raide-dingue-de-toi": {
+    "attendu": "G Squad – Raide dingue de toi (1998)",
+    "trouve": "G Squad – Raide dingue de toi (Radio Edit)",
+    "album": "G Squad",
+    "candidats": 1
+  },
+  "isabelle-boulay-parle-moi": {
+    "attendu": "Isabelle Boulay – Parle-moi (1998)",
+    "trouve": "Isabelle Boulay – Parle-moi",
+    "album": "Mieux qu'ici-bas",
+    "candidats": 2
+  },
+  "laam-chanter-pour-ceux-qui-sont-loin-de-chez-eux": {
+    "attendu": "Lââm – Chanter pour ceux qui sont loin de chez eux (1998)",
+    "trouve": "Lââm – Chanter pour ceux qui sont loin de chez eux",
+    "album": "Persévérance",
+    "candidats": 1
+  },
+  "manu-chao-je-ne-t-aime-plus": {
+    "attendu": "Manu Chao – Je ne t'aime plus (1998)",
+    "trouve": "Manu Chao – Je ne t'aime plus",
+    "album": "Clandestino",
+    "candidats": 3
+  },
+  "tryo-desole-pour-hier-soir": {
+    "attendu": "Tryo – Désolé pour hier soir (1998)",
+    "trouve": "Tryo – Désolé pour hier soir",
+    "album": "Grain de sable",
+    "candidats": 3
+  },
+  "axelle-red-parce-que-c-est-toi": {
+    "attendu": "Axelle Red – Parce que c'est toi (1999)",
+    "trouve": "Axelle Red – Parce que c'est toi",
+    "album": "Toujours moi",
+    "candidats": 3
+  },
+  "david-hallyday-tu-ne-m-as-pas-laisse-le-temps": {
+    "attendu": "David Hallyday – Tu ne m'as pas laissé le temps (1999)",
+    "trouve": "David Hallyday – Tu ne m'as pas laissé le temps",
+    "album": "Un paradis / Un enfer",
+    "candidats": 3
+  },
+  "faudel-mon-pays": {
+    "attendu": "Faudel – Mon pays (1999)",
+    "trouve": "Faudel – Mon pays",
+    "album": "L'essentiel Faudel",
+    "candidats": 3
+  },
+  "tina-arena-aller-plus-haut": {
+    "attendu": "Tina Arena – Aller plus haut (1999)",
+    "trouve": "Tina Arena – Aller Plus Haut",
+    "album": "The Best & Le meilleur",
+    "candidats": 4
+  },
+  "axel-bauer-a-ma-place": {
+    "attendu": "Axel Bauer & Zazie – À ma place (2000)",
+    "trouve": "Axel Bauer & Zazie – À ma place",
+    "album": "La désintégrale",
+    "candidats": 1
+  },
+  "daniel-levi-l-envie-d-aimer": {
+    "attendu": "Daniel Lévi – L'Envie d'aimer (2000)",
+    "trouve": "Daniel Levi – L'envie d'aimer",
+    "album": "Les Dix Commandements (L'intégrale)",
+    "candidats": 2
+  },
+  "etienne-daho-comme-un-boomerang": {
+    "attendu": "Étienne Daho & Dani – Comme un boomerang (2001)",
+    "trouve": "Étienne Daho & Dani – Comme un boomerang",
+    "album": "Comme un boomerang - Single",
+    "candidats": 4
+  },
+  "l5-toutes-les-femmes-de-ta-vie": {
+    "attendu": "L5 – Toutes les femmes de ta vie (2001)",
+    "trouve": "L5 – Toutes les femmes de ta vie",
+    "album": "L5",
+    "candidats": 2
+  },
+  "lorie-pres-de-moi": {
+    "attendu": "Lorie – Près de moi (2001)",
+    "trouve": "Lorie – Près de moi",
+    "album": "Près de toi",
+    "candidats": 5
+  },
+  "carla-bruni-quelqu-un-m-a-dit": {
+    "attendu": "Carla Bruni – Quelqu'un m'a dit (2002)",
+    "trouve": "Carla Bruni – Quelqu'un m'a dit",
+    "album": "Quelqu'un m'a dit",
+    "candidats": 9
+  },
+  "corneille-parce-qu-on-vient-de-loin": {
+    "attendu": "Corneille – Parce qu'on vient de loin (2002)",
+    "trouve": "Corneille – Parce qu'on vient de loin",
+    "album": "Parce qu'on vient de loin",
+    "candidats": 1
+  },
+  "marc-antoine-tant-besoin-de-toi": {
+    "attendu": "Marc Antoine – Tant besoin de toi (2002)",
+    "trouve": "Marc Antoine – Tant besoin de toi",
+    "album": "Comme il se doit (Édition deluxe)",
+    "candidats": 5
+  },
+  "natasha-st-pier-tu-trouveras": {
+    "attendu": "Natasha St-Pier – Tu trouveras (2002)",
+    "trouve": "Natasha St-Pier – Tu trouveras",
+    "album": "De l'amour le mieux",
+    "candidats": 9
+  },
+  "patrick-bruel-au-cafe-des-delices": {
+    "attendu": "Patrick Bruel – Au café des délices (2002)",
+    "trouve": "Patrick Bruel – Au café des délices",
+    "album": "Juste avant",
+    "candidats": 4
+  },
+  "linkup-mon-etoile": {
+    "attendu": "Linkup – Mon étoile (2003)",
+    "trouve": "Linkup – Mon étoile",
+    "album": "Mon étoile - Single",
+    "candidats": 4
+  },
+  "neg-marrons-le-bilan": {
+    "attendu": "Nèg' Marrons – Le Bilan (2003)",
+    "trouve": "Nèg' Marrons & Frankie Paul – Le bilan",
+    "album": "Le bilan",
+    "candidats": 1
+  },
+  "pascal-obispo-fan": {
+    "attendu": "Pascal Obispo – Fan (2003)",
+    "trouve": "Pascal Obispo – Fan",
+    "album": "Fan - Single",
+    "candidats": 5
+  },
+  "sniper-grave-dans-la-roche": {
+    "attendu": "Sniper – Gravé dans la roche (2003)",
+    "trouve": "Sniper – Gravé dans la roche",
+    "album": "Gravé dans la roche",
+    "candidats": 3
+  },
+  "amadou-beaux-dimanches": {
+    "attendu": "Amadou & Mariam – Beaux dimanches (2004)",
+    "trouve": "Amadou & Mariam – Beaux dimanches",
+    "album": "Dimanche à Bamako",
+    "candidats": 3
+  },
+  "calogero-face-a-la-mer": {
+    "attendu": "Calogero & Passi – Face à la mer (2004)",
+    "trouve": "Calogero – Face à la mer (feat. Passi)",
+    "album": "Odyssée +",
+    "candidats": 4
+  },
+  "chimene-badi-je-viens-du-sud": {
+    "attendu": "Chimène Badi – Je viens du Sud (2004)",
+    "trouve": "Chimène Badi – Je viens du sud",
+    "album": "Dis-moi que tu m'aimes",
+    "candidats": 3
+  },
+  "julie-zenatti-si-je-m-en-sors": {
+    "attendu": "Julie Zenatti – Si je m'en sors (2004)",
+    "trouve": "Julie Zenatti – Si je m'en sors",
+    "album": "Fragile",
+    "candidats": 2
+  },
+  "kyo-derniere-danse": {
+    "attendu": "Kyo – Dernière danse (2004)",
+    "trouve": "Kyo – Dernière danse",
+    "album": "Le chemin",
+    "candidats": 7
+  },
+  "slai-flamme": {
+    "attendu": "Slaï – Flamme (2004)",
+    "trouve": "Slaï – Flamme (Radio Edit)",
+    "album": "Florilège (Edition deluxe)",
+    "candidats": 5
+  },
+  "ilona-mitrecey-un-monde-parfait": {
+    "attendu": "Ilona Mitrecey – Un monde parfait (2005)",
+    "trouve": "Ilona Mitrecey – Un monde parfait",
+    "album": "Un monde parfait",
+    "candidats": 2
+  },
+  "la-caution-the-a-la-menthe": {
+    "attendu": "La Caution – Thé à la menthe (2005)",
+    "trouve": "La Caution – Thé à la menthe",
+    "album": "Thé à la menthe - EP",
+    "candidats": 5
+  },
+  "raphael-caravane": {
+    "attendu": "Raphaël – Caravane (2005)",
+    "trouve": "Raphaël – Caravane",
+    "album": "Caravane",
+    "candidats": 3
+  },
+  "vince-la-petite-culotte-la-goffa-lolita": {
+    "attendu": "Vincè la petite culotte – La Goffa Lolita (2005)",
+    "trouve": "Vincè la petite culotte – La goffa Lolita",
+    "album": "La goffa Lolita - Single",
+    "candidats": 4
+  },
+  "diam-s-confessions-nocturnes": {
+    "attendu": "Diam's & Vitaa – Confessions nocturnes (2006)",
+    "trouve": "Diam's – Confessions nocturnes (feat. Vitaa)",
+    "album": "Dans ma bulle",
+    "candidats": 3
+  },
+  "emmanuel-moire-je-fais-de-toi-mon-essentiel": {
+    "attendu": "Emmanuel Moire – Je fais de toi mon essentiel (2006)",
+    "trouve": "Emmanuel Moire – Je Fais De Toi Mon Essentiel",
+    "album": "Je fais de toi mon essentiel - EP",
+    "candidats": 3
+  },
+  "kamini-marly-gomont": {
+    "attendu": "Kamini – Marly-Gomont (2006)",
+    "trouve": "Kamini – Marly gomont",
+    "album": "Psychostar World",
+    "candidats": 3
+  },
+  "m-pokora-juste-une-photo-de-toi": {
+    "attendu": "M. Pokora – Juste une photo de toi (2006)",
+    "trouve": "M. Pokora – Juste une photo de toi",
+    "album": "Juste une photo de toi - Single",
+    "candidats": 4
+  },
+  "nolwenn-leroy-casse": {
+    "attendu": "Nolwenn Leroy – Cassé (2006)",
+    "trouve": "Nolwenn Leroy – Cassé",
+    "album": "Nolwenn",
+    "candidats": 2
+  },
+  "renan-luce-les-voisines": {
+    "attendu": "Renan Luce – Les Voisines (2006)",
+    "trouve": "Renan Luce – Les voisines",
+    "album": "Repenti (Version bonus vidéo)",
+    "candidats": 5
+  },
+  "superbus-lola": {
+    "attendu": "Superbus – Lola (2006)",
+    "trouve": "Superbus – Lola",
+    "album": "Wow",
+    "candidats": 9
+  },
+  "tribal-king-facon-sex": {
+    "attendu": "Tribal King – Façon Sex (2006)",
+    "trouve": "Tribal King – Façon Sex",
+    "album": "Façon Sex - Single",
+    "candidats": 2
+  },
+  "yannick-noah-aux-arbres-citoyens": {
+    "attendu": "Yannick Noah – Aux arbres citoyens (2006)",
+    "trouve": "Yannick Noah – Aux arbres citoyens",
+    "album": "Charango",
+    "candidats": 1
+  },
+  "amel-bent-ou-je-vais": {
+    "attendu": "Amel Bent – Où je vais (2007)",
+    "trouve": "Amel Bent – Où je vais (Radio Edit)",
+    "album": "Où je vais (Radio Edit) - Single",
+    "candidats": 3
+  },
+  "fatal-bazooka-parle-a-ma-main": {
+    "attendu": "Fatal Bazooka – Parle à ma main (2007)",
+    "trouve": "Fatal Bazooka – Parle à ma main (feat. Yelle)",
+    "album": "Parle à ma main (feat. Yelle) [Radio Edit] - Single",
+    "candidats": 1
+  },
+  "patrick-fiori-4-mots-sur-un-piano": {
+    "attendu": "Patrick Fiori, Jean-Jacques Goldman & Christine Ricol – 4 mots sur un piano (2007)",
+    "trouve": "Patrick Fiori, J.J. Goldman & Christine Ricol – 4 mots sur un piano",
+    "album": "Si on chantait plus fort",
+    "candidats": 3
+  },
+  "sheryfa-luna-il-avait-les-mots": {
+    "attendu": "Sheryfa Luna – Il avait les mots (2007)",
+    "trouve": "Sheryfa Luna – Il avait les mots",
+    "album": "Sheryfa Luna",
+    "candidats": 1
+  },
+  "sofia-essaidi-femme-d-aujourd-hui": {
+    "attendu": "Sofia Essaïdi – Femme d'aujourd'hui (2007)",
+    "trouve": "Sofia Essaïdi – Femme d'aujourd'hui (Radio Edit)",
+    "album": "Cléopâtre, la dernière reine d'Égypte (Musique du spectacle musical)",
+    "candidats": 2
+  },
+  "thomas-dutronc-j-aime-plus-paris": {
+    "attendu": "Thomas Dutronc – J'aime plus Paris (2007)",
+    "trouve": "Thomas Dutronc – J'aime plus Paris",
+    "album": "Comme un manouche sans guitare",
+    "candidats": 2
+  },
+  "vitaa-a-fleur-de-toi": {
+    "attendu": "Vitaa – À fleur de toi (2007)",
+    "trouve": "Vitaa – À fleur de toi",
+    "album": "À fleur de toi",
+    "candidats": 5
+  },
+  "william-balde-rayon-de-soleil": {
+    "attendu": "William Baldé – Rayon de soleil (2007)",
+    "trouve": "William Baldé – Rayon de soleil",
+    "album": "En corps étranger (Version deluxe)",
+    "candidats": 5
+  },
+  "benabar-l-effet-papillon": {
+    "attendu": "Bénabar – L'Effet papillon (2008)",
+    "trouve": "Bénabar – L'effet papillon",
+    "album": "Infréquentable",
+    "candidats": 3
+  },
+  "louisy-joseph-assis-par-terre": {
+    "attendu": "Louisy Joseph – Assis par terre (2008)",
+    "trouve": "Louisy Joseph – Assis par terre",
+    "album": "Assis par terre - Single",
+    "candidats": 5
+  },
+  "psy-4-de-la-rime-le-temps-d-un-instant": {
+    "attendu": "Psy 4 de la Rime – Le Temps d'un instant (2008)",
+    "trouve": "Psy 4 de la Rime – Le temps d'un instant",
+    "album": "4ème dimension",
+    "candidats": 3
+  },
+  "bb-brunes-coups-et-blessures": {
+    "attendu": "BB Brunes – Coups et blessures (2009)",
+    "trouve": "BB Brunes – Coups et blessures",
+    "album": "Long courrier (Edition Deluxe)",
+    "candidats": 3
+  },
+  "discobitch-c-est-beau-la-bourgeoisie": {
+    "attendu": "Discobitch – C'est beau la bourgeoisie (2009)",
+    "trouve": "Discobitch – C'est beau la bourgeoisie (Radio Edit)",
+    "album": "C'est beau la bourgeoisie - EP",
+    "candidats": 4
+  },
+  "florent-mothe-l-assasymphonie": {
+    "attendu": "Florent Mothe – L'Assasymphonie (2009)",
+    "trouve": "Florent Mothe – L'assasymphonie",
+    "album": "L'assasymphonie - Single",
+    "candidats": 2
+  },
+  "jena-lee-j-aimerais-tellement": {
+    "attendu": "Jena Lee – J'aimerais tellement (2009)",
+    "trouve": "Jena Lee – J'Aimerais Tellement",
+    "album": "Vous Remercier",
+    "candidats": 2
+  },
+  "pep-s-liberta": {
+    "attendu": "Pep's – Liberta (2009)",
+    "trouve": "Pep's – Liberta",
+    "album": "Suivez le flo...",
+    "candidats": 2
+  },
+  "pzk-les-filles-adorent": {
+    "attendu": "PZK – Les filles adorent (2009)",
+    "trouve": "PZK – Les filles adorent",
+    "album": "PZK",
+    "candidats": 5
+  },
+  "ben-l-oncle-soul-soulman": {
+    "attendu": "Ben l'Oncle Soul – Soulman (2010)",
+    "trouve": "Ben l'Oncle Soul – Soulman",
+    "album": "Ben l'Oncle Soul",
+    "candidats": 1
+  },
+  "collectif-metisse-laisse-tomber-tes-problemes": {
+    "attendu": "Collectif Métissé – Laisse tomber tes problèmes (2010)",
+    "trouve": "Collectif Métissé – Laisse tomber tes problèmes (Radio Edit)",
+    "album": "Laisse tomber tes problèmes (Radio Edit) - Single",
+    "candidats": 4
+  },
+  "fanny-j-ancree-a-ton-port": {
+    "attendu": "Fanny J – Ancrée à ton port (2010)",
+    "trouve": "Fanny J – Ancrée à ton port",
+    "album": "Vous les hommes",
+    "candidats": 3
+  },
+  "geraldine-nakache-chanson-sur-une-drole-de-vie": {
+    "attendu": "Géraldine Nakache & Leïla Bekhti – Chanson sur une drôle de vie (2010)",
+    "trouve": "Géraldine Nakache & Leila Bekhti – Chanson sur une drôle de vie",
+    "album": "Tout ce qui brille (Bande originale du film)",
+    "candidats": 1
+  },
+  "joyce-jonathan-je-ne-sais-pas": {
+    "attendu": "Joyce Jonathan – Je ne sais pas (2010)",
+    "trouve": "Joyce Jonathan – Je ne sais pas",
+    "album": "Je ne sais pas - Single",
+    "candidats": 3
+  },
+  "tom-frager-lady-melody": {
+    "attendu": "Tom Frager – Lady Melody (2010)",
+    "trouve": "Tom Frager – Lady Mélody",
+    "album": "Better Days",
+    "candidats": 3
+  },
+  "zaz-eblouie-par-la-nuit": {
+    "attendu": "Zaz – Éblouie par la nuit (2010)",
+    "trouve": "ZAZ – Eblouie par la nuit",
+    "album": "Zaz",
+    "candidats": 2
+  },
+  "1995-la-suite": {
+    "attendu": "1995 – La Suite (2011)",
+    "trouve": "1995 – La suite",
+    "album": "La suite",
+    "candidats": 2
+  },
+  "christophe-willem-ps-je-t-aime": {
+    "attendu": "Christophe Willem – PS : Je t'aime (2011)",
+    "trouve": "Christophe Willem – PS : Je t'aime",
+    "album": "PS : Je t'aime - Single",
+    "candidats": 5
+  },
+  "c-ur-de-pirate-place-de-la-republique": {
+    "attendu": "Cœur de pirate – Place de la République (2011)",
+    "trouve": "Cœur de pirate – Place de la République",
+    "album": "Blonde",
+    "candidats": 1
+  },
+  "colonel-reyel-toutes-les-nuits": {
+    "attendu": "Colonel Reyel – Toutes les nuits (2011)",
+    "trouve": "Colonel Reyel – Toutes Les Nuits",
+    "album": "Au Rapport",
+    "candidats": 1
+  },
+  "la-fouine-ma-meilleure": {
+    "attendu": "La Fouine – Ma meilleure (2011)",
+    "trouve": "La Fouine – Ma meilleure (feat. zaho)",
+    "album": "Drôle de parcours",
+    "candidats": 3
+  },
+  "mickael-miro-l-horloge-tourne": {
+    "attendu": "Mickaël Miro – L'horloge tourne (2011)",
+    "trouve": "Mickaël Miro – L'horloge tourne",
+    "album": "Juste comme ça",
+    "candidats": 1
+  },
+  "orelsan-la-terre-est-ronde": {
+    "attendu": "Orelsan – La Terre est ronde (2011)",
+    "trouve": "Orelsan – La terre est ronde",
+    "album": "Le Chant des sirènes",
+    "candidats": 1
+  },
+  "stupeflip-stupeflip-vite": {
+    "attendu": "Stupeflip – Stupeflip Vite !!! (2011)",
+    "trouve": "Stupeflip – Stupeflip vite !!! (feat. Cadillac)",
+    "album": "The Hypnoflip Invasion",
+    "candidats": 3
+  },
+  "khaled-c-est-la-vie": {
+    "attendu": "Khaled – C'est la vie (2012)",
+    "trouve": "Khaled – C’est la vie",
+    "album": "C'est la vie",
+    "candidats": 3
+  },
+  "louis-delort-tomber-dans-ses-yeux": {
+    "attendu": "Louis Delort & Camille Lou – Tomber dans ses yeux (2012)",
+    "trouve": "1789, Les amants de la Bastille, Louis Delort & Camille Lou – Tomber dans ses yeux",
+    "album": "Tomber dans ses yeux - Single",
+    "candidats": 3
+  },
+  "moussier-tombola-logobitombo": {
+    "attendu": "Moussier Tombola – Logobitombo (2012)",
+    "trouve": "Moussier Tombola – Logobitombo",
+    "album": "Zouk Summer Hits 2011",
+    "candidats": 1
+  },
+  "fauve-blizzard": {
+    "attendu": "Fauve – Blizzard (2013)",
+    "trouve": "Fauve – BLIZZARD",
+    "album": "BLIZZARD - EP",
+    "candidats": 1
+  },
+  "julien-dore-paris-seychelles": {
+    "attendu": "Julien Doré – Paris-Seychelles (2013)",
+    "trouve": "Julien Doré – Paris-Seychelles",
+    "album": "LØVE (Edition collector piano SOLO)",
+    "candidats": 2
+  },
+  "brigitte-battez-vous": {
+    "attendu": "Brigitte – Battez-vous (2014)",
+    "trouve": "Brigitte – Battez-vous",
+    "album": "Et vous, tu m'aimes ?",
+    "candidats": 5
+  },
+  "dj-assad-li-tourner": {
+    "attendu": "DJ Assad – Li tourner (2014)",
+    "trouve": "DJ Assad – Li tourner (Radio Edit) [feat. Alain Ramanisum & Willy William]",
+    "album": "All Mixed",
+    "candidats": 2
+  },
+  "frero-delavega-le-chant-des-sirenes": {
+    "attendu": "Fréro Delavega – Le Chant des sirènes (2014)",
+    "trouve": "Fréro Delavega – Le chant des sirènes",
+    "album": "Fréro Delavega",
+    "candidats": 4
+  },
+  "l-algerino-sur-la-tete-de-ma-mere": {
+    "attendu": "L'Algérino – Sur la tête de ma mère (2014)",
+    "trouve": "L'Algérino – Sur la tête de ma mère",
+    "album": "Effet miroir",
+    "candidats": 2
+  },
+  "boulevard-des-airs-bruxelles": {
+    "attendu": "Boulevard des Airs – Bruxelles (2015)",
+    "trouve": "Boulevard des Airs – Bruxelles",
+    "album": "Bruxelles",
+    "candidats": 5
+  },
+  "keen-v-rien-qu-une-fois": {
+    "attendu": "Keen'V – Rien qu'une fois (2015)",
+    "trouve": "Keen'V – Rien qu'une fois",
+    "album": "Là où le vent me mène (Summer Edition)",
+    "candidats": 2
+  },
+  "petit-biscuit-sunset-lover": {
+    "attendu": "Petit Biscuit – Sunset Lover (2015)",
+    "trouve": "Petit Biscuit – Sunset Lover",
+    "album": "Petit Biscuit - EP",
+    "candidats": 3
+  },
+  "team-bs-team-bs": {
+    "attendu": "Team BS – Team BS (2015)",
+    "trouve": "Team BS – Team BS",
+    "album": "Team BS",
+    "candidats": 1
+  },
+  "angelcy-laisser-faire": {
+    "attendu": "Angelcy – Laisser faire (2016)",
+    "trouve": "Angelcy – Laisser faire",
+    "album": "Laisser faire - Single",
+    "candidats": 1
+  },
+  "polo-canopee": {
+    "attendu": "Polo & Pan – Canopée (2016)",
+    "trouve": "Polo & Pan – Canopée",
+    "album": "Caravelle",
+    "candidats": 5
+  },
+  "soprano-mon-everest": {
+    "attendu": "Soprano – Mon Everest (2016)",
+    "trouve": "Soprano – Mon Everest (feat. Marina Kaye)",
+    "album": "L'Everest (Deluxe Edition)",
+    "candidats": 2
+  },
+  "amir-longtemps": {
+    "attendu": "Amir – Longtemps (2017)",
+    "trouve": "Amir – Longtemps",
+    "album": "Addictions (Deluxe Edition)",
+    "candidats": 2
+  },
+  "keblack-j-ai-deconne": {
+    "attendu": "KeBlack – J'ai déconné (2017)",
+    "trouve": "KeBlack – J'ai déconné",
+    "album": "Premier étage",
+    "candidats": 3
+  },
+  "clara-luciani-la-grenade": {
+    "attendu": "Clara Luciani – La Grenade (2018)",
+    "trouve": "Clara Luciani – La grenade",
+    "album": "Sainte-Victoire (avec Vidéos)",
+    "candidats": 4
+  },
+  "dadju-reine": {
+    "attendu": "Dadju – Reine (2018)",
+    "trouve": "Dadju – Reine",
+    "album": "Gentleman 2.0",
+    "candidats": 2
+  },
+  "l-imperatrice-agitations-tropicales": {
+    "attendu": "L'Impératrice – Agitations tropicales (2018)",
+    "trouve": "L'Impératrice – Agitations tropicales",
+    "album": "Odyssée - EP",
+    "candidats": 2
+  },
+  "marwa-loud-bad-boy": {
+    "attendu": "Marwa Loud – Bad Boy (2018)",
+    "trouve": "Marwa Loud – Bad boy",
+    "album": "Bad boy - Single",
+    "candidats": 2
+  },
+  "soolking-balader": {
+    "attendu": "Soolking – Balader (2018)",
+    "trouve": "Soolking & Niska – Balader",
+    "album": "Sans visa",
+    "candidats": 3
+  },
+  "therapie-taxi-hit-sale": {
+    "attendu": "Therapie Taxi – Hit Sale (2018)",
+    "trouve": "Therapie TAXI – Hit Sale (feat. Roméo Elvis)",
+    "album": "Hit Sale",
+    "candidats": 2
+  },
+  "vanessa-paradis-mi-amor": {
+    "attendu": "Vanessa Paradis – Mi amor (2018)",
+    "trouve": "Vanessa Paradis – Mi amor",
+    "album": "Love Songs (Deluxe Version)",
+    "candidats": 3
+  },
+  "ninho-la-vie-qu-on-mene": {
+    "attendu": "Ninho – La vie qu'on mène (2019)",
+    "trouve": "Ninho – La vie qu'on mène",
+    "album": "Destin",
+    "candidats": 1
+  },
+  "projet-facteur-x-pom-pom-pom": {
+    "attendu": "Projet Facteur X² – Pom pom pom (2019)",
+    "trouve": "projet facteur x² – Pom pom pom",
+    "album": "Pom pom pom - Single",
+    "candidats": 4
+  },
+  "yseult-corps": {
+    "attendu": "Yseult – Corps (2019)",
+    "trouve": "Yseult – Corps",
+    "album": "Noir - EP",
+    "candidats": 1
+  },
+  "ben-mazue-j-arrive": {
+    "attendu": "Ben Mazué – J'arrive (2020)",
+    "trouve": "Ben Mazué – J'arrive",
+    "album": "La femme idéale",
+    "candidats": 2
+  },
+  "grand-corps-malade-mais-je-t-aime": {
+    "attendu": "Grand Corps Malade & Camille Lellouche – Mais je t'aime (2020)",
+    "trouve": "Grand Corps Malade & Camille Lellouche – Mais je t'aime",
+    "album": "MESDAMES deluxe",
+    "candidats": 3
+  },
+  "imen-es-1ere-fois": {
+    "attendu": "Imen Es – 1ère fois (2020)",
+    "trouve": "Imen Es – 1ère fois (feat. Alonzo)",
+    "album": "Nos vies",
+    "candidats": 2
+  },
+  "kendji-girac-dans-mes-bras": {
+    "attendu": "Kendji Girac & Dadju – Dans mes bras (2020)",
+    "trouve": "Kendji Girac & Dadju – Dans mes bras",
+    "album": "KENDJI, les incontournables - 10 ans",
+    "candidats": 2
+  },
+  "vianney-beau-papa": {
+    "attendu": "Vianney – Beau-papa (2020)",
+    "trouve": "Vianney – Beau-papa",
+    "album": "N'attendons pas (Deluxe)",
+    "candidats": 4
+  },
+  "juliette-armanet-le-dernier-jour-du-disco": {
+    "attendu": "Juliette Armanet – Le Dernier Jour du disco (2021)",
+    "trouve": "Juliette Armanet – Le Dernier Jour du Disco",
+    "album": "Le Dernier Jour du Disco - Single",
+    "candidats": 4
+  },
+  "louane-secret": {
+    "attendu": "Louane – Secret (2021)",
+    "trouve": "Louane – Secret",
+    "album": "Sentiments Heureux",
+    "candidats": 11
+  },
+  "pierre-de-maere-un-jour-je-marierai-un-ange": {
+    "attendu": "Pierre de Maere – Un jour je marierai un ange (2022)",
+    "trouve": "Pierre de Maere – Un jour je marierai un ange",
+    "album": "Regarde-moi",
+    "candidats": 2
+  },
+  "aya-nakamura-baby": {
+    "attendu": "Aya Nakamura – Baby (2023)",
+    "trouve": "Aya Nakamura – Baby",
+    "album": "DNK",
+    "candidats": 4
+  },
+  "kezah-mirador": {
+    "attendu": "Kezah – Mirador (2023)",
+    "trouve": "Kezah – Mirador (feat. Freddy Gladieux & Squeezie)",
+    "album": "Mirador (feat. Freddy Gladieux & Squeezie) - Single",
+    "candidats": 1
+  },
+  "luis-mariano-mexico": {
+    "attendu": "Luis Mariano – Mexico (1951)",
+    "trouve": "Luis Mariano – Mexico",
+    "album": "Paris d'en haut / Mexico (feat. Jacques-Henry Rys et son orchestre) [Mono Version] - Single",
+    "candidats": 38
+  },
+  "danny-at-the-hop": {
+    "attendu": "Danny & the Juniors – At the Hop (1957)",
+    "trouve": "Danny & The Juniors – At the Hop",
+    "album": "At the Hop",
+    "candidats": 16
+  },
+  "the-everly-brothers-wake-up-little-susie": {
+    "attendu": "The Everly Brothers – Wake Up Little Susie (1957)",
+    "trouve": "The Everly Brothers – Wake Up Little Susie",
+    "album": "Definitive Pop: The Everly Brothers",
+    "candidats": 38
+  },
+  "the-champs-tequila": {
+    "attendu": "The Champs – Tequila (1958)",
+    "trouve": "The Champs – Tequila",
+    "album": "Tequila / Train to Nowhere (Mono Version) - Single",
+    "candidats": 43
+  },
+  "elvis-presley-it-s-now-or-never": {
+    "attendu": "Elvis Presley – It's Now or Never (1960)",
+    "trouve": "Elvis Presley – It's Now or Never",
+    "album": "Elvis Songs Love",
+    "candidats": 32
+  },
+  "harry-belafonte-jump-in-the-line": {
+    "attendu": "Harry Belafonte – Jump in the Line (1961)",
+    "trouve": "Harry Belafonte – Jump In the Line",
+    "album": "Jump Up Calypso",
+    "candidats": 17
+  },
+  "ricky-nelson-hello-mary-lou": {
+    "attendu": "Ricky Nelson – Hello Mary Lou (1961)",
+    "trouve": "Ricky Nelson – Hello Mary Lou",
+    "album": "Legacy",
+    "candidats": 33
+  },
+  "cliff-richard-summer-holiday": {
+    "attendu": "Cliff Richard & The Shadows – Summer Holiday (1963)",
+    "trouve": "Cliff Richard & The Shadows – Summer Holiday",
+    "album": "Cliff Richard - The Fiftieth Anniversary Album (Remastered)",
+    "candidats": 9
+  },
+  "johnny-cash-ring-of-fire": {
+    "attendu": "Johnny Cash – Ring of Fire (1963)",
+    "trouve": "Johnny Cash – Ring of Fire",
+    "album": "The Best of Johnny Cash",
+    "candidats": 19
+  },
+  "chuck-berry-you-never-can-tell": {
+    "attendu": "Chuck Berry – You Never Can Tell (1964)",
+    "trouve": "Chuck Berry – You Never Can Tell",
+    "album": "You Never Can Tell: His Complete Chess Recordings 1960-1966",
+    "candidats": 11
+  },
+  "gloria-jones-tainted-love": {
+    "attendu": "Gloria Jones – Tainted Love (1964)",
+    "trouve": "Gloria Jones – Tainted Love",
+    "album": "Tainted Love - Single",
+    "candidats": 36
+  },
+  "stan-getz-the-girl-from-ipanema": {
+    "attendu": "Stan Getz & João Gilberto – The Girl from Ipanema (1964)",
+    "trouve": "Stan Getz & João Gilberto – The Girl from Ipanema (feat. Astrud Gilberto)",
+    "album": "Astrud Gilberto's Finest Hour",
+    "candidats": 32
+  },
+  "the-beach-boys-i-get-around": {
+    "attendu": "The Beach Boys – I Get Around (1964)",
+    "trouve": "The Beach Boys – I Get Around",
+    "album": "Endless Summer",
+    "candidats": 13
+  },
+  "the-cousins-kili-watch": {
+    "attendu": "The Cousins – Kili Watch (1964)",
+    "trouve": "The Cousins – Kili-Watch",
+    "album": "Kili-Watch (Mono Version) - EP",
+    "candidats": 5
+  },
+  "four-tops-i-can-t-help-myself-sugar-pie-honey-bunch": {
+    "attendu": "Four Tops – I Can't Help Myself (Sugar Pie, Honey Bunch) (1965)",
+    "trouve": "Four Tops – I Can't Help Myself (Sugar Pie, Honey Bunch)",
+    "album": "Second Album",
+    "candidats": 21
+  },
+  "nat-king-cole-l-o-v-e": {
+    "attendu": "Nat King Cole – L-O-V-E (1965)",
+    "trouve": "Nat \"King\" Cole – L-O-V-E",
+    "album": "Unforgettable",
+    "candidats": 14
+  },
+  "sam-the-sham-wooly-bully": {
+    "attendu": "Sam the Sham & the Pharaohs – Wooly Bully (1965)",
+    "trouve": "Sam the Sham & The Pharaohs – Wooly Bully",
+    "album": "Wooly Bully",
+    "candidats": 12
+  },
+  "the-supremes-stop-in-the-name-of-love": {
+    "attendu": "The Supremes – Stop! In the Name of Love (1965)",
+    "trouve": "The Supremes – Stop! In the Name of Love",
+    "album": "Diana Ross & The Supremes: The No. 1's",
+    "candidats": 21
+  },
+  "tom-jones-it-s-not-unusual": {
+    "attendu": "Tom Jones – It's Not Unusual (1965)",
+    "trouve": "Tom Jones – It's Not Unusual",
+    "album": "Along Came Jones",
+    "candidats": 6
+  },
+  "sergio-mendes-mas-que-nada": {
+    "attendu": "Sérgio Mendes – Mas que nada (1966)",
+    "trouve": "Sergio Mendes – Mas Que Nada",
+    "album": "Mas Que Nada",
+    "candidats": 10
+  },
+  "the-temptations-ain-t-too-proud-to-beg": {
+    "attendu": "The Temptations – Ain't Too Proud to Beg (1966)",
+    "trouve": "The Temptations – Ain't Too Proud To Beg",
+    "album": "Gettin' Ready",
+    "candidats": 21
+  },
+  "scott-mckenzie-san-francisco-be-sure-to-wear-flowers-in-your": {
+    "attendu": "Scott McKenzie – San Francisco (Be Sure to Wear Flowers in Your Hair) (1967)",
+    "trouve": "Scott McKenzie – San Francisco (Be Sure to Wear Flowers In Your Hair) [Single Version]",
+    "album": "San Francisco - The Very Best of Scott McKenzie",
+    "candidats": 27
+  },
+  "the-turtles-happy-together": {
+    "attendu": "The Turtles – Happy Together (1967)",
+    "trouve": "The Turtles – Happy Together",
+    "album": "Happy Together",
+    "candidats": 8
+  },
+  "the-beatles-ob-la-di-ob-la-da": {
+    "attendu": "The Beatles – Ob-La-Di, Ob-La-Da (1968)",
+    "trouve": "The Beatles – Ob-La-Di, Ob-La-Da",
+    "album": "The Beatles (The White Album)",
+    "candidats": 5
+  },
+  "the-foundations-build-me-up-buttercup": {
+    "attendu": "The Foundations – Build Me Up Buttercup (1968)",
+    "trouve": "The Foundations – Build Me Up Buttercup",
+    "album": "Build Me Up Buttercup",
+    "candidats": 34
+  },
+  "henri-salvador-mais-non-mais-non": {
+    "attendu": "Henri Salvador – Mais non, mais non (1969)",
+    "trouve": "Henri Salvador – Mais non, mais non",
+    "album": "Chansons douces",
+    "candidats": 8
+  },
+  "led-zeppelin-whole-lotta-love": {
+    "attendu": "Led Zeppelin – Whole Lotta Love (1969)",
+    "trouve": "Led Zeppelin – Whole Lotta Love",
+    "album": "Led Zeppelin II (Remastered)",
+    "candidats": 7
+  },
+  "steam-na-na-hey-hey-kiss-him-goodbye": {
+    "attendu": "Steam – Na Na Hey Hey Kiss Him Goodbye (1969)",
+    "trouve": "Steam – Na Na Hey Hey Kiss Him Goodbye (Single Version)",
+    "album": "Steam (Deluxe)",
+    "candidats": 8
+  },
+  "the-jackson-5-i-want-you-back": {
+    "attendu": "The Jackson 5 – I Want You Back (1969)",
+    "trouve": "Jackson 5 – I Want You Back (Single Version)",
+    "album": "I Want You Back / Who's Lovin You - Single",
+    "candidats": 29
+  },
+  "dalida-darla-dirladada": {
+    "attendu": "Dalida – Darla dirladada (1970)",
+    "trouve": "Dalida – Darla dirladada",
+    "album": "Darla dirladada",
+    "candidats": 11
+  },
+  "simon-cecilia": {
+    "attendu": "Simon & Garfunkel – Cecilia (1970)",
+    "trouve": "Simon & Garfunkel – Cecilia",
+    "album": "Bridge Over Troubled Water",
+    "candidats": 5
+  },
+  "the-jackson-5-abc": {
+    "attendu": "The Jackson 5 – ABC (1970)",
+    "trouve": "Jackson 5 – ABC",
+    "album": "ABC",
+    "candidats": 20
+  },
+  "peret-borriquito": {
+    "attendu": "Peret – Borriquito (1971)",
+    "trouve": "Peret – Borriquito",
+    "album": "Peret: Grandes Éxitos",
+    "candidats": 18
+  },
+  "the-rolling-stones-brown-sugar": {
+    "attendu": "The Rolling Stones – Brown Sugar (1971)",
+    "trouve": "The Rolling Stones – Brown Sugar",
+    "album": "Sticky Fingers (Deluxe Edition) [2015 Remaster]",
+    "candidats": 10
+  },
+  "elvis-presley-burning-love": {
+    "attendu": "Elvis Presley – Burning Love (1972)",
+    "trouve": "Elvis Presley – Burning Love",
+    "album": "Elvis (Fool)",
+    "candidats": 13
+  },
+  "hot-butter-popcorn": {
+    "attendu": "Hot Butter – Popcorn (1972)",
+    "trouve": "Hot Butter – Popcorn",
+    "album": "Popcorn - Single",
+    "candidats": 4
+  },
+  "stealers-wheel-stuck-in-the-middle-with-you": {
+    "attendu": "Stealers Wheel – Stuck in the Middle with You (1972)",
+    "trouve": "Stealers Wheel – Stuck In the Middle With You",
+    "album": "Stealers Wheel",
+    "candidats": 8
+  },
+  "the-o-jays-love-train": {
+    "attendu": "The O'Jays – Love Train (1972)",
+    "trouve": "The O'Jays – Love Train",
+    "album": "Back Stabbers",
+    "candidats": 18
+  },
+  "veronique-sanson-amoureuse": {
+    "attendu": "Véronique Sanson – Amoureuse (1972)",
+    "trouve": "Véronique Sanson – Amoureuse",
+    "album": "Exclusivement Féminin",
+    "candidats": 7
+  },
+  "carlos-rosalie": {
+    "attendu": "Carlos – Rosalie (1973)",
+    "trouve": "Carlos – Rosalie",
+    "album": "Tout nu tout bronze",
+    "candidats": 9
+  },
+  "the-doobie-brothers-long-train-runnin": {
+    "attendu": "The Doobie Brothers – Long Train Runnin' (1973)",
+    "trouve": "The Doobie Brothers – Long Train Runnin'",
+    "album": "Long Train Runnin' - EP",
+    "candidats": 12
+  },
+  "wings-live-and-let-die": {
+    "attendu": "Wings – Live and Let Die (1973)",
+    "trouve": "Wings – Live and Let Die",
+    "album": "All the Best!",
+    "candidats": 5
+  },
+  "barry-white-can-t-get-enough-of-your-love-babe": {
+    "attendu": "Barry White – Can't Get Enough of Your Love, Babe (1974)",
+    "trouve": "Barry White – Can't Get Enough Of Your Love, Babe",
+    "album": "Love Songs",
+    "candidats": 15
+  },
+  "billy-preston-nothing-from-nothing": {
+    "attendu": "Billy Preston – Nothing from Nothing (1974)",
+    "trouve": "Billy Preston – Nothing from Nothing",
+    "album": "The Kids & Me",
+    "candidats": 6
+  },
+  "blue-swede-hooked-on-a-feeling": {
+    "attendu": "Blue Swede – Hooked on a Feeling (1974)",
+    "trouve": "Blue Swede – Hooked on a Feeling",
+    "album": "Big-5 : Björn Skifs - EP",
+    "candidats": 8
+  },
+  "eric-clapton-i-shot-the-sheriff": {
+    "attendu": "Eric Clapton – I Shot the Sheriff (1974)",
+    "trouve": "Eric Clapton – I Shot the Sheriff",
+    "album": "The Cream of Clapton",
+    "candidats": 8
+  },
+  "george-mccrae-rock-your-baby": {
+    "attendu": "George McCrae – Rock Your Baby (1974)",
+    "trouve": "George McCrae – Rock Your Baby",
+    "album": "The Supreme George Mccrae",
+    "candidats": 34
+  },
+  "labelle-lady-marmalade": {
+    "attendu": "LaBelle – Lady Marmalade (1974)",
+    "trouve": "LaBelle – Lady Marmalade",
+    "album": "Nightbirds",
+    "candidats": 43
+  },
+  "pierre-groscolas-lady-lay": {
+    "attendu": "Pierre Groscolas – Lady Lay (1974)",
+    "trouve": "Pierre Groscolas – Lady Lay",
+    "album": "Lady Lay / Elise",
+    "candidats": 2
+  },
+  "roger-glover-love-is-all": {
+    "attendu": "Roger Glover – Love Is All (1974)",
+    "trouve": "Roger Glover – Love Is All",
+    "album": "Wind In the Willows",
+    "candidats": 4
+  },
+  "10cc-i-m-not-in-love": {
+    "attendu": "10cc – I'm Not in Love (1975)",
+    "trouve": "10cc – I'm Not In Love",
+    "album": "Classic Album Selection",
+    "candidats": 13
+  },
+  "afric-simone-ramaya": {
+    "attendu": "Afric Simone – Ramaya (1975)",
+    "trouve": "Afric Simone – Ramaya",
+    "album": "Afric Simone",
+    "candidats": 2
+  },
+  "captain-love-will-keep-us-together": {
+    "attendu": "Captain & Tennille – Love Will Keep Us Together (1975)",
+    "trouve": "Captain & Tennille – Love Will Keep Us Together",
+    "album": "Love Will Keep Us Together",
+    "candidats": 9
+  },
+  "donna-summer-love-to-love-you-baby": {
+    "attendu": "Donna Summer – Love to Love You Baby (1975)",
+    "trouve": "Donna Summer – Love To Love You Baby",
+    "album": "Love To Love You Baby",
+    "candidats": 5
+  },
+  "eric-carmen-all-by-myself": {
+    "attendu": "Eric Carmen – All by Myself (1975)",
+    "trouve": "Eric Carmen – All By Myself",
+    "album": "Eric Carmen",
+    "candidats": 30
+  },
+  "kc-and-the-sunshine-band-that-s-the-way-i-like-it": {
+    "attendu": "KC and the Sunshine Band – That's the Way (I Like It) (1975)",
+    "trouve": "KC and the Sunshine Band – That's the Way (I Like It)",
+    "album": "15 Classic Tracks: KC and the Sunshine Band",
+    "candidats": 41
+  },
+  "the-arrows-i-love-rock-n-roll": {
+    "attendu": "The Arrows – I Love Rock 'n' Roll (1975)",
+    "trouve": "The Arrows – I Love Rock N Roll",
+    "album": "Walk Away Renee - Dreamin'",
+    "candidats": 13
+  },
+  "bee-gees-you-should-be-dancing": {
+    "attendu": "Bee Gees – You Should Be Dancing (1976)",
+    "trouve": "Bee Gees – You Should Be Dancing (Edit)",
+    "album": "Children of the World",
+    "candidats": 8
+  },
+  "billy-ocean-love-really-hurts-without-you": {
+    "attendu": "Billy Ocean – Love Really Hurts Without You (1976)",
+    "trouve": "Billy Ocean – Love Really Hurts Without You",
+    "album": "Billy Ocean (Expanded Edition)",
+    "candidats": 28
+  },
+  "france-gall-samba-mambo": {
+    "attendu": "France Gall – Samba mambo (1976)",
+    "trouve": "France Gall – Samba Mambo",
+    "album": "France Gall (Remasterisé)",
+    "candidats": 5
+  },
+  "tina-charles-i-love-to-love": {
+    "attendu": "Tina Charles – I Love to Love (1976)",
+    "trouve": "Tina Charles – I Love to Love",
+    "album": "I Love to Love - Single",
+    "candidats": 33
+  },
+  "baccara-yes-sir-i-can-boogie": {
+    "attendu": "Baccara – Yes Sir, I Can Boogie (1977)",
+    "trouve": "Baccara – Yes Sir, I Can Boogie",
+    "album": "Baccara",
+    "candidats": 35
+  },
+  "bill-conti-gonna-fly-now": {
+    "attendu": "Bill Conti – Gonna Fly Now (1977)",
+    "trouve": "Bill Conti – Gonna Fly Now – version one",
+    "album": "the STEPS (Solo Piano Original Soundtrack)",
+    "candidats": 3
+  },
+  "bill-withers-lovely-day": {
+    "attendu": "Bill Withers – Lovely Day (1977)",
+    "trouve": "Bill Withers – Lovely Day",
+    "album": "Menagerie",
+    "candidats": 25
+  },
+  "bob-marley-three-little-birds": {
+    "attendu": "Bob Marley & The Wailers – Three Little Birds (1977)",
+    "trouve": "Bob Marley & The Wailers – Three Little Birds",
+    "album": "Exodus (2013 Remaster)",
+    "candidats": 6
+  },
+  "claude-francois-belinda": {
+    "attendu": "Claude François – Bélinda (1977)",
+    "trouve": "Claude François – Bélinda",
+    "album": "Le lundi au soleil",
+    "candidats": 8
+  },
+  "iggy-pop-the-passenger": {
+    "attendu": "Iggy Pop – The Passenger (1977)",
+    "trouve": "Iggy Pop – The Passenger",
+    "album": "Lust For Life",
+    "candidats": 10
+  },
+  "joe-dassin-dans-les-yeux-d-emilie": {
+    "attendu": "Joe Dassin – Dans les yeux d'Émilie (1977)",
+    "trouve": "Joe Dassin – Dans les yeux d'Émilie",
+    "album": "Les femmes de ma vie",
+    "candidats": 7
+  },
+  "frankie-valli-grease": {
+    "attendu": "Frankie Valli – Grease (1978)",
+    "trouve": "Frankie Valli – Grease",
+    "album": "Working My Way Back to You (Remastered)",
+    "candidats": 20
+  },
+  "john-paul-young-love-is-in-the-air": {
+    "attendu": "John Paul Young – Love Is in the Air (1978)",
+    "trouve": "John Paul Young – Love Is in the Air",
+    "album": "I Hate the Music",
+    "candidats": 8
+  },
+  "john-travolta-summer-nights": {
+    "attendu": "John Travolta & Olivia Newton-John – Summer Nights (1978)",
+    "trouve": "John Travolta & Olivia Newton-John – Summer Nights",
+    "album": "Grease (The Original Soundtrack from the Motion Picture)",
+    "candidats": 1
+  },
+  "rod-stewart-da-ya-think-i-m-sexy": {
+    "attendu": "Rod Stewart – Da Ya Think I'm Sexy? (1978)",
+    "trouve": "Rod Stewart – Da Ya Think I'm Sexy?",
+    "album": "Blondes Have More Fun",
+    "candidats": 9
+  },
+  "toto-hold-the-line": {
+    "attendu": "Toto – Hold the Line (1978)",
+    "trouve": "Toto – Hold the Line",
+    "album": "Toto",
+    "candidats": 30
+  },
+  "boney-m-hooray-hooray-it-s-a-holi-holiday": {
+    "attendu": "Boney M. – Hooray! Hooray! It's a Holi-Holiday (1979)",
+    "trouve": "Boney M. – Hooray! Hooray! It's a Holi-Holiday (7\" Version)",
+    "album": "Diamonds (40th Anniversary Edition)",
+    "candidats": 23
+  },
+  "chic-good-times": {
+    "attendu": "Chic – Good Times (1979)",
+    "trouve": "Chic – Good Times",
+    "album": "Risqué",
+    "candidats": 20
+  },
+  "dan-hartman-relight-my-fire": {
+    "attendu": "Dan Hartman – Relight My Fire (1979)",
+    "trouve": "Dan Hartman – Relight My Fire (Single Version)",
+    "album": "Relight My Fire (Expanded Edition)",
+    "candidats": 21
+  },
+  "gibson-brothers-cuba": {
+    "attendu": "Gibson Brothers – Cuba (1979)",
+    "trouve": "Gibson Brothers – Cuba",
+    "album": "Cuba / Que Sera Mi Vida",
+    "candidats": 17
+  },
+  "kiss-i-was-made-for-lovin-you": {
+    "attendu": "Kiss – I Was Made for Lovin' You (1979)",
+    "trouve": "Kiss – I Was Made for Lovin' You",
+    "album": "Ikons",
+    "candidats": 12
+  },
+  "michael-jackson-don-t-stop-til-you-get-enough": {
+    "attendu": "Michael Jackson – Don't Stop 'Til You Get Enough (1979)",
+    "trouve": "Michael Jackson – Don't Stop 'Til You Get Enough",
+    "album": "Off the Wall",
+    "candidats": 8
+  },
+  "patrick-hernandez-born-to-be-alive": {
+    "attendu": "Patrick Hernandez – Born to Be Alive (1979)",
+    "trouve": "Patrick Hernandez – Born to Be Alive",
+    "album": "Discofever of the '70, Vol. 1",
+    "candidats": 2
+  },
+  "sheila-spacer": {
+    "attendu": "Sheila & B. Devotion – Spacer (1979)",
+    "trouve": "Sheila & B. Devotion – Spacer (Version single)",
+    "album": "Best Of 60e Anniversaire",
+    "candidats": 1
+  },
+  "the-knack-my-sharona": {
+    "attendu": "The Knack – My Sharona (1979)",
+    "trouve": "The Knack – My Sharona",
+    "album": "Get the Knack",
+    "candidats": 11
+  },
+  "chantal-goya-bouba": {
+    "attendu": "Chantal Goya – Bouba (1980)",
+    "trouve": "Chantal Goya – Bouba, le petit ourson",
+    "album": "Happy Birthday Marie-Rose & Mes plus belles chansons",
+    "candidats": 3
+  },
+  "diana-ross-i-m-coming-out": {
+    "attendu": "Diana Ross – I'm Coming Out (1980)",
+    "trouve": "Diana Ross – I'm Coming Out",
+    "album": "Diana",
+    "candidats": 13
+  },
+  "george-benson-give-me-the-night": {
+    "attendu": "George Benson – Give Me the Night (1980)",
+    "trouve": "George Benson – Give Me the Night",
+    "album": "Classic Love Songs",
+    "candidats": 35
+  },
+  "le-grand-orchestre-du-splendid-la-salsa-du-demon": {
+    "attendu": "Le Grand Orchestre du Splendid – La Salsa du démon (1980)",
+    "trouve": "Le Grand Orchestre du Splendid – La salsa du démon",
+    "album": "La salsa du démon - Single",
+    "candidats": 3
+  },
+  "pino-d-angio-ma-quale-idea": {
+    "attendu": "Pino D'Angiò – Ma quale idea (1980)",
+    "trouve": "Pino D'Angiò – Ma quale idea",
+    "album": "...Balla!",
+    "candidats": 14
+  },
+  "spargo-you-and-me": {
+    "attendu": "Spargo – You and Me (1980)",
+    "trouve": "Spargo – You and Me",
+    "album": "Good Time Spirit",
+    "candidats": 6
+  },
+  "depeche-mode-just-can-t-get-enough": {
+    "attendu": "Depeche Mode – Just Can't Get Enough (1981)",
+    "trouve": "Depeche Mode – Just Can't Get Enough",
+    "album": "The Singles 81-85",
+    "candidats": 6
+  },
+  "men-at-work-down-under": {
+    "attendu": "Men at Work – Down Under (1981)",
+    "trouve": "Men At Work – Down Under",
+    "album": "Down Under",
+    "candidats": 30
+  },
+  "the-j-geils-band-centerfold": {
+    "attendu": "The J. Geils Band – Centerfold (1981)",
+    "trouve": "The J. Geils Band – Centerfold",
+    "album": "Freeze Frame",
+    "candidats": 12
+  },
+  "captain-sensible-wot": {
+    "attendu": "Captain Sensible – Wot (1982)",
+    "trouve": "Captain Sensible – Wot",
+    "album": "Women & Captains First",
+    "candidats": 8
+  },
+  "daryl-hall-maneater": {
+    "attendu": "Daryl Hall & John Oates – Maneater (1982)",
+    "trouve": "Daryl Hall & John Oates – Maneater",
+    "album": "Ultimate Daryl Hall & John Oates",
+    "candidats": 32
+  },
+  "fat-larry-s-band-act-like-you-know": {
+    "attendu": "Fat Larry's Band – Act Like You Know (1982)",
+    "trouve": "Fat Larry's Band – Act Like You Know",
+    "album": "Breakin' Out",
+    "candidats": 16
+  },
+  "indeep-last-night-a-d-j-saved-my-life": {
+    "attendu": "Indeep – Last Night a D.J. Saved My Life (1982)",
+    "trouve": "Indeep – Last Night a D.J. Saved My Life",
+    "album": "Last Night a D.J. Saved My Life / D.J. Delight",
+    "candidats": 5
+  },
+  "kc-and-the-sunshine-band-give-it-up": {
+    "attendu": "KC and the Sunshine Band – Give It Up (1982)",
+    "trouve": "KC and the Sunshine Band – Give It Up (7\" Version)",
+    "album": "All In a Night's Work (Expanded Version)",
+    "candidats": 33
+  },
+  "phil-collins-you-can-t-hurry-love": {
+    "attendu": "Phil Collins – You Can't Hurry Love (1982)",
+    "trouve": "Phil Collins – You Can't Hurry Love",
+    "album": "The Singles (Deluxe Edition)",
+    "candidats": 4
+  },
+  "the-pointer-sisters-i-m-so-excited": {
+    "attendu": "The Pointer Sisters – I'm So Excited (1982)",
+    "trouve": "The Pointer Sisters – I'm So Excited",
+    "album": "So Excited! (Expanded Edition)",
+    "candidats": 26
+  },
+  "the-weather-girls-it-s-raining-men": {
+    "attendu": "The Weather Girls – It's Raining Men (1982)",
+    "trouve": "The Weather Girls – It's Raining Men",
+    "album": "It's Raining Men - EP",
+    "candidats": 34
+  },
+  "carlos-papayou": {
+    "attendu": "Carlos – Papayou (1983)",
+    "trouve": "Carlos – Papayou",
+    "album": "La fête avec Carlos",
+    "candidats": 7
+  },
+  "culture-club-karma-chameleon": {
+    "attendu": "Culture Club – Karma Chameleon (1983)",
+    "trouve": "Culture Club – Karma Chameleon",
+    "album": "Colour By Numbers",
+    "candidats": 16
+  },
+  "herbert-leonard-quand-tu-m-aimes": {
+    "attendu": "Herbert Léonard – Quand tu m'aimes (1983)",
+    "trouve": "Herbert Léonard – Quand tu m'aimes",
+    "album": "Mise à jour (50 ans de carrière)",
+    "candidats": 2
+  },
+  "jacques-cardona-inspecteur-gadget": {
+    "attendu": "Jacques Cardona – Inspecteur Gadget (1983)",
+    "trouve": "Jacques Cardona – Inspecteur Gadget",
+    "album": "L'inspecteur Gadget (Bande originale de la TV)",
+    "candidats": 4
+  },
+  "jakie-quartz-mise-au-point": {
+    "attendu": "Jakie Quartz – Mise au point (1983)",
+    "trouve": "Jakie Quartz – Mise au point",
+    "album": "Mise au point (Edition Deluxe)",
+    "candidats": 11
+  },
+  "jimmy-cliff-reggae-night": {
+    "attendu": "Jimmy Cliff – Reggae Night (1983)",
+    "trouve": "Jimmy Cliff – Reggae Night",
+    "album": "Original Album Classics",
+    "candidats": 16
+  },
+  "matthew-wilder-break-my-stride": {
+    "attendu": "Matthew Wilder – Break My Stride (1983)",
+    "trouve": "Matthew Wilder – Break My Stride",
+    "album": "I Don't Speak the Language",
+    "candidats": 12
+  },
+  "mike-oldfield-moonlight-shadow": {
+    "attendu": "Mike Oldfield – Moonlight Shadow (1983)",
+    "trouve": "Mike Oldfield – Moonlight Shadow (2013 Remaster)",
+    "album": "Crises (2013 Remaster)",
+    "candidats": 4
+  },
+  "nena-99-luftballons": {
+    "attendu": "Nena – 99 Luftballons (1983)",
+    "trouve": "Nena – 99 Luftballons",
+    "album": "99 Luftballons",
+    "candidats": 8
+  },
+  "righeira-vamos-a-la-playa": {
+    "attendu": "Righeira – Vamos a la playa (1983)",
+    "trouve": "Righeira – Vamos a la Playa",
+    "album": "Vamos a la Playa - Single",
+    "candidats": 19
+  },
+  "ub40-red-red-wine": {
+    "attendu": "UB40 – Red Red Wine (1983)",
+    "trouve": "UB40 – Red Red Wine",
+    "album": "Labour of Love Parts I+II",
+    "candidats": 14
+  },
+  "alphaville-forever-young": {
+    "attendu": "Alphaville – Forever Young (1984)",
+    "trouve": "Alphaville – Forever Young",
+    "album": "First Harvest 1984-1992",
+    "candidats": 7
+  },
+  "jermaine-jackson-when-the-rain-begins-to-fall": {
+    "attendu": "Jermaine Jackson & Pia Zadora – When the Rain Begins to Fall (1984)",
+    "trouve": "Jermaine Jackson & Pia Zadora – When the Rain Begins to Fall",
+    "album": "Playlist: The Very Best of Jermaine Jackson",
+    "candidats": 6
+  },
+  "kool-fresh": {
+    "attendu": "Kool & the Gang – Fresh (1984)",
+    "trouve": "Kool & The Gang – Fresh",
+    "album": "Emergency",
+    "candidats": 17
+  },
+  "miami-sound-machine-dr-beat": {
+    "attendu": "Miami Sound Machine – Dr. Beat (1984)",
+    "trouve": "Miami Sound Machine – Dr. Beat",
+    "album": "Eyes of Innocence",
+    "candidats": 4
+  },
+  "murray-head-one-night-in-bangkok": {
+    "attendu": "Murray Head – One Night in Bangkok (1984)",
+    "trouve": "Murray Head – One Night in Bangkok",
+    "album": "Emotions (My Favourite Songs)",
+    "candidats": 6
+  },
+  "a-ha-take-on-me": {
+    "attendu": "a-ha – Take On Me (1985)",
+    "trouve": "a-ha – Take On Me",
+    "album": "The Singles 1984-2004 (Remastered)",
+    "candidats": 14
+  },
+  "baltimora-tarzan-boy": {
+    "attendu": "Baltimora – Tarzan Boy (1985)",
+    "trouve": "Baltimora – Tarzan Boy",
+    "album": "Living In the Background",
+    "candidats": 6
+  },
+  "dorothee-allo-allo-monsieur-l-ordinateur": {
+    "attendu": "Dorothée – Allô, allô, monsieur l'ordinateur (1985)",
+    "trouve": "Dorothée – Allô allô monsieur l'ordinateur",
+    "album": "Allô allô Monsieur l’ordinateur",
+    "candidats": 5
+  },
+  "frederic-francois-je-t-aime-a-l-italienne": {
+    "attendu": "Frédéric François – Je t'aime à l'italienne (1985)",
+    "trouve": "Frédéric François – Je t'aime à l'italienne",
+    "album": "Fidèle",
+    "candidats": 3
+  },
+  "huey-lewis-and-the-news-the-power-of-love": {
+    "attendu": "Huey Lewis and the News – The Power of Love (1985)",
+    "trouve": "Huey Lewis & The News – The Power Of Love (From “Back To The Future” Soundtrack)",
+    "album": "Back To The Future",
+    "candidats": 6
+  },
+  "katrina-and-the-waves-walking-on-sunshine": {
+    "attendu": "Katrina and the Waves – Walking on Sunshine (1985)",
+    "trouve": "Katrina and the Waves – Walking on Sunshine",
+    "album": "Katrina and the Waves",
+    "candidats": 18
+  },
+  "miami-sound-machine-conga": {
+    "attendu": "Miami Sound Machine – Conga (1985)",
+    "trouve": "Miami Sound Machine – Conga (Single Version)",
+    "album": "Primitive Love",
+    "candidats": 6
+  },
+  "niagara-tchiki-boum": {
+    "attendu": "Niagara – Tchiki boum (1985)",
+    "trouve": "Niagara – Tchiki boum",
+    "album": "Flammes",
+    "candidats": 2
+  },
+  "opus-live-is-life": {
+    "attendu": "Opus – Live Is Life (1985)",
+    "trouve": "Opus – Live Is Life",
+    "album": "Millennium Edition",
+    "candidats": 5
+  },
+  "survivor-burning-heart": {
+    "attendu": "Survivor – Burning Heart (1985)",
+    "trouve": "Survivor – Burning Heart",
+    "album": "Ultimate Survivor",
+    "candidats": 18
+  },
+  "bernard-minet-bioman": {
+    "attendu": "Bernard Minet – Bioman (1986)",
+    "trouve": "Bernard Minet – Bioman",
+    "album": "Génériques TV",
+    "candidats": 10
+  },
+  "kazero-thai-na-na": {
+    "attendu": "Kazero – Thaï na na (1986)",
+    "trouve": "Kazero – Thaï na na (Version originale 1986)",
+    "album": "Best of Kazero : Le meilleur des années 80",
+    "candidats": 6
+  },
+  "la-bande-a-basile-la-chenille": {
+    "attendu": "La Bande à Basile – La Chenille (1986)",
+    "trouve": "La Bande à Basile – La chenille",
+    "album": "Double d'Or: La Bande à Basile",
+    "candidats": 4
+  },
+  "lionel-richie-dancing-on-the-ceiling": {
+    "attendu": "Lionel Richie – Dancing on the Ceiling (1986)",
+    "trouve": "Lionel Richie – Dancing On the Ceiling",
+    "album": "Dancing On the Ceiling",
+    "candidats": 11
+  },
+  "the-communards-don-t-leave-me-this-way": {
+    "attendu": "The Communards – Don't Leave Me This Way (1986)",
+    "trouve": "The Communards – Don't Leave Me This Way (with Sarah Jane Morris) [feat. Sarah Jane Morris]",
+    "album": "Communards",
+    "candidats": 6
+  },
+  "belinda-carlisle-heaven-is-a-place-on-earth": {
+    "attendu": "Belinda Carlisle – Heaven Is a Place on Earth (1987)",
+    "trouve": "Belinda Carlisle – Heaven Is a Place on Earth",
+    "album": "Heaven on Earth",
+    "candidats": 4
+  },
+  "gipsy-kings-djobi-djoba": {
+    "attendu": "Gipsy Kings – Djobi Djoba (1987)",
+    "trouve": "Gipsy Kings – Djobi Djoba",
+    "album": "Allegria",
+    "candidats": 5
+  },
+  "gipsy-kings-bamboleo": {
+    "attendu": "Gipsy Kings – Bamboléo (1987)",
+    "trouve": "Gipsy Kings – Bamboléo",
+    "album": "Original Album Classics: Gipsy Kings",
+    "candidats": 15
+  },
+  "herve-vilard-mediterraneenne": {
+    "attendu": "Hervé Vilard – Méditerranéenne (1987)",
+    "trouve": "Hervé Vilard – Méditerranéenne",
+    "album": "Les grandes chansons - Le dernier romantique",
+    "candidats": 5
+  },
+  "inxs-need-you-tonight": {
+    "attendu": "INXS – Need You Tonight (1987)",
+    "trouve": "INXS – Need You Tonight",
+    "album": "The Very Best",
+    "candidats": 6
+  },
+  "kassav-sye-bwa": {
+    "attendu": "Kassav' – Syé bwa (1987)",
+    "trouve": "Kassav' – Syé bwa",
+    "album": "Syé bwa",
+    "candidats": 7
+  },
+  "sabrina-boys-summertime-love": {
+    "attendu": "Sabrina – Boys (Summertime Love) (1987)",
+    "trouve": "Sabrina – Boys (Summertime Love)",
+    "album": "Sabrina",
+    "candidats": 18
+  },
+  "confetti-s-the-sound-of-c": {
+    "attendu": "Confetti's – The Sound of C (1988)",
+    "trouve": "Confetti's – The Sound of C",
+    "album": "The Sound of C 2007",
+    "candidats": 6
+  },
+  "eddy-grant-gimme-hope-jo-anna": {
+    "attendu": "Eddy Grant – Gimme Hope Jo'anna (1988)",
+    "trouve": "Eddy Grant – Gimme Hope Jo'anna",
+    "album": "File Under Rock",
+    "candidats": 1
+  },
+  "fairground-attraction-perfect": {
+    "attendu": "Fairground Attraction – Perfect (1988)",
+    "trouve": "Fairground Attraction – Perfect",
+    "album": "The First of a Million Kisses",
+    "candidats": 22
+  },
+  "gerard-blanc-du-soleil-dans-la-nuit": {
+    "attendu": "Gérard Blanc – Du soleil dans la nuit (1988)",
+    "trouve": "Gérard Blanc – Du soleil dans la nuit",
+    "album": "Du soleil dans la nuit - EP",
+    "candidats": 5
+  },
+  "milli-vanilli-girl-you-know-it-s-true": {
+    "attendu": "Milli Vanilli – Girl You Know It's True (1988)",
+    "trouve": "Milli Vanilli – Girl You Know It's True",
+    "album": "All or Nothing",
+    "candidats": 11
+  },
+  "peter-lorne-denver-le-dernier-dinosaure": {
+    "attendu": "Peter Lorne – Denver le dernier dinosaure (1988)",
+    "trouve": "Peter Lorne – Denver le dernier dinosaure",
+    "album": "Denver le dernier dinosaure (Bande originale de la série) - Single",
+    "candidats": 2
+  },
+  "tracy-chapman-talkin-bout-a-revolution": {
+    "attendu": "Tracy Chapman – Talkin' 'bout a Revolution (1988)",
+    "trouve": "Tracy Chapman – Talkin' Bout a Revolution",
+    "album": "Tracy Chapman",
+    "candidats": 2
+  },
+  "fine-young-cannibals-she-drives-me-crazy": {
+    "attendu": "Fine Young Cannibals – She Drives Me Crazy (1989)",
+    "trouve": "Fine Young Cannibals – She Drives Me Crazy",
+    "album": "The Raw & the Cooked",
+    "candidats": 8
+  },
+  "francois-feldman-joue-pas": {
+    "attendu": "François Feldman & Joniece Jamison – Joue pas (1989)",
+    "trouve": "François Feldman – Joue pas (feat. Joniece Jamison)",
+    "album": "Best Feldman",
+    "candidats": 3
+  },
+  "francois-valery-une-chanson-d-ete": {
+    "attendu": "François Valéry – Une chanson d'été (1989)",
+    "trouve": "François Valéry – Une chanson d'eté",
+    "album": "François Valéry 1974-1982",
+    "candidats": 1
+  },
+  "jive-bunny-and-the-mastermixers-swing-the-mood": {
+    "attendu": "Jive Bunny and the Mastermixers – Swing the Mood (1989)",
+    "trouve": "Jive Bunny & The Mastermixers – Swing The Mood",
+    "album": "Jive Bunny And The Mastermixers The Biggest Party On The Planet",
+    "candidats": 3
+  },
+  "les-muscles-la-fete-au-village": {
+    "attendu": "Les Musclés – La Fête au village (1989)",
+    "trouve": "Les Musclés – La fête au village",
+    "album": "Les Musclés",
+    "candidats": 6
+  },
+  "texas-i-don-t-want-a-lover": {
+    "attendu": "Texas – I Don't Want a Lover (1989)",
+    "trouve": "Texas – I Don't Want a Lover",
+    "album": "Southside",
+    "candidats": 3
+  },
+  "ac-dc-thunderstruck": {
+    "attendu": "AC/DC – Thunderstruck (1990)",
+    "trouve": "AC/DC – Thunderstruck",
+    "album": "The Razors Edge",
+    "candidats": 3
+  },
+  "benny-b-dis-moi-bebe": {
+    "attendu": "Benny B – Dis-moi bébé (1990)",
+    "trouve": "Benny B – Dis-moi bébé (Version originale)",
+    "album": "Dis-moi bébé (feat. DJ Daddy K) - Single",
+    "candidats": 2
+  },
+  "depeche-mode-enjoy-the-silence": {
+    "attendu": "Depeche Mode – Enjoy the Silence (1990)",
+    "trouve": "Depeche Mode – Enjoy the Silence",
+    "album": "Violator  The 12\" Singles",
+    "candidats": 8
+  },
+  "new-kids-on-the-block-step-by-step": {
+    "attendu": "New Kids on the Block – Step by Step (1990)",
+    "trouve": "New Kids On the Block – Step by Step",
+    "album": "NKOTBSB",
+    "candidats": 17
+  },
+  "scorpions-wind-of-change": {
+    "attendu": "Scorpions – Wind of Change (1990)",
+    "trouve": "Scorpions – Wind of Change",
+    "album": "Crazy World",
+    "candidats": 4
+  },
+  "snap-the-power": {
+    "attendu": "Snap! – The Power (1990)",
+    "trouve": "Snap! – The Power",
+    "album": "World Power",
+    "candidats": 5
+  },
+  "vaya-con-dios-nah-neh-nah": {
+    "attendu": "Vaya Con Dios – Nah Neh Nah (1990)",
+    "trouve": "Vaya Con Dios – Nah Neh Nah",
+    "album": "Alle 40 Goed: Vaya Con Dios",
+    "candidats": 5
+  },
+  "vincent-lagaf-bo-le-lavabo": {
+    "attendu": "Vincent Lagaf' – Bo le lavabo (1990)",
+    "trouve": "Vincent Lagaf' – Bo le lavabo",
+    "album": "Bo le lavabo - Single",
+    "candidats": 2
+  },
+  "crystal-waters-gypsy-woman-she-s-homeless": {
+    "attendu": "Crystal Waters – Gypsy Woman (She's Homeless) (1991)",
+    "trouve": "MOJI x Crystal Waters – Gypsy Woman",
+    "album": "Gypsy Woman - Single",
+    "candidats": 1
+  },
+  "genesis-no-son-of-mine": {
+    "attendu": "Genesis – No Son of Mine (1991)",
+    "trouve": "Genesis – No Son of Mine",
+    "album": "We Can't Dance (Remastered)",
+    "candidats": 6
+  },
+  "gipsy-kings-baila-me": {
+    "attendu": "Gipsy Kings – Baila me (1991)",
+    "trouve": "Gipsy Kings – Baila Me",
+    "album": "Este Mundo",
+    "candidats": 6
+  },
+  "right-said-fred-i-m-too-sexy": {
+    "attendu": "Right Said Fred – I'm Too Sexy (1991)",
+    "trouve": "Right Said Fred – I'm Too Sexy",
+    "album": "Up",
+    "candidats": 2
+  },
+  "rozalla-everybody-s-free-to-feel-good": {
+    "attendu": "Rozalla – Everybody's Free (To Feel Good) (1991)",
+    "trouve": "Rozalla – Everybody's Free (Single Version)",
+    "album": "Everybody's Free",
+    "candidats": 7
+  },
+  "charles-would-i-lie-to-you": {
+    "attendu": "Charles & Eddie – Would I Lie to You? (1992)",
+    "trouve": "Charles & Eddie – Would I Lie To You?",
+    "album": "Duophonic",
+    "candidats": 2
+  },
+  "cyndi-lauper-the-world-is-stone": {
+    "attendu": "Cyndi Lauper – The World Is Stone (1992)",
+    "trouve": "Cyndi Lauper – The World Is Stone",
+    "album": "Let The Canary Sing",
+    "candidats": 3
+  },
+  "double-you-please-don-t-go": {
+    "attendu": "Double You – Please Don't Go (1992)",
+    "trouve": "Double You – Please Don't Go",
+    "album": "We All Need Love",
+    "candidats": 10
+  },
+  "dr-alban-it-s-my-life": {
+    "attendu": "Dr. Alban – It's My Life (1992)",
+    "trouve": "Dr. Alban – It's My Life",
+    "album": "One Love",
+    "candidats": 8
+  },
+  "inner-circle-sweat-a-la-la-la-la-long": {
+    "attendu": "Inner Circle – Sweat (A La La La La Long) (1992)",
+    "trouve": "Inner Circle – Sweat (A La La La La Long)",
+    "album": "Blazzin' Fire",
+    "candidats": 4
+  },
+  "kris-kross-jump": {
+    "attendu": "Kris Kross – Jump (1992)",
+    "trouve": "Kris Kross – Jump",
+    "album": "Totally Krossed Out",
+    "candidats": 8
+  },
+  "sir-mix-a-lot-baby-got-back": {
+    "attendu": "Sir Mix-a-Lot – Baby Got Back (1992)",
+    "trouve": "Sir Mix-A-Lot – Baby Got Back",
+    "album": "Mack Daddy",
+    "candidats": 4
+  },
+  "4-non-blondes-what-s-up": {
+    "attendu": "4 Non Blondes – What's Up? (1993)",
+    "trouve": "4 Non Blondes – What's Up?",
+    "album": "Bigger, Better, Faster, More !",
+    "candidats": 4
+  },
+  "corona-the-rhythm-of-the-night": {
+    "attendu": "Corona – The Rhythm of the Night (1993)",
+    "trouve": "Corona – The Rhythm Of The Night",
+    "album": "The Rhythm of the Night",
+    "candidats": 10
+  },
+  "counting-crows-mr-jones": {
+    "attendu": "Counting Crows – Mr. Jones (1993)",
+    "trouve": "Counting Crows – Mr. Jones",
+    "album": "August and Everything After",
+    "candidats": 6
+  },
+  "los-del-rio-macarena": {
+    "attendu": "Los del Río – Macarena (1993)",
+    "trouve": "Los del Río – Macarena (Original Version)",
+    "album": "Fiesta Macarena",
+    "candidats": 11
+  },
+  "m-people-moving-on-up": {
+    "attendu": "M People – Moving On Up (1993)",
+    "trouve": "M People – Moving On Up",
+    "album": "Elegant Slumming",
+    "candidats": 15
+  },
+  "robin-s-show-me-love": {
+    "attendu": "Robin S – Show Me Love (1993)",
+    "trouve": "Robin S. – Show Me Love",
+    "album": "Show Me Love",
+    "candidats": 5
+  },
+  "spin-doctors-two-princes": {
+    "attendu": "Spin Doctors – Two Princes (1993)",
+    "trouve": "Spin Doctors – Two Princes",
+    "album": "Pocket Full of Kryptonite",
+    "candidats": 32
+  },
+  "sttellla-torremolinos": {
+    "attendu": "Sttellla – Torremolinos (1993)",
+    "trouve": "Sttellla – Torremolinos",
+    "album": "Manneken pis not war - Faisez la mouche pas la guêpe",
+    "candidats": 8
+  },
+  "tag-team-whoomp-there-it-is": {
+    "attendu": "Tag Team – Whoomp! (There It Is) (1993)",
+    "trouve": "666 vs. Tag Team – Whoomp (Radio Version)",
+    "album": "Whoomp",
+    "candidats": 3
+  },
+  "worlds-apart-baby-come-back": {
+    "attendu": "Worlds Apart – Baby Come Back (1993)",
+    "trouve": "Worlds Apart – Baby Come Back",
+    "album": "Everybody",
+    "candidats": 3
+  },
+  "big-mountain-baby-i-love-your-way": {
+    "attendu": "Big Mountain – Baby, I Love Your Way (1994)",
+    "trouve": "Big Mountain – Baby, I Love Your Way",
+    "album": "Unity",
+    "candidats": 24
+  },
+  "elton-john-can-you-feel-the-love-tonight": {
+    "attendu": "Elton John – Can You Feel the Love Tonight (1994)",
+    "trouve": "Elton John – Can You Feel The Love Tonight (Remastered)",
+    "album": "Diamonds (Deluxe)",
+    "candidats": 10
+  },
+  "green-day-basket-case": {
+    "attendu": "Green Day – Basket Case (1994)",
+    "trouve": "Green Day – Basket Case",
+    "album": "Dookie",
+    "candidats": 5
+  },
+  "ini-kamoze-here-comes-the-hotstepper": {
+    "attendu": "Ini Kamoze – Here Comes the Hotstepper (1994)",
+    "trouve": "Ini Kamoze – Here Comes the Hotstepper",
+    "album": "Pure... 90s Dance Party",
+    "candidats": 20
+  },
+  "maxx-get-a-way": {
+    "attendu": "Maxx – Get-A-Way (1994)",
+    "trouve": "Maxx – Get a Way",
+    "album": "To the Maxximum",
+    "candidats": 4
+  },
+  "rednex-cotton-eye-joe": {
+    "attendu": "Rednex – Cotton Eye Joe (1994)",
+    "trouve": "Rednex – Cotton Eye Joe",
+    "album": "Sex & Violins",
+    "candidats": 1
+  },
+  "scatman-john-scatman-ski-ba-bop-ba-dop-bop": {
+    "attendu": "Scatman John – Scatman (Ski-Ba-Bop-Ba-Dop-Bop) (1994)",
+    "trouve": "Scatman John – Scatman (ski-ba-bop-ba-dop-bop)",
+    "album": "Scatman's World",
+    "candidats": 4
+  },
+  "seal-kiss-from-a-rose": {
+    "attendu": "Seal – Kiss from a Rose (1994)",
+    "trouve": "Seal – Kiss from a Rose",
+    "album": "Seal II",
+    "candidats": 6
+  },
+  "the-offspring-self-esteem": {
+    "attendu": "The Offspring – Self Esteem (1994)",
+    "trouve": "The Offspring – Self Esteem",
+    "album": "Smash (Remastered)",
+    "candidats": 2
+  },
+  "alliance-ethnik-respect": {
+    "attendu": "Alliance Ethnik – Respect (1995)",
+    "trouve": "Alliance Ethnik – Respect (feat. Vinia Mojica)",
+    "album": "Simple et funky (Edition Deluxe)",
+    "candidats": 4
+  },
+  "celine-dion-j-irai-ou-tu-iras": {
+    "attendu": "Céline Dion & Jean-Jacques Goldman – J'irai où tu iras (1995)",
+    "trouve": "Céline Dion – J'irai où tu iras (with Jean-Jacques Goldman)",
+    "album": "On ne change pas",
+    "candidats": 5
+  },
+  "fool-s-garden-lemon-tree": {
+    "attendu": "Fool's Garden – Lemon Tree (1995)",
+    "trouve": "Fool's Garden – Lemon Tree",
+    "album": "Dish of the Day",
+    "candidats": 5
+  },
+  "montell-jordan-this-is-how-we-do-it": {
+    "attendu": "Montell Jordan – This Is How We Do It (1995)",
+    "trouve": "Montell Jordan – This Is How We Do It",
+    "album": "This Is How We Do It",
+    "candidats": 11
+  },
+  "nightcrawlers-push-the-feeling-on": {
+    "attendu": "Nightcrawlers – Push the Feeling On (1995)",
+    "trouve": "Nightcrawlers – Push the Feeling On",
+    "album": "Contact Dance",
+    "candidats": 3
+  },
+  "peter-andre-mysterious-girl": {
+    "attendu": "Peter Andre – Mysterious Girl (1995)",
+    "trouve": "Peter Andre – Mysterious Girl (Radio Edit)",
+    "album": "Natural",
+    "candidats": 30
+  },
+  "ricky-martin-maria": {
+    "attendu": "Ricky Martin – María (1995)",
+    "trouve": "Ricky Martin – María",
+    "album": "A Medio Vivir",
+    "candidats": 3
+  },
+  "the-rembrandts-i-ll-be-there-for-you": {
+    "attendu": "The Rembrandts – I'll Be There for You (1995)",
+    "trouve": "The Rembrandts – I'll Be There for You (From \"Friends\")",
+    "album": "Rhino Hi-Five: The Rembrandts - EP",
+    "candidats": 5
+  },
+  "alanis-morissette-ironic": {
+    "attendu": "Alanis Morissette – Ironic (1996)",
+    "trouve": "Alanis Morissette – Ironic",
+    "album": "Jagged Little Pill (2015 Remaster)",
+    "candidats": 26
+  },
+  "blackstreet-no-diggity": {
+    "attendu": "Blackstreet – No Diggity (1996)",
+    "trouve": "Blackstreet – No Diggity (feat. Dr. Dre & Queen Pen)",
+    "album": "Another Level",
+    "candidats": 14
+  },
+  "neneh-cherry-woman": {
+    "attendu": "Neneh Cherry – Woman (1996)",
+    "trouve": "Neneh Cherry – Woman",
+    "album": "Woman - Single",
+    "candidats": 4
+  },
+  "no-mercy-where-do-you-go": {
+    "attendu": "No Mercy – Where Do You Go (1996)",
+    "trouve": "No Mercy – Where Do You Go",
+    "album": "No Mercy",
+    "candidats": 6
+  },
+  "spice-girls-say-you-ll-be-there": {
+    "attendu": "Spice Girls – Say You'll Be There (1996)",
+    "trouve": "Spice Girls – Say You'll Be There",
+    "album": "Spice (25th Anniversary / Deluxe Edition)",
+    "candidats": 3
+  },
+  "the-cardigans-lovefool": {
+    "attendu": "The Cardigans – Lovefool (1996)",
+    "trouve": "The Cardigans – Lovefool",
+    "album": "First Band On The Moon (Remastered)",
+    "candidats": 7
+  },
+  "bellini-samba-de-janeiro": {
+    "attendu": "Bellini – Samba de Janeiro (1997)",
+    "trouve": "Bellini – Samba de Janeiro (Radio Edit)",
+    "album": "Samba de Janeiro - Single",
+    "candidats": 5
+  },
+  "blur-song-2": {
+    "attendu": "Blur – Song 2 (1997)",
+    "trouve": "Blur – Song 2",
+    "album": "Blur (2012 Remaster)",
+    "candidats": 5
+  },
+  "daft-punk-around-the-world": {
+    "attendu": "Daft Punk – Around the World (1997)",
+    "trouve": "Daft Punk – Around the World",
+    "album": "Homework (25th Anniversary Edition)",
+    "candidats": 6
+  },
+  "phenomenal-club-il-est-vraiment-phenomenal": {
+    "attendu": "Phenomenal Club – Il est vraiment phénoménal (1997)",
+    "trouve": "Phenomenal Club – Il est vraiment phénoménal",
+    "album": "L'album phénoménal",
+    "candidats": 2
+  },
+  "sash-ecuador": {
+    "attendu": "Sash! – Ecuador (1997)",
+    "trouve": "Sash! – Ecuador (Original Radio Edit)",
+    "album": "It's My Life",
+    "candidats": 9
+  },
+  "elvis-crespo-suavemente": {
+    "attendu": "Elvis Crespo – Suavemente (1998)",
+    "trouve": "Elvis Crespo – Suavemente",
+    "album": "Suavemente",
+    "candidats": 8
+  },
+  "emmanuelle-premier-baiser": {
+    "attendu": "Emmanuelle – Premier baiser (1998)",
+    "trouve": "EMMANUELLE – Premier baiser",
+    "album": "Premier baiser",
+    "candidats": 5
+  },
+  "fatboy-slim-the-rockafeller-skank": {
+    "attendu": "Fatboy Slim – The Rockafeller Skank (1998)",
+    "trouve": "Fatboy Slim – The Rockafeller Skank",
+    "album": "You've Come a Long Way Baby (10th Anniversary Edition)",
+    "candidats": 6
+  },
+  "mousse-t-horny-98": {
+    "attendu": "Mousse T. – Horny '98 (1998)",
+    "trouve": "Mousse T. & Hot'n Juice – Horny '98",
+    "album": "Dance (The Best Dance Hits Ever)",
+    "candidats": 1
+  },
+  "new-radicals-you-get-what-you-give": {
+    "attendu": "New Radicals – You Get What You Give (1998)",
+    "trouve": "New Radicals – You Get What You Give",
+    "album": "Maybe You've Been Brainwashed Too",
+    "candidats": 7
+  },
+  "the-offspring-pretty-fly-for-a-white-guy": {
+    "attendu": "The Offspring – Pretty Fly (For a White Guy) (1998)",
+    "trouve": "The Offspring – Pretty Fly (For a White Guy)",
+    "album": "Americana",
+    "candidats": 2
+  },
+  "the-soca-boys-follow-the-leader": {
+    "attendu": "The Soca Boys – Follow the Leader (1998)",
+    "trouve": "The Soca Boys – Follow the Leader - Radio Edit",
+    "album": "Follow the Leader (feat. Van B. King) - EP",
+    "candidats": 3
+  },
+  "the-tamperer-feel-it": {
+    "attendu": "The Tamperer – Feel It (1998)",
+    "trouve": "The Tamperer – Feel It",
+    "album": "Feel It 2009 (feat. Maya)",
+    "candidats": 11
+  },
+  "vengaboys-up-et-down": {
+    "attendu": "Vengaboys – Up & Down (1998)",
+    "trouve": "Vengaboys – Up & Down",
+    "album": "Up & Down",
+    "candidats": 3
+  },
+  "will-smith-miami": {
+    "attendu": "Will Smith – Miami (1998)",
+    "trouve": "Will Smith – Miami",
+    "album": "Big Willie Style",
+    "candidats": 5
+  },
+  "ann-lee-2-times": {
+    "attendu": "Ann Lee – 2 Times (1999)",
+    "trouve": "Ann Lee – 2 Times (Original Radio Edit)",
+    "album": "2 Times",
+    "candidats": 8
+  },
+  "axel-bauer-eteins-la-lumiere": {
+    "attendu": "Axel Bauer – Éteins la lumière (1999)",
+    "trouve": "Axel Bauer – Eteins la lumière",
+    "album": "Sentinelles",
+    "candidats": 5
+  },
+  "jennifer-lopez-let-s-get-loud": {
+    "attendu": "Jennifer Lopez – Let's Get Loud (1999)",
+    "trouve": "Jennifer Lopez – Let's Get Loud",
+    "album": "On The 6",
+    "candidats": 9
+  },
+  "king-africa-la-bomba": {
+    "attendu": "King Africa – La Bomba (1999)",
+    "trouve": "King Africa – La Bomba",
+    "album": "La Bomba - EP",
+    "candidats": 8
+  },
+  "madison-avenue-don-t-call-me-baby": {
+    "attendu": "Madison Avenue – Don't Call Me Baby (1999)",
+    "trouve": "Madison Avenue – Don't Call Me Baby",
+    "album": "Polyester Embassy",
+    "candidats": 3
+  },
+  "phats-turn-around": {
+    "attendu": "Phats & Small – Turn Around (1999)",
+    "trouve": "Phats & Small – Turn Around",
+    "album": "Turn Around - EP",
+    "candidats": 3
+  },
+  "pleasure-game-le-dormeur": {
+    "attendu": "Pleasure Game – Le Dormeur (1999)",
+    "trouve": "Pleasure Game – Le dormeur",
+    "album": "Le dormeur",
+    "candidats": 2
+  },
+  "santana-maria-maria": {
+    "attendu": "Santana – Maria Maria (1999)",
+    "trouve": "Santana – Maria Maria (feat. The Product G&B)",
+    "album": "Back To The 00's",
+    "candidats": 7
+  },
+  "smash-mouth-all-star": {
+    "attendu": "Smash Mouth – All Star (1999)",
+    "trouve": "Smash Mouth – All Star",
+    "album": "I'm A Believer - EP",
+    "candidats": 5
+  },
+  "tlc-no-scrubs": {
+    "attendu": "TLC – No Scrubs (1999)",
+    "trouve": "TLC – No Scrubs (Radio Version)",
+    "album": "No Scrubs - EP",
+    "candidats": 17
+  },
+  "nsync-bye-bye-bye": {
+    "attendu": "*NSYNC – Bye Bye Bye (2000)",
+    "trouve": "*NSYNC – Bye Bye Bye",
+    "album": "No Strings Attached",
+    "candidats": 14
+  },
+  "a-touch-of-class-around-the-world-la-la-la-la-la": {
+    "attendu": "A Touch of Class – Around the World (La La La La La) (2000)",
+    "trouve": "A Touch of Class – Around the World (La La La La La) [Radio Version]",
+    "album": "Planet Pop",
+    "candidats": 3
+  },
+  "alan-braxe-intro": {
+    "attendu": "Alan Braxe & Fred Falke – Intro (2000)",
+    "trouve": "Alan Braxe & Fred Falke – Intro",
+    "album": "Running - Single",
+    "candidats": 4
+  },
+  "alcazar-crying-at-the-discoteque": {
+    "attendu": "Alcazar – Crying at the Discoteque (2000)",
+    "trouve": "Alcazar – Crying At the Discoteque",
+    "album": "Dancefloor Deluxe",
+    "candidats": 27
+  },
+  "anastacia-i-m-outta-love": {
+    "attendu": "Anastacia – I'm Outta Love (2000)",
+    "trouve": "Anastacia – I'm Outta Love (Radio Edit)",
+    "album": "Pieces of a Dream",
+    "candidats": 26
+  },
+  "baha-men-who-let-the-dogs-out": {
+    "attendu": "Baha Men – Who Let the Dogs Out (2000)",
+    "trouve": "Baha Men – Who Let the Dogs Out",
+    "album": "Who Let the Dogs Out",
+    "candidats": 4
+  },
+  "daddy-dj-daddy-dj": {
+    "attendu": "Daddy DJ – Daddy DJ (2000)",
+    "trouve": "Daddy DJ – Daddy DJ (Original Radio Edit / Remastered 2025)",
+    "album": "Daddy DJ (25th Anniversary Edition) - EP",
+    "candidats": 2
   }
 }

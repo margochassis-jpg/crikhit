@@ -6,6 +6,7 @@ import { appliquer, type Action } from '../game/moteur';
 import { majMemoire } from '../game/tirage';
 import type { Catalogue, EtatJeu } from '../game/types';
 import { Ctx } from './ctx';
+import { TYPES_PARTIE, type TypePartie } from './typesPartie';
 import * as S from './stockage';
 
 export type Ecran = 'accueil' | 'miseEnPlace' | 'jeu' | 'musique' | 'regles';
@@ -25,6 +26,8 @@ interface Contexte {
   enLigne: boolean;
   prefs: S.Preferences;
   majPrefs: (p: Partial<S.Preferences>) => void;
+  typePartie: TypePartie;
+  nouvellePartieDeType: (t: TypePartie) => void;
 }
 
 
@@ -41,6 +44,11 @@ export function FournisseurApp({ children }: { children: ReactNode }) {
   const [pret, setPret] = useState(false);
   const [enLigne, setEnLigne] = useState(true);
   const [prefs, setPrefs] = useState(S.chargerPrefs);
+  const [typePartie, setTypePartie] = useState<TypePartie>(TYPES_PARTIE[0]);
+  const nouvellePartieDeType = useCallback((t: TypePartie) => {
+    setTypePartie(t);
+    setEcran('miseEnPlace');
+  }, []);
 
   const rechargerFichiers = useCallback(async () => {
     try {
@@ -104,7 +112,7 @@ export function FournisseurApp({ children }: { children: ReactNode }) {
   if (!pret) return null;
   return (
     <Ctx.Provider
-      value={{ ecran, allerA: setEcran, catalogue, fichiers, locales, rechargerFichiers, partie, demarrer, jouer, quitter, enLigne, prefs, majPrefs }}
+      value={{ ecran, allerA: setEcran, catalogue, fichiers, locales, rechargerFichiers, partie, demarrer, jouer, quitter, enLigne, prefs, majPrefs, typePartie, nouvellePartieDeType }}
     >
       {children}
     </Ctx.Provider>

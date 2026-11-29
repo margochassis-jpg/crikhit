@@ -6,8 +6,8 @@ active doit la placer au bon endroit de sa frise chronologique. Les premiers à 
 
 - Application 100 % statique (Vite + React + TypeScript), sans serveur, sans compte, sans clé d'API,
   sans collecte de données.
-- Extraits de 30 secondes fournis par l'API iTunes (gratuite). Vos propres fichiers audio peuvent
-  les remplacer (écran « Ma musique »), y compris hors ligne.
+- Extraits de 30 secondes fournis par l'API iTunes, et par l'API Deezer pour les titres absents d'iTunes
+  (toutes deux gratuites, sans clé). Vos propres fichiers audio peuvent les remplacer (écran « Ma musique »), y compris hors ligne.
 - PWA installable sur l'écran d'accueil de l'iPad, plein écran, partie sauvegardée à chaque action.
 
 ---
@@ -35,8 +35,11 @@ exigent une adresse **https** : pour ça, publiez le jeu (section 4 ou 5).
 
 ## 2. Comment jouer
 
-1. **Nouvelle partie** : 2 à 10 joueurs ou équipes (nom, couleur, niveau), mode compétitif ou coopératif,
-   jetons, nombre de cartes pour gagner, filtres (décennies, francophone uniquement, chansons de Noël).
+1. **Choisir un catalogue** sur l’accueil : **Partie normale** (tout le catalogue), **Variété française**
+   (chansons francophones), **Radio Contact** (la playlist de Tonton) ou **France Summer Party**.
+   Une même chanson peut appartenir à plusieurs catalogues. Puis, dans la mise en place : 2 à 10 joueurs
+   ou équipes (nom, couleur, niveau), mode compétitif ou coopératif, jetons, nombre de cartes pour gagner,
+   filtres (décennies, chansons de Noël).
 2. **iPad posé au milieu de la table** (option cochée par défaut) : chaque équipe choisit son côté
    (bas ou haut). L'écran se tourne vers l'équipe qui joue, l'écran de contestation se tourne vers
    l'équipe adverse, et la révélation s'affiche en miroir pour que tout le monde la lise en même temps.
@@ -59,7 +62,14 @@ Fichier : `src/data/songs.json` (587 chansons de 1950 à 2025, environ 45 % fran
 
 - `annee` : année de sortie **originale** du single. C'est le point critique du jeu :
   n'utilisez jamais la date affichée par iTunes, Spotify ou une compilation (souvent une réédition).
-- `tags` : `fr` (francophone), `be` (belge), `qc` (québécois), `int` (international), `noel`.
+- `tags` : `fr` (francophone), `be` (belge), `qc` (québécois), `int` (international), `noel`,
+  et une étiquette par catalogue : `ambiance` (Radio Contact), `ete` (France Summer Party).
+
+### Ajouter un catalogue (rock, années 80…)
+
+1. Étiquetez les chansons concernées (par exemple `rock`) : dans un fichier d’ajout, une chanson déjà
+   présente reçoit simplement l’étiquette en plus.
+2. Ajoutez une entrée dans `src/app/typesPartie.ts` avec `style: 'rock'`. Le bouton apparaît sur l’accueil.
 - `trackId` : identifiant iTunes de la version originale, trouvé par le script ci-dessous.
 
 ### Ajouter des chansons
@@ -96,6 +106,16 @@ npm run resolve-tracks -- --revoir     # refait les choix que les règles actuel
 npm run resolve-tracks -- --verify     # vérifie que les extraits existent toujours
 npm run resolve-tracks -- --all        # tout le catalogue (≈ 50 min : l'API limite le débit)
 npm run resolve-tracks -- --id <id>    # une seule chanson
+```
+
+### Seconde source : Deezer (`scripts/resolve-deezer.ts`)
+
+Pour les chansons qu'iTunes n'a pas trouvées, cherche la version originale sur Deezer (mêmes règles)
+et enregistre son identifiant dans `deezerId`. Le jeu redemande l'extrait à Deezer au moment de jouer
+(les liens Deezer expirent au bout de quelques minutes).
+
+```bash
+npm run resolve-deezer
 ```
 
 À la fin, il liste les chansons non résolues : corrigez le titre ou l'artiste (orthographe iTunes),
@@ -196,5 +216,6 @@ défaite en coopératif, ainsi que le tirage, le catalogue, le lecteur et le cho
 
 ## Mentions
 
-Extraits musicaux et pochettes fournis par l'API iTunes Search d'Apple, à des fins de prévisualisation.
+Extraits musicaux et pochettes fournis par l'API iTunes Search d'Apple et l'API publique de Deezer,
+à des fins de prévisualisation.
 Crik'Hit est un projet personnel, sans lien avec un jeu commercial existant.

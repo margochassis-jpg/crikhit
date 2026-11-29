@@ -10,6 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "resolve-tracks": "tsx scripts/resolve-tracks.ts",
+    "resolve-deezer": "tsx scripts/resolve-deezer.ts",
     "add-songs": "tsx scripts/add-songs.ts",
     "icones": "tsx scripts/icones.ts"
   },

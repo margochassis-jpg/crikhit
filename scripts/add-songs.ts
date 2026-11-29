@@ -60,7 +60,11 @@ function main() {
     const s = lireLigne(ligne);
     const cle = `${slug(s.artiste)}|${slug(s.titre)}`;
     if (cles.has(cle)) {
-      console.log(`= déjà présente : ${s.artiste} – ${s.titre}`);
+      // Déjà au catalogue : on se contente d'ajouter les étiquettes manquantes (ex. « ambiance »).
+      const existante = chansons.find((c) => `${slug(c.artiste)}|${slug(c.titre)}` === cle)!;
+      const nouveaux = s.tags.filter((t) => t !== 'int' && !existante.tags.includes(t));
+      existante.tags.push(...nouveaux);
+      console.log(`= déjà présente : ${s.artiste} – ${s.titre}${nouveaux.length ? ` (+ ${nouveaux.join(', ')})` : ''}`);
       continue;
     }
     let id = slug(`${s.artiste.split(/ & |, /)[0]}-${s.titre}`).slice(0, 60);

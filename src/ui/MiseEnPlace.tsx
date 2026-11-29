@@ -3,10 +3,11 @@ import { lecteur } from '../audio';
 import { useApp } from '../app/contexte';
 import { chansonsEligibles, chansonsNecessaires, nouvellePartie } from '../app/partie';
 import { chargerConfig, chargerRecord, sauverConfig } from '../app/stockage';
+import { TYPES_PARTIE, typeDeFiltres } from '../app/typesPartie';
 import type { ConfigJoueur, Cote, Mode, Niveau, Reglages } from '../game/types';
 
 const COULEURS = ['#4f9dff', '#ff4d6d', '#3ddc84', '#ffd23f', '#b07cff', '#ff8a3d', '#2de2e6', '#ff7ad9', '#c6f04a', '#e0e0e0'];
-const DECENNIES = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
+const DECENNIES = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const NIVEAUX: { v: Niveau; l: string }[] = [
   { v: 'original', l: 'Original' },
   { v: 'pro', l: 'Pro' },
@@ -39,10 +40,14 @@ function Bascule({ valeur, onChange, children }: { valeur: boolean; onChange: (v
 }
 
 export function MiseEnPlace() {
-  const { allerA, catalogue, locales, enLigne, demarrer, prefs, majPrefs } = useApp();
+  const { allerA, catalogue, locales, enLigne, demarrer, prefs, majPrefs, typePartie } = useApp();
   const init = chargerConfig() ?? PAR_DEFAUT;
   const [joueurs, setJoueurs] = useState<ConfigJoueur[]>(init.joueurs);
-  const [r, setR] = useState<Reglages>(init.reglages);
+  // Le type choisi sur l'accueil fixe le filtre « francophone » ; le reste des réglages est repris de la dernière partie.
+  const [r, setR] = useState<Reglages>(() => ({
+    ...init.reglages,
+    filtres: { ...init.reglages.filtres, ...typePartie.filtres },
+  }));
   const [palette, setPalette] = useState<number | null>(null);
 
   const coop = r.mode === 'cooperatif';
@@ -73,8 +78,19 @@ export function MiseEnPlace() {
         <button className="btn rond fantome" onClick={() => allerA('accueil')} aria-label="Retour">
           ←
         </button>
-        <h2>Nouvelle partie</h2>
+        <h2>Nouvelle partie · {typeDeFiltres(r.filtres).titre}</h2>
       </div>
+
+      <section className="panneau colonne">
+        <h3>Catalogue</h3>
+        <div className="choix">
+          {TYPES_PARTIE.map((t) => (
+            <button key={t.id} aria-pressed={typeDeFiltres(r.filtres).id === t.id} onClick={() => majFiltres(t.filtres)}>
+              {t.icone} {t.titre}
+            </button>
+          ))}
+        </div>
+      </section>
 
       <section className="panneau colonne">
         <h3>Mode de jeu</h3>
@@ -198,14 +214,11 @@ export function MiseEnPlace() {
                 })
               }
             >
-              {`${String(d).slice(2)}’s`}
+              {d === 1940 ? 'Avant 50' : `${String(d).slice(2)}’s`}
             </button>
           ))}
         </div>
         <div className="ligne">
-          <Bascule valeur={r.filtres.francophoneUniquement} onChange={(v) => majFiltres({ francophoneUniquement: v })}>
-            Francophone uniquement
-          </Bascule>
           <Bascule valeur={r.filtres.noel} onChange={(v) => majFiltres({ noel: v })}>
             Avec les chansons de Noël
           </Bascule>

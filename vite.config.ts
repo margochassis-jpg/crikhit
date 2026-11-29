@@ -55,7 +55,7 @@ export default defineConfig({
           },
           {
             // Pochettes.
-            urlPattern: /^https:\/\/is\d-ssl\.mzstatic\.com\//,
+            urlPattern: /^https:\/\/(is\d-ssl\.mzstatic\.com|cdn-images\.dzcdn\.net)\//,
             handler: 'CacheFirst',
             options: {
               cacheName: 'pochettes',

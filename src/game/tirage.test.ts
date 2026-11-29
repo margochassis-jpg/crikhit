@@ -28,6 +28,15 @@ describe('filtres', () => {
     const f = filtrerCatalogue(c, { decennies: [1980], francophoneUniquement: true, noel: false });
     expect(f.sort()).toEqual(['s1980', 's1983', 's1986', 's1989']);
   });
+  it('filtre par style (type de partie « Ambiance »)', () => {
+    const avecStyle = { ...c, fete: { ...c.s1999, id: 'fete', tags: ['int', 'ambiance'] } };
+    expect(filtrerCatalogue(avecStyle, { decennies: [], francophoneUniquement: false, style: 'ambiance', noel: true })).toEqual(['fete']);
+    expect(filtrerCatalogue(avecStyle, { decennies: [], francophoneUniquement: false, style: null, noel: true })).toContain('s1999');
+  });
+  it('regroupe les chansons d’avant 1950 dans « Avant 50 »', () => {
+    const ancien = { ...c, vieux: { ...c.s1950, id: 'vieux', annee: 1930 } };
+    expect(filtrerCatalogue(ancien, { decennies: [1940], francophoneUniquement: false, noel: true })).toEqual(['vieux']);
+  });
   it('filtre de disponibilité (hors ligne)', () => {
     const f = filtrerCatalogue(c, { decennies: [], francophoneUniquement: false, noel: true }, (s) => s.id === 's1999');
     expect(f).toEqual(['s1999']);

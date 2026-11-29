@@ -67,6 +67,16 @@ describe('Lecteur', () => {
     expect(lecteur.etat.statut).toBe('lecture');
   });
 
+  it('se rabat sur Deezer quand la chanson n’a pas de trackId iTunes', async () => {
+    const { lecteur, audio, recuperer } = monter();
+    const dz = { recuperer: vi.fn(async (ids: number[]) => new Map(ids.map((id) => [id, { previewUrl: `https://dz/${id}.mp3`, pochette: null }]))), oublier: vi.fn() };
+    (lecteur as unknown as { d: Dependances }).d.deezer = dz;
+    expect(await lecteur.charger(chanson({ id: 'c2', trackId: null, deezerId: 77 }))).toBe('pret');
+    expect(audio.src).toBe('https://dz/77.mp3');
+    expect(recuperer).not.toHaveBeenCalled();
+    expect(dz.recuperer).toHaveBeenCalledWith([77]);
+  });
+
   it('préfère le fichier importé et respecte départ et durée', async () => {
     const { lecteur, audio, recuperer } = monter({ fichier: { debut: 40, duree: 30 }, extraits: { 11: ext(11) } });
     await lecteur.charger(chanson());

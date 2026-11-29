@@ -19,20 +19,20 @@ describe('catalogue songs.json', () => {
     }
   });
 
-  it('couvre 1950 à 2025', () => {
+  it('couvre 1950 à 2025 (quelques classiques plus anciens admis)', () => {
     for (const s of CHANSONS) {
       expect(Number.isInteger(s.annee)).toBe(true);
-      expect(s.annee).toBeGreaterThanOrEqual(1950);
+      expect(s.annee).toBeGreaterThanOrEqual(1920);
       expect(s.annee).toBeLessThanOrEqual(2025);
     }
     const decennies = new Set(CHANSONS.map((s) => Math.floor(s.annee / 10) * 10));
     for (const d of [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]) expect(decennies.has(d)).toBe(true);
   });
 
-  it('environ 40 % de chanson francophone', () => {
-    const part = CHANSONS.filter((s) => s.tags.includes('fr')).length / CHANSONS.length;
-    expect(part).toBeGreaterThan(0.35);
-    expect(part).toBeLessThan(0.5);
+  it('assez de chansons pour chaque type de partie', () => {
+    const fr = CHANSONS.filter((s) => s.tags.includes('fr')).length;
+    expect(fr).toBeGreaterThanOrEqual(300); // Variété française
+    expect(CHANSONS.length - fr).toBeGreaterThanOrEqual(250); // la partie normale reste variée
   });
 
   it('au moins 15 chansons de Noël', () => {

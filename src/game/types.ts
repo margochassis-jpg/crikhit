@@ -9,6 +9,8 @@ export interface Chanson {
   annee: number;
   /** Identifiant iTunes ; null pour un fichier personnel sans équivalent en ligne. */
   trackId: number | null;
+  /** Identifiant Deezer, seconde source d'extrait quand iTunes n'a pas la chanson. */
+  deezerId?: number | null;
   tags: string[];
 }
 
@@ -18,6 +20,8 @@ export interface Filtres {
   /** Décennies retenues (1950, 1960…). Vide = toutes. */
   decennies: number[];
   francophoneUniquement: boolean;
+  /** Style imposé (tag de chanson, ex. « ambiance »). Absent ou null = tous les styles. */
+  style?: string | null;
   /** Inclure les chansons de Noël. */
   noel: boolean;
 }

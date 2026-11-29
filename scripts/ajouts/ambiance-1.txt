@@ -1,0 +1,300 @@
+# Playlist « Ambiance » (radio de Tonton) envoyée le 2026-11-29
+# Titres déjà au catalogue : on ajoute seulement l'étiquette « ambiance ».
+1980|Tata Yoyo|Annie Cordy|fr,be,ambiance
+1990|Bouge de là|MC Solaar|fr,ambiance
+1993|No Limit|2 Unlimited|int,ambiance
+1968|Born to Be Wild|Steppenwolf|int,ambiance
+2015|Sapés comme jamais|Maître Gims|fr,ambiance
+1998|…Baby One More Time|Britney Spears|int,ambiance
+2019|Señorita|Shawn Mendes & Camila Cabello|int,ambiance
+2011|Party Rock Anthem|LMFAO|int,ambiance
+1977|Magnolias for Ever|Claude François|fr,ambiance
+1979|Video Killed the Radio Star|The Buggles|int,ambiance
+1976|Car Wash|Rose Royce|int,ambiance
+1986|Les Démons de minuit|Images|fr,ambiance
+1980|La Danse des canards|J.J. Lionel|fr,be,ambiance
+1979|Boogie Wonderland|Earth, Wind & Fire|int,ambiance
+1969|Sugar, Sugar|The Archies|int,ambiance
+1984|Les Sunlights des tropiques|Gilbert Montagné|fr,ambiance
+1964|Oh, Pretty Woman|Roy Orbison|int,ambiance
+1961|Hit the Road Jack|Ray Charles|int,ambiance
+1974|Kung Fu Fighting|Carl Douglas|int,ambiance
+1967|What a Wonderful World|Louis Armstrong|int,ambiance
+1978|Rivers of Babylon|Boney M.|int,ambiance
+1978|Rasputin|Boney M.|int,ambiance
+1996|Freed from Desire|Gala|int,ambiance
+1961|Let's Twist Again|Chubby Checker|int,ambiance
+1986|Kiss|Prince|int,ambiance
+2005|La Goffa Lolita|Vincè la petite culotte|fr,ambiance
+1974|L'Île aux enfants|Anne Germain|fr,ambiance
+1984|Wake Me Up Before You Go-Go|Wham!|int,ambiance
+1977|Stayin' Alive|Bee Gees|int,ambiance
+1978|Y.M.C.A.|Village People|int,ambiance
+1977|We Will Rock You|Queen|int,ambiance
+1976|Money, Money, Money|ABBA|int,ambiance
+1965|(I Can't Get No) Satisfaction|The Rolling Stones|int,ambiance
+2008|Single Ladies (Put a Ring on It)|Beyoncé|int,ambiance
+1993|Mr. Vain|Culture Beat|int,ambiance
+1993|What Is Love|Haddaway|int,ambiance
+1997|Barbie Girl|Aqua|int,ambiance
+2009|I Gotta Feeling|The Black Eyed Peas|int,ambiance
+1982|Eye of the Tiger|Survivor|int,ambiance
+1955|Only You (And You Alone)|The Platters|int,ambiance
+1955|Tutti Frutti|Little Richard|int,ambiance
+1963|Surfin' U.S.A.|The Beach Boys|int,ambiance
+1976|Don't Go Breaking My Heart|Elton John & Kiki Dee|int,ambiance
+2024|APT.|ROSÉ & Bruno Mars|int,ambiance
+1976|Cette année-là|Claude François|fr,ambiance
+1958|La Bamba|Ritchie Valens|int,ambiance
+1991|Désenchantée|Mylène Farmer|fr,ambiance
+1971|Le temps est bon|Isabelle Pierre|fr,qc,ambiance
+2014|Le Coach|Soprano|fr,ambiance
+2013|Game Over|Vitaa & Maître Gims|fr,ambiance
+# Nouveaux titres
+1984|One Night in Bangkok|Murray Head|int,ambiance
+1965|It's Not Unusual|Tom Jones|int,ambiance
+2015|Baila Conmigo|Dayvi & Victor Cardenas|int,ambiance
+2017|Échame la culpa|Luis Fonsi & Demi Lovato|int,ambiance
+2006|Ain't No Other Man|Christina Aguilera|int,ambiance
+1994|Self Esteem|The Offspring|int,ambiance
+1995|Respect|Alliance Ethnik|fr,ambiance
+1980|Give Me the Night|George Benson|int,ambiance
+1975|Love Will Keep Us Together|Captain & Tennille|int,ambiance
+1983|Quand tu m'aimes|Herbert Léonard|fr,ambiance
+1987|Djobi Djoba|Gipsy Kings|int,ambiance
+1993|Baby Come Back|Worlds Apart|int,ambiance
+2009|Lala Song|Bob Sinclar|int,ambiance
+1985|Walking on Sunshine|Katrina and the Waves|int,ambiance
+1992|It's My Life|Dr. Alban|int,ambiance
+2021|Woman|Doja Cat|int,ambiance
+1965|Wooly Bully|Sam the Sham & the Pharaohs|int,ambiance
+2020|Vida Loca|The Black Eyed Peas|int,ambiance
+1999|2 Times|Ann Lee|int,ambiance
+1985|Live Is Life|Opus|int,ambiance
+2004|Rejection|Martin Solveig|int,ambiance
+1979|Don't Stop 'Til You Get Enough|Michael Jackson|int,ambiance
+1974|Hooked on a Feeling|Blue Swede|int,ambiance
+1983|Papayou|Carlos|fr,ambiance
+1986|Just Because of You|Eric Filet|int,ambiance
+1983|Karma Chameleon|Culture Club|int,ambiance
+1991|Everybody's Free (To Feel Good)|Rozalla|int,ambiance
+1983|Break My Stride|Matthew Wilder|int,ambiance
+1988|Denver le dernier dinosaure|Peter Lorne|fr,ambiance
+2022|21 Reasons|Nathan Dawe|int,ambiance
+1996|Where Do You Go|No Mercy|int,ambiance
+1984|Fresh|Kool & the Gang|int,ambiance
+2002|What's Luv?|Fat Joe|int,ambiance
+1973|Long Train Runnin'|The Doobie Brothers|int,ambiance
+2008|Infinity 2008|Guru Josh Project|int,ambiance
+1978|Grease|Frankie Valli|int,ambiance
+2001|Let Me Blow Ya Mind|Eve|int,ambiance
+1991|I'm Too Sexy|Right Said Fred|int,ambiance
+2008|So What|P!nk|int,ambiance
+2022|Players|Coi Leray|int,ambiance
+2014|I'm an Albatraoz|AronChupa|int,ambiance
+1981|It's Good to Be the King|Mel Brooks|int,ambiance
+1974|Love Is All|Roger Glover|int,ambiance
+2007|Alive|Mondotek|int,ambiance
+1998|The Rockafeller Skank|Fatboy Slim|int,ambiance
+2000|Around the World (La La La La La)|A Touch of Class|int,ambiance
+2017|Feel It Still|Portugal. The Man|int,ambiance
+1977|Yes Sir, I Can Boogie|Baccara|int,ambiance
+1972|Love Train|The O'Jays|int,ambiance
+1980|La Chevauchée du Capitaine Flam|Richard Simon|fr,ambiance
+1983|Inspecteur Gadget|Jacques Cardona|fr,ambiance
+2017|Katchi|Ofenbach|int,ambiance
+2012|Happiness|Sam Sparro|int,ambiance
+2002|Stach Stach|Bratisla Boys|fr,ambiance
+1994|Get-A-Way|Maxx|int,ambiance
+2001|R&B 2 rue|Matt|fr,ambiance
+1982|You Can't Hurry Love|Phil Collins|int,ambiance
+2013|Tsunami|DVBBS & Borgeous|int,ambiance
+2013|Blurred Lines|Robin Thicke|int,ambiance
+1982|Act Like You Know|Fat Larry's Band|int,ambiance
+1964|You Never Can Tell|Chuck Berry|int,ambiance
+1998|Premier baiser|Emmanuelle|fr,ambiance
+1951|Mexico|Luis Mariano|fr,ambiance
+2022|Ritmo|Raffa Fl|int,ambiance
+1994|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John|int,ambiance
+1982|Maneater|Daryl Hall & John Oates|int,ambiance
+1977|Three Little Birds|Bob Marley & The Wailers|int,ambiance
+2007|Cry for You|September|int,ambiance
+1987|Boys (Summertime Love)|Sabrina|int,ambiance
+2020|Dynamite|BTS|int,ambiance
+1998|Pretty Fly (For a White Guy)|The Offspring|int,ambiance
+1958|Tequila|The Champs|int,ambiance
+1985|Take On Me|a-ha|int,ambiance
+1995|J'irai où tu iras|Céline Dion & Jean-Jacques Goldman|fr,qc,ambiance
+1993|Moving On Up|M People|int,ambiance
+2000|Tourner les serviettes|Patrick Sébastien|fr,ambiance
+1997|Samba de Janeiro|Bellini|int,ambiance
+2018|Calma|Pedro Capó|int,ambiance
+2000|Intro|Alan Braxe & Fred Falke|int,ambiance
+1974|Lady Marmalade|LaBelle|int,ambiance
+2010|Dynamite|Taio Cruz|int,ambiance
+1986|Thaï na na|Kazero|fr,ambiance
+2007|Let Me Think About It|Ida Corr & Fedde Le Grand|int,ambiance
+1994|Cotton Eye Joe|Rednex|int,ambiance
+1961|Jump in the Line|Harry Belafonte|int,ambiance
+1982|Give It Up|KC and the Sunshine Band|int,ambiance
+2000|Thong Song|Sisqó|int,ambiance
+1980|La Salsa du démon|Le Grand Orchestre du Splendid|fr,ambiance
+1989|La Fête au village|Les Musclés|fr,ambiance
+1963|Ring of Fire|Johnny Cash|int,ambiance
+1970|Cecilia|Simon & Garfunkel|int,ambiance
+2023|(It Goes Like) Nanana|Peggy Gou|int,ambiance
+2019|Bim bam toi|Carla|fr,ambiance
+1963|Dominique|Sœur Sourire|fr,be,ambiance
+2022|Ferrari|James Hype & Miggy Dela Rosa|int,ambiance
+1965|L-O-V-E|Nat King Cole|int,ambiance
+2012|Whistle|Flo Rida|int,ambiance
+1975|Ramaya|Afric Simone|int,ambiance
+1971|Borriquito|Peret|int,ambiance
+2018|In My Mind|Dynoro & Gigi D'Agostino|int,ambiance
+2011|What Makes You Beautiful|One Direction|int,ambiance
+1976|Love Really Hurts Without You|Billy Ocean|int,ambiance
+2014|Magic in the Air|Magic System|fr,ambiance
+1989|Joue pas|François Feldman & Joniece Jamison|fr,ambiance
+2004|Enamorame|Papi Sanchez|int,ambiance
+1976|I Love to Love|Tina Charles|int,ambiance
+2003|Chihuahua|DJ BoBo|int,ambiance
+1999|Le Dormeur|Pleasure Game|fr,ambiance
+1985|Je t'aime à l'italienne|Frédéric François|fr,be,ambiance
+2008|Quelque part|Sheryfa Luna|fr,ambiance
+2006|Blink|John Dahlbäck|int,ambiance
+1996|Say You'll Be There|Spice Girls|int,ambiance
+1999|Turn Around|Phats & Small|int,ambiance
+2024|Texas Hold 'Em|Beyoncé|int,ambiance
+1986|Don't Leave Me This Way|The Communards|int,ambiance
+2002|The Ketchup Song (Aserejé)|Las Ketchup|int,ambiance
+2000|Summer Jam|The Underdog Project|int,ambiance
+2001|Starlight|The Supermen Lovers|int,ambiance
+1957|Wake Up Little Susie|The Everly Brothers|int,ambiance
+1968|Build Me Up Buttercup|The Foundations|int,ambiance
+2023|Lil Boo Thang|Paul Russell|int,ambiance
+2024|Si antes te hubiera conocido|KAROL G|int,ambiance
+2016|This Girl|Kungs|int,ambiance
+2019|Ride It|Regard|int,ambiance
+1981|Centerfold|The J. Geils Band|int,ambiance
+2022|I'm Good (Blue)|David Guetta & Bebe Rexha|int,ambiance
+2000|Who Let the Dogs Out|Baha Men|int,ambiance
+1992|Please Don't Go|Double You|int,ambiance
+1977|Dans les yeux d'Émilie|Joe Dassin|fr,ambiance
+1978|Hold the Line|Toto|int,ambiance
+1980|Bouba|Chantal Goya|fr,ambiance
+1988|Gimme Hope Jo'anna|Eddy Grant|int,ambiance
+1990|Thunderstruck|AC/DC|int,ambiance
+1973|Get Up, Stand Up|Bob Marley & The Wailers|int,ambiance
+2012|Positif|Matt Houston|fr,ambiance
+1993|Whoomp! (There It Is)|Tag Team|int,ambiance
+1998|Up & Down|Vengaboys|int,ambiance
+2014|Cheerleader|OMI|int,ambiance
+2012|Back in Time|Pitbull|int,ambiance
+1993|Torremolinos|Sttellla|fr,be,ambiance
+1978|Da Ya Think I'm Sexy?|Rod Stewart|int,ambiance
+2016|Trompeta|Willy William|int,ambiance
+2001|Chillin'|Modjo|int,ambiance
+2006|SOS|Rihanna|int,ambiance
+2017|More Than You Know|Axwell & Ingrosso|int,ambiance
+2006|2 Brazil!|Vengaboys|int,ambiance
+2013|Far l'amore|Bob Sinclar & Raffaella Carrà|int,ambiance
+2017|Wild Thoughts|DJ Khaled|int,ambiance
+1994|Baby, I Love Your Way|Big Mountain|int,ambiance
+1993|Show Me Love|Robin S|int,ambiance
+2008|No Stress|Laurent Wolf|int,ambiance
+1975|Love to Love You Baby|Donna Summer|int,ambiance
+1998|Feel It|The Tamperer|int,ambiance
+1995|Push the Feeling On|Nightcrawlers|int,ambiance
+2016|HandClap|Fitz and the Tantrums|int,ambiance
+2018|Bella ciao|El Profesor|int,ambiance
+2007|Destination Calabria|Alex Gaudino|int,ambiance
+2012|C'est la vie|Collectif Métissé|fr,ambiance
+2006|Sorry|Madonna|int,ambiance
+2018|Taki Taki|DJ Snake|int,ambiance
+1998|Horny '98|Mousse T.|int,ambiance
+1987|À cause des garçons|A Caus' des Garçons|fr,ambiance
+2019|Iko Iko (My Bestie)|Justin Wellington|int,ambiance
+1992|Would I Lie to You?|Charles & Eddie|int,ambiance
+1988|The Sound of C|Confetti's|int,be,ambiance
+2019|Con calma|Daddy Yankee|int,ambiance
+1966|Mas que nada|Sérgio Mendes|int,ambiance
+2002|Outro lugar|Salomé de Bahia|int,ambiance
+2000|Crying at the Discoteque|Alcazar|int,ambiance
+1997|Şımarık|Tarkan|int,ambiance
+2002|What's Your Flava?|Craig David|int,ambiance
+2011|S&M|Rihanna|int,ambiance
+2005|Technologic|Daft Punk|int,ambiance
+1990|Step by Step|New Kids on the Block|int,ambiance
+2003|Be Faithful|Fatman Scoop|int,ambiance
+1999|Don't Call Me Baby|Madison Avenue|int,ambiance
+1979|Cuba|Gibson Brothers|int,ambiance
+1987|Heaven Is a Place on Earth|Belinda Carlisle|int,ambiance
+2012|Happy|C2C|int,ambiance
+1969|Na Na Hey Hey Kiss Him Goodbye|Steam|int,ambiance
+1997|Alane|Wes|int,ambiance
+2004|Pump It Up|Danzel|int,be,ambiance
+1988|Girl You Know It's True|Milli Vanilli|int,ambiance
+1969|I Want You Back|The Jackson 5|int,ambiance
+2016|No Money|Galantis|int,ambiance
+1997|Ecuador|Sash!|int,ambiance
+2011|Sweat|Snoop Dogg|int,ambiance
+1984|Dr. Beat|Miami Sound Machine|int,ambiance
+2005|Week-end|Lorie|fr,ambiance
+1987|Méditerranéenne|Hervé Vilard|fr,ambiance
+2014|Bailando|Enrique Iglesias|int,ambiance
+1983|Vamos a la playa|Righeira|int,ambiance
+1969|Mais non, mais non|Henri Salvador|fr,ambiance
+1995|María|Ricky Martin|int,ambiance
+2010|Bumpy Ride|Mohombi|int,ambiance
+1985|Allô, allô, monsieur l'ordinateur|Dorothée|fr,ambiance
+2005|Louxor j'adore|Philippe Katerine|fr,ambiance
+1964|Kili Watch|The Cousins|int,be,ambiance
+2009|I Know You Want Me (Calle Ocho)|Pitbull|int,ambiance
+1966|Ain't Too Proud to Beg|The Temptations|int,ambiance
+2003|P.I.M.P.|50 Cent|int,ambiance
+1990|Dis-moi bébé|Benny B|fr,be,ambiance
+2004|Move Ya Body|Nina Sky|int,ambiance
+1986|Bioman|Bernard Minet|fr,ambiance
+2022|Despechá|ROSALÍA|int,ambiance
+1974|Can't Get Enough of Your Love, Babe|Barry White|int,ambiance
+2021|Cold Heart (PNAU Remix)|Elton John & Dua Lipa|int,ambiance
+1985|Tarzan Boy|Baltimora|int,ambiance
+2010|Barbra Streisand|Duck Sauce|int,ambiance
+1977|Gonna Fly Now|Bill Conti|int,ambiance
+1997|Song 2|Blur|int,ambiance
+2004|My Prerogative|Britney Spears|int,ambiance
+2006|Toop Toop|Cassius|int,ambiance
+2009|Pursuit of Happiness|Kid Cudi|int,ambiance
+2006|Fous ta cagoule|Fatal Bazooka|fr,ambiance
+1972|Burning Love|Elvis Presley|int,ambiance
+2011|Rabiosa|Shakira|int,ambiance
+1975|I'm Not in Love|10cc|int,ambiance
+1982|Wot|Captain Sensible|int,ambiance
+1979|Good Times|Chic|int,ambiance
+2008|Pjanoo|Eric Prydz|int,ambiance
+1957|At the Hop|Danny & the Juniors|int,ambiance
+1979|Relight My Fire|Dan Hartman|int,ambiance
+2024|Houdini|Eminem|int,ambiance
+2014|Tahiti|Keen'V|fr,ambiance
+1977|Lovely Day|Bill Withers|int,ambiance
+2016|24K Magic|Bruno Mars|int,ambiance
+1981|Down Under|Men at Work|int,ambiance
+2011|On the Floor|Jennifer Lopez|int,ambiance
+1995|Back for Good|Take That|int,ambiance
+1980|Ma quale idea|Pino D'Angiò|int,ambiance
+2023|Stumblin' In|CYRIL|int,ambiance
+2021|Wellerman|Nathan Evans|int,ambiance
+2013|Turn Down for What|DJ Snake & Lil Jon|int,ambiance
+2014|Englishman in New York|Cris Cab|int,ambiance
+1968|Ob-La-Di, Ob-La-Da|The Beatles|int,ambiance
+2010|Danza Kuduro|Don Omar|int,ambiance
+1977|La Vie en couleur|Rémy Bricka|fr,ambiance
+1979|Spacer|Sheila & B. Devotion|int,ambiance
+2005|Axel F|Crazy Frog|int,ambiance
+1983|99 Luftballons|Nena|int,ambiance
+2021|Out Out|Joel Corry & Jax Jones|int,ambiance
+1972|Popcorn|Hot Butter|int,ambiance
+1964|Tainted Love|Gloria Jones|int,ambiance
+1979|I Was Made for Lovin' You|Kiss|int,ambiance
+1979|Born to Be Alive|Patrick Hernandez|int,ambiance
+1974|Nothing from Nothing|Billy Preston|int,ambiance

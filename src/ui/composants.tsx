@@ -20,7 +20,7 @@ export function Logo({ taille }: { taille?: number }) {
 // ---------------------------------------------------------------------------
 // Cartes
 // ---------------------------------------------------------------------------
-const TEINTES: Record<number, number> = { 1950: 200, 1960: 25, 1970: 45, 1980: 300, 1990: 175, 2000: 260, 2010: 340, 2020: 145 };
+const TEINTES: Record<number, number> = { 1940: 35, 1950: 200, 1960: 25, 1970: 45, 1980: 300, 1990: 175, 2000: 260, 2010: 340, 2020: 145 };
 
 export function Carte({ chanson, grande, pochette, style }: { chanson: Chanson; grande?: boolean; pochette?: string | null; style?: CSSProperties }) {
   const teinte = TEINTES[decennie(chanson.annee)] ?? 330;
